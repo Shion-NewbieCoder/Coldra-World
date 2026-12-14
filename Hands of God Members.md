@@ -8,12 +8,12 @@ Ngoài chức vụ Phó chỉ huy, các Hands có địa vị ngang nhau. Số h
 
 ## Thành viên đã xác định
 
-|Thành viên|Danh hiệu / nhiệm vụ|Blessing|Hồ sơ|
-|---|---|---|---|
-|[[Light]] — Light Sinclair|Holy Blade; Phó chỉ huy|Xem hồ sơ Light|Đã có hồ sơ|
-|[[Etheria]] — Etheria Desvon|Quản lý tài chính, sổ sách, hồ sơ và hậu cần|Calculation|Đã có hồ sơ|
-|[[Fishy]] — Fishy Goldira|Speedy Chaos; tuần tra, bảo vệ thủ đô|Speed|Đã có hồ sơ|
-|[[Luna Sinclair]]|Thành viên Hands of God; em gái ruột của Light|Chưa đặt tên; có khả năng tác động trực tiếp lên Light|Đã brainstorm, hồ sơ sơ bộ|
+| Thành viên                   | Danh hiệu / nhiệm vụ                           | Blessing                                               | Hồ sơ                      |
+| ---------------------------- | ---------------------------------------------- | ------------------------------------------------------ | -------------------------- |
+| [[Light]] — Light Sinclair   | Holy Blade; Phó chỉ huy                        | Xem hồ sơ Light                                        | Đã có hồ sơ                |
+| [[Etheria]] — Etheria Desvon | Quản lý tài chính, sổ sách, hồ sơ và hậu cần   | Calculation                                            | Đã có hồ sơ                |
+| [[Fishy]] — Fishy Goldira    | Speedy Chaos; tuần tra, bảo vệ thủ đô          | Speed                                                  | Đã có hồ sơ                |
+| [[Luna Sinclair]]            | Thành viên Hands of God; em gái ruột của Light | Chưa đặt tên; có khả năng tác động trực tiếp lên Light | Đã brainstorm, hồ sơ sơ bộ |
 
 ### Light Sinclair
 
@@ -52,7 +52,7 @@ Các mô tả dưới đây được giữ từ bản tóm tắt cuộc trò chu
 
 ### Thành viên chưa đặt tên C
 
-- Nữ chiến binh.
+- [[Cindra]].
 - Chủng tộc, tính cách, Blessing, nhiệm vụ và tên: TBD.
 
 ## Tiến độ phát triển
