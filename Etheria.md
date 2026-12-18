@@ -1,364 +1,287 @@
+# Etheria Desvon
+
+Etheria Desvon là một Kitsune và thành viên của [[Hands of God Overview|Hands of God]], nổi tiếng bởi vẻ dịu dàng, khả năng phân tích và sự tận tâm với những người xung quanh.
+
+Nụ cười thường trực của Etheria có nguồn gốc phức tạp. Cô từng bị buộc phải cư xử như một vị thần hoàn hảo, về sau lại tự buộc mình phải trở nên hoàn hảo vì mặc cảm tội lỗi. Qua việc gặp God, Fishy và những người đồng hành, cô dần biết cách thể hiện cảm xúc thật và chăm sóc người khác vì bản thân thực sự muốn làm vậy.
+
+> [!note] Phạm vi hồ sơ  
+> Bản hợp nhất ưu tiên các chi tiết brainstorm mới về tuổi thơ, người mẹ không cùng huyết thống, đêm chạy trốn và sự trưởng thành cùng các Hands. Giữ tuổi, ngày sinh, Rank và năng lực theo hồ sơ GitHub cũ cho tới khi rà soát timeline. Ngoại truyện tại [[Etheria - Side Story]]; các mẩu truyện đời thường sau này tại [[God - Short Stories]].
+
 ## I. Basic Information
 
-### General Information
+|Field|Information|
+|---|---|
+|Full Name|Etheria Desvon|
+|Gender|Female|
+|Age|Khoảng 31 (mốc cũ, chưa đồng bộ timeline)|
+|Date of Birth|21/08/XXX|
+|Height|159 cm|
+|Weight|Khoảng 60 kg|
+|Race|Beast-man (Kitsune)|
+|Affiliation|Hands of God|
+|Territory|God Territory|
+|Rank|S|
+|Occupation|Kế toán, quản lý tài chính, sổ sách, tài liệu và hồ sơ của Hands|
+|Title|The Gentle Fox; Dangerous Gentle (xem ghi chú cuối)|
+|Blessing|Calculation|
+|Weapon|Kaminari (Katana)|
+|Status|Alive|
+|Tail Count|2 trong sinh hoạt; khoảng 8–9 khi sử dụng toàn bộ sức mạnh|
 
-- **Tên đầy đủ:** Etheria Desvon
-- **Giới tính:** Nữ
-- **Tuổi:** Khoảng 31
-- **Chiều cao:** 1m59
-- **Cân nặng:** Khoảng 60kg
-- **Ngày sinh:** 21/08/XXX
-- **Chủng tộc:** Beast-man (Kitsune)
-- **Phe:** God Territory
-- **Tổ chức:** Hands of God
-- **Chức vụ:** Kế toán kiêm quản lý tài chính, sổ sách, hồ sơ và tài liệu của Hands of God.
-- **Danh hiệu:** **The Gentle Fox**
+Etheria phụ trách phần lớn công việc hành chính, hậu cần, báo cáo và sổ sách của Hands. Cô cũng là chiến binh cấp S, có vai trò quan trọng về phân tích, chỉ huy và hỗ trợ chiến trường.
 
-Etheria Desvon là một trong **Seven Hands of God**, được chính God tuyển chọn sau khi nhìn thấy tiềm năng, bản chất và lòng trung thành của cô. Khác với phần lớn các Hands thiên về chiến đấu tuyến đầu, Etheria phụ trách phần lớn những công việc hậu phương quan trọng như quản lý tài chính, tài liệu, báo cáo, hồ sơ nhiệm vụ cũng như nhiều vấn đề vận hành nội bộ khác của Hands of God.
-
-Mặc dù đảm nhận công việc mang tính hành chính, Etheria vẫn là một chiến binh cấp S đúng nghĩa và được toàn bộ các Hands khác công nhận. Danh hiệu **Dangerous Gentle** được chính God cùng những Hands of God còn lại thống nhất đặt cho cô, nhằm phản ánh sự đối lập giữa vẻ ngoài hiền hòa và mức độ nguy hiểm mà Etheria sở hữu khi nghiêm túc.
-
-Ở trạng thái bình thường, Etheria chỉ duy trì **hai chiếc đuôi hồ ly** để thuận tiện cho việc sinh hoạt, di chuyển và tránh gây chú ý không cần thiết. Tuy nhiên trong chiến đấu hoặc khi sử dụng toàn bộ sức mạnh, số đuôi sẽ dần hiện ra, đạt khoảng **tám đến chín đuôi**, tượng trưng cho việc cô không còn che giấu sức mạnh thật sự.
-
----
+Danh hiệu Dangerous Gentle được ghi là do God và các Hands còn lại thống nhất để phản ánh sự đối lập giữa vẻ hiền hòa và mức độ nguy hiểm khi cô nghiêm túc. Hồ sơ cũ đồng thời sử dụng The Gentle Fox; chưa chốt danh hiệu nào là chính thức, danh hiệu nào là biệt danh.
 
 ## II. Appearance
 
-Etheria sở hữu mái tóc dài màu **trắng bạc** kéo đến ngang eo, kết hợp cùng đôi mắt màu **xanh trời** trong trẻo tạo nên cảm giác vừa thanh lịch vừa dịu dàng. Đôi tai hồ ly của cô mang màu trắng pha chút đen ở phần đầu tai, trong khi những chiếc đuôi trắng cũng có phần chóp màu đen nhằm tạo điểm nhấn và giúp người khác dễ dàng nhận ra.
+- **Hair:** Tóc dài màu trắng bạc tới ngang eo.
+- **Eyes:** Xanh trời, trong trẻo.
+- **Kitsune Features:** Tai hồ ly trắng, phần đầu tai pha đen; đuôi trắng có chóp đen. Thường chỉ giữ hai đuôi để dễ sinh hoạt, tránh chú ý; khi sử dụng nhiều sức mạnh, các đuôi còn lại dần hiện ra.
+- **Body:** Nhỏ nhắn, vóc dáng cân đối, đường cong trưởng thành, phong thái kín đáo.
+- **Clothing:** Bộ đồ dài ôm sát và co giãn, áo choàng dài dày màu đen xám để giữ ấm, Katana ở hông sau trong các nhiệm vụ quan trọng.
+- **Scent:** Hương hoa tự nhiên rất nhẹ, khiến người ở gần thư giãn. Fishy nhiều lần ngủ gục khi ở cạnh cô.
+- **Expression:** Nụ cười nhẹ thường trực, tạo cảm giác ấm áp như người chị hoặc người mẹ. Người có trực giác chiến đấu tốt vẫn có thể cảm nhận một sự nguy hiểm ẩn sau vẻ hiền hòa đó.
+- **Voice:** Nữ tính, nhẹ nhàng, từ tốn nhưng có sức nặng và uy quyền tự nhiên.
 
-Vóc dáng của Etheria tương đối nhỏ nhắn với chiều cao chỉ khoảng **1m59**, tuy nhiên tỷ lệ cơ thể cân đối cùng vòng ngực và hông đầy đặn khiến cô luôn mang vẻ đẹp trưởng thành, cuốn hút nhưng vẫn rất kín đáo.
+## III. Personality & Development
 
-Trang phục thường ngày của Etheria là một bộ đồ dài ôm sát, co giãn để thuận tiện cho việc vận động. Bên ngoài, cô luôn khoác một chiếc áo choàng dài màu đen xám dày nhằm giữ ấm cơ thể. Sau hông luôn mang theo một thanh **Katana** dài như vũ khí đồng hành trong những nhiệm vụ quan trọng.
+### Hiện tại
 
-Etheria luôn mang theo một hương thơm rất nhẹ của các loài hoa, giống như một loại nước hoa tự nhiên khiến những người ở gần cảm thấy thư giãn và dễ chịu. Hương thơm ấy đủ nhẹ để không gây khó chịu nhưng cũng đủ đặc trưng để người khác dễ dàng nhận ra sự hiện diện của cô. Fishy thậm chí nhiều lần có thể thư giãn đến mức ngủ gục chỉ vì ở cạnh Etheria quá lâu.
+Etheria điềm tĩnh, chu đáo, biết quan sát và thường mang đến cảm giác an tâm cho người khác. Cô thích quan tâm qua các hành động nhỏ: pha trà, nấu ăn, chuẩn bị quần áo, đan len, xoa đầu hoặc lắng nghe.
 
-Điểm nổi bật nhất của Etheria là **nụ cười nhẹ luôn hiện diện trên gương mặt**. Nụ cười ấy mang đến cảm giác ấm áp như một người mẹ hoặc người chị lớn, khiến người đối diện bất giác thả lỏng và tin tưởng. Tuy nhiên, với những cá nhân sở hữu trực giác chiến đấu hoặc kinh nghiệm dày dặn, họ lại cảm nhận được một sự nguy hiểm rất sâu bên trong. Bản năng sinh tồn của họ gần như luôn giữ cơ thể trong trạng thái cảnh giác khi đứng trước Etheria, mặc dù cô vẫn chỉ đang mỉm cười như thường lệ.
+Cô không thường biểu lộ cảm xúc mạnh bằng lời nói. Thay vào đó, sự nghiêm túc và mức độ nguy hiểm có thể thể hiện qua nụ cười bình thản. Khi thật sự thôi cười, đó là dấu hiệu tình hình nghiêm trọng; ngay cả Fishy cũng lập tức chú ý.
 
----
+Etheria không ưa những kẻ giả tạo, đặc biệt là những người che giấu ý đồ xấu dưới sự tử tế. Cô thường giữ bình tĩnh, khai thác sự giả tạo của họ và khiến họ đối mặt hậu quả thay vì bộc phát giận dữ. Cô có thể nói dối khi nhiệm vụ thực sự cần, nhưng rất hạn chế.
 
-## III. Personality
+### Nụ cười và sự cầu toàn
 
-Etheria là một người phụ nữ trưởng thành với phong thái điềm tĩnh, dịu dàng và rất biết cách tạo cảm giác an tâm cho người khác. Cô thường xuyên mỉm cười nhẹ hoặc cười khúc khích một cách từ tốn, hiếm khi biểu lộ cảm xúc quá mạnh ra bên ngoài.
+Thuở nhỏ, Etheria bị bộ tộc áp đặt phải luôn mỉm cười, nói điều người khác muốn nghe và ngồi ở vị trí dành cho một thực thể được thờ phụng. Nụ cười trở thành phản xạ, không nhất thiết phản ánh hạnh phúc.
 
-Giọng nói của Etheria rất nữ tính, nhẹ nhàng và ôn hòa. Tuy nhiên, mỗi câu nói đều mang một sức nặng và uy quyền tự nhiên khiến người khác gần như không dám ngắt lời hay xem nhẹ ý kiến của cô. Đây không phải áp lực do sức mạnh mà đến từ khí chất cùng sự bình tĩnh tuyệt đối của Etheria.
+Sau khi bỏ chạy khỏi bộ tộc lúc ba tuổi, cô càng lớn càng không thể tha thứ cho bản thân vì đã không cố giúp những người mà cô nghĩ mình có thể cứu. Cô ghét sự giả tạo cũng vì nhìn thấy chính mình trong đó.
 
-Etheria thích chăm sóc người khác theo những cách rất nhỏ như pha trà, nấu ăn, đan len hoặc xoa đầu những người mà cô yêu quý và cảm thấy xứng đáng được quan tâm. Đối với cô, khoảng thời gian yên tĩnh cùng một tách trà nóng là một trong những khoảnh khắc thư giãn quý giá nhất.
+Mặc cảm khiến Etheria tự đặt yêu cầu phải hoàn hảo, dịu dàng và hữu ích trong mắt người khác. Tuy nhiên, đây không phải lời kết tội khách quan: cô khi đó chỉ là một đứa trẻ bị kiểm soát, không phải người chịu trách nhiệm cho cuộc tấn công của toán cướp.
 
-Điều Etheria ghét nhất là những kẻ che giấu dục vọng xấu xa dưới lớp vỏ của người tốt. Với những người như vậy, cô gần như không lựa chọn tha thứ. Thay vì nổi giận hay bộc phát cảm xúc, Etheria sẽ giữ nguyên nụ cười dịu dàng của mình để lợi dụng, khai thác rồi trừng phạt họ theo cách khiến họ phải đối diện với hậu quả do chính mình gây ra.
+### Trước khi gắn bó với các Hands
 
-Etheria có thể nói dối khi nhiệm vụ yêu cầu, tuy nhiên cô rất hạn chế việc này và chỉ sử dụng khi thật sự cần thiết.
+Etheria ban đầu đi theo God vì mong được khám phá và được bảo đảm an toàn. Cô giữ khoảng cách, cười và nói chuyện xã giao, chưa thật sự quan tâm tới mọi người.
 
-Thông qua khả năng cảm nhận và phân tích **Mana**, Etheria có thể đọc được cảm xúc, ý định và xu hướng suy nghĩ của người khác ở mức rất sâu. Cô không đọc được từng câu chữ như God, nhưng đủ để nhận ra một người đang thành thật, dao động hay che giấu điều gì. Chính khả năng này khiến Etheria có cái nhìn rất chính xác về bản chất của người đối diện và hiếm khi bị đánh lừa bởi vẻ ngoài hay lời nói.
+Sau khi có người đồng hành được tác giả tạm gọi là thành viên số 8, các buổi trò chuyện, bữa ăn và những trải nghiệm chung giúp cô dần hình thành cảm giác trách nhiệm với nhóm.
 
----
+### Sau khi gặp Fishy
+
+Fishy là người ảnh hưởng sâu sắc nhất tới sự thay đổi cảm xúc của Etheria. Trong một đêm giông, Etheria lần đầu chủ động an ủi Fishy bằng cách bắt chước cử chỉ xoa đầu của người mà cô từng xem như mẹ. Khi Fishy ôm chặt cô và dần ngủ, Etheria cảm nhận niềm vui thật sự.
+
+Fishy về sau thường bám theo Etheria. Tính khí thất thường khiến Etheria nhiều lần phải chỉnh đốn, dần bộc lộ cả sự bực bội, bất lực và niềm vui mà không còn chỉ diễn đúng vai trò một người phụ nữ hoàn hảo.
+
+Sự dịu dàng ở hiện tại không mặc định là giả tạo. Etheria dần biết chăm sóc người khác vì thực lòng yêu quý họ, không chỉ vì thói quen hoặc mặc cảm.
 
 ## IV. Philosophy
 
-Đối với Etheria, **God là đấng cứu rỗi** đã kéo cô ra khỏi khoảng thời gian lạc lối nhất của cuộc đời. Vì vậy, mọi sự trung thành và cống hiến của cô đều bắt nguồn từ lòng biết ơn chân thành chứ không phải sự ép buộc.
+- **Strength:** Sức mạnh có ý nghĩa khi bảo vệ những điều và những người quan trọng.
+- **Family:** Gia đình là nơi có thể bình yên, thoải mái và không cần giả vờ.
+- **Love:** Tình yêu là điều đẹp đẽ.
+- **Loyalty:** Lòng trung thành đối với God xuất phát từ biết ơn và lựa chọn, không phải sự ép buộc. Cô vẫn có thể góp ý chân thành khi thấy God chưa hợp lý, dù có thể bị khiển trách.
+- **Betrayal:** Xem phản bội là điều đáng hổ thẹn, nhưng có thể chấp nhận sau khi cân nhắc nếu việc ấy thực sự cứu được nhiều người hoặc phục vụ mục đích tốt đẹp.
+- **Death:** Không sợ cái chết của mình, nhưng biết những Hands còn lại, nhất là Fishy, sẽ đau lòng. Vì vậy cô muốn sống và bảo vệ đồng đội.
 
-Etheria cho rằng sức mạnh chỉ thật sự có ý nghĩa khi được dùng để bảo vệ những người và những điều quan trọng với bản thân. Hạnh phúc đơn giản nhất của cô là được ở bên cạnh God cùng những Hands of God khác trong cuộc sống thường ngày.
+Mục tiêu lớn nhất không phải sức mạnh hay danh vọng mà là mong God thật sự xem Hands of God như một gia đình, thay vì chỉ coi họ là thuộc hạ. Cô âm thầm mong ước điều đó, chưa trực tiếp bày tỏ với God theo hồ sơ cũ.
 
-Cô không sợ cái chết của bản thân, nhưng hiểu rằng nếu một Hands of God biến mất thì những người còn lại, đặc biệt là Fishy, sẽ rất đau lòng. Chính điều đó khiến Etheria luôn cố gắng sống sót và bảo vệ đồng đội nhiều nhất có thể.
+Trong một giả định của hồ sơ cũ, nếu God biến mất và không còn các Hands, Etheria nghĩ mình sẽ lạc lối và lựa chọn tự phong ấn để chờ ngày có thể gặp lại God. Đây là suy nghĩ của nhân vật, không phải một sự kiện đã xảy ra hay kết cục chắc chắn.
 
-Etheria coi sự phản bội là một nỗi nhục rất lớn. Tuy nhiên, nếu một sự phản bội thực sự hướng tới mục đích tốt đẹp và cứu được nhiều người hơn, cô vẫn có thể chấp nhận nó sau khi cân nhắc toàn diện.
+## V. Daily Life & Trivia
 
-Đối với Etheria, tình yêu là một điều rất đẹp và gia đình là nơi con người có thể cảm thấy thoải mái, bình yên nhất.
+### Routine
 
-Mục tiêu lớn nhất của Etheria không phải là sức mạnh hay danh vọng, mà là tìm ra cách để một ngày nào đó God thực sự coi Hands of God như **một gia đình**, thay vì chỉ xem họ là thuộc hạ. Đây cũng là điều cô âm thầm theo đuổi trong suốt quãng thời gian phục vụ God.
+- Dậy sớm để kiểm tra báo cáo, hồ sơ, sổ sách, chuẩn bị công việc; ăn sáng đơn giản và tập thể dục nhẹ.
+- Uống trà, ngắm hoa, đọc sách, may vá, đan len, nấu ăn và chăm sóc cây cảnh.
+- Thích sách rất đời thường, như cách pha trà, làm bánh hoặc chăm sóc cây cối.
+- Thích không gian yên tĩnh, ngủ trưa, ngắm mưa và bầu trời đêm, nhất là khi ở cạnh God và các Hands.
+- Ưa món thanh đạm, dễ no; ghét thức ăn quá ngấy, nhiều dầu mỡ.
+- Không nuôi thú cưng. Theo lời cô: "Fishy là đủ rồi."
+- Thích trẻ em, thường vô thức xoa đầu người nhỏ tuổi hoặc những người cần được động viên.
+- Không sợ ma hay côn trùng; biết hát và chơi nhạc cụ.
+- Khi say, trở nên dịu dàng, chiều chuộng hơn, có lúc mè nheo nhẹ như một người mẹ làm nũng.
 
-Nếu một ngày God biến mất và không còn những Hands khác bên cạnh, Etheria tin rằng mình sẽ hoàn toàn lạc lối và lựa chọn tự phong ấn bản thân để chờ đợi cho đến khi còn có thể gặp lại God một lần nữa.
+### Caffeine
 
----
+Etheria thường cần caffeine, kể cả khi không sử dụng nhiều Calculation. Trong mẩu truyện dự kiến "Não của ta rất tốt", một ngày quên uống caffeine khiến cô hơi đơ và đọc sai ngày sinh của một thành viên.
 
-## V. Daily Life
+Nguyên nhân sâu xa, lượng sử dụng, mức độ phụ thuộc và mối liên hệ chính xác với Blessing chưa được giải thích trong brainstorm. Không mặc định Calculation tự động gây ra nhu cầu caffeine.
 
-Etheria luôn thức dậy rất sớm để kiểm tra sổ sách, báo cáo và những công việc cần xử lý trước khi bắt đầu một ngày mới. Sau đó, cô thường ăn sáng đơn giản rồi dành thời gian tập luyện nhẹ nhằm duy trì thể trạng.
+### Everyday Magic
 
-Cô có thói quen uống trà, đọc sách và ngắm hoa trong những khoảng thời gian rảnh rỗi. Ngoài ra, Etheria còn thích đan len và nấu ăn như một cách thư giãn sau công việc.
+Etheria thích nghiên cứu những phép thuật có công dụng nhỏ bé, kỳ lạ, không nhất thiết hữu ích trong chiến đấu:
 
-Khác với nhiều người yêu động vật, Etheria không nuôi thú cưng nào vì theo lời cô:
-
-> _"Fishy là đủ rồi."_
-
-Đây cũng là một trong những câu nói khiến những Hands khác thường xuyên bật cười.
-
-Etheria thích các món ăn thanh đạm, dễ no và không quá nhiều dầu mỡ. Cô ghét những món ăn quá ngấy hoặc nhiều chất béo.
-
-Khi không phải làm việc, Etheria thường ngồi nghỉ ngơi cùng một tách trà, đọc sách hoặc ngủ trưa trong không gian yên tĩnh. Cô cũng rất thích ngắm mưa hoặc ngắm bầu trời đêm, đặc biệt nếu được ở cạnh God hoặc những Hands of God khác.
-
----
-
-## VI. Relationships
-
-Etheria duy trì mối quan hệ rất tốt với hầu hết mọi người trong Hands of God. Mặc dù không phải là thành viên lớn tuổi nhất, cô lại thường được những người khác vô thức xem như một người chị hoặc một người mẹ bởi sự điềm tĩnh, chu đáo và khả năng chăm sóc người khác.
-
-Đối với **God**, Etheria dành sự kính trọng và lòng biết ơn tuyệt đối. Trong mắt cô, God không chỉ là vị thần đã cứu rỗi cuộc đời mình mà còn là người đầu tiên trao cho cô một nơi để thuộc về. Chính vì vậy, Etheria luôn mong muốn God có thể một ngày nào đó thực sự xem Hands of God như một gia đình thay vì chỉ là những thuộc hạ trung thành.
-
-Đối với các Hands of God khác, Etheria luôn cư xử công bằng và nhẹ nhàng. Cô hiếm khi thiên vị bất kỳ ai trong công việc, nhưng vẫn luôn âm thầm quan tâm đến từng thành viên bằng những việc rất nhỏ như chuẩn bị trà, thức ăn, quần áo mùa đông hay lặng lẽ xử lý những công việc phía sau để mọi người có thể tập trung hoàn thành nhiệm vụ.
-
-Trong số các Hands hiện tại, người khiến Etheria để tâm nhiều nhất là **Fishy**.
-
-Fishy là người hoàn toàn trái ngược với Etheria về tính cách. Trong khi Fishy sống theo bản năng, ngẫu nhiên và gần như không suy nghĩ trước khi hành động, Etheria lại luôn bình tĩnh, cẩn thận và có kế hoạch rõ ràng. Thế nhưng thay vì cảm thấy phiền phức, Etheria lại rất thích chăm sóc Fishy và thường xem cô như một đứa em gái tinh nghịch.
-
-Mặc dù chỉ là một câu nói vui, đây đã trở thành một trong những câu nói nổi tiếng nhất bên trong Hands of God.
-
-Ngược lại, Fishy cũng rất thích ở cạnh Etheria. Hương thơm tự nhiên từ cơ thể Etheria cùng cảm giác an toàn mà cô mang lại khiến Fishy có thể vô thức thư giãn rồi ngủ gật bất cứ lúc nào.
-
-Thỉnh thoảng, Fishy còn cõng Etheria hoặc để cô ngồi trên vai mình trong lúc cả hai di chuyển khắp God Territory. Đây là hình ảnh khá quen thuộc đối với những Hands khác cũng như người dân trong thành phố.
-
-Mặc dù sở hữu khí chất dịu dàng như vậy, rất nhiều người có kinh nghiệm chiến đấu vẫn luôn giữ khoảng cách nhất định với Etheria. Trực giác của họ liên tục cảnh báo rằng phía sau nụ cười hiền hòa ấy là một sức mạnh đủ nguy hiểm để không thể xem thường.
-
----
-
-## VII. Trivia
-
-- Etheria luôn duy trì hai chiếc đuôi trong sinh hoạt thường ngày để tránh gây chú ý và giúp việc di chuyển thuận tiện hơn.
-- Số đuôi còn lại chỉ xuất hiện khi Etheria quyết định không tiếp tục che giấu sức mạnh của mình.
-- Cô rất thích pha trà và thường chuẩn bị trà cho những Hands khác sau khi họ hoàn thành nhiệm vụ.
-- Etheria có thể đan len và khá thích tự tay làm khăn quàng hoặc quần áo mùa đông.
-- Hương thơm tự nhiên của Etheria thường khiến người ở gần cảm thấy thư giãn và bình tĩnh hơn.
-- Fishy là người bị ảnh hưởng nhiều nhất bởi mùi hương này và đã không ít lần ngủ gật ngay bên cạnh Etheria.
-- Mặc dù luôn giữ nụ cười dịu dàng, Etheria gần như không bao giờ tha thứ cho những kẻ cố tình lợi dụng lòng tốt của người khác để che giấu dục vọng hoặc mục đích xấu xa.
-- Etheria hiếm khi nổi nóng bằng lời nói. Càng bình tĩnh và càng mỉm cười, những người hiểu cô càng biết tình hình đang trở nên nguy hiểm.
-- Dù đảm nhiệm vai trò quản lý sổ sách và hậu cần, Etheria vẫn được toàn bộ Hands of God công nhận là một chiến binh cấp S đúng nghĩa.
-- Điều Etheria mong muốn nhất không phải là sức mạnh, mà là một ngày nào đó God sẽ mỉm cười và thực sự gọi Hands of God là **gia đình**. Đây cũng là ước nguyện lớn nhất mà cô luôn giữ trong lòng, dù chưa từng trực tiếp nói với God.
-
----
-## Blessing
-
-Etheria được God ban cho **Blessing: Calculation**, một Blessing thuộc loại **Passive** cho phép cô xử lý và phân tích một lượng thông tin khổng lồ gần như đồng thời.
-
-Blessing này hoạt động như một siêu máy tính sinh học, giúp Etheria tính toán, mô phỏng và đánh giá hàng loạt khả năng có thể xảy ra trước khi đưa ra phương án có xác suất thành công cao nhất. Sai số của Blessing cực kỳ thấp, gần như không đáng kể nếu Etheria có đủ dữ liệu cần thiết.
-
-Calculation không cho phép Etheria nhìn thấy tương lai hay biết những điều bản thân chưa từng biết. Mọi kết quả đều dựa trên những thông tin mà cô thu thập được thông qua quan sát, Mana, kinh nghiệm và tình hình thực tế.
-
-Trong khoảng **1–2 giây tập trung**, Etheria có thể mô phỏng gần như toàn bộ những khả năng có thể xảy ra của một tình huống, kể cả những biến số rất nhỏ hoặc tưởng chừng phi lý.
-
-Ví dụ:
-
-- Thời tiết bất ngờ thay đổi.
-- Đối thủ vô tình trượt chân.
-- Một người bất chợt hắt hơi.
-- Địa hình thay đổi.
-- Đồng đội mắc sai sót.
-- Mana của đối phương dao động.
-
-Tất cả đều được Blessing đưa vào quá trình tính toán để lựa chọn phương án tối ưu nhất.
-
-Đổi lại, **1–2 giây** cũng chính là điểm yếu lớn nhất của Etheria.
-
-Trong chiến trường, khoảng thời gian ấy đủ để rất nhiều tình huống nguy hiểm xảy ra. Vì vậy Etheria hiếm khi chiến đấu một mình và thường được đồng đội bảo vệ trong lúc hoàn thành quá trình tính toán.
-
----
-
-## Combat Style
-
-Etheria là một pháp sư thiên về **điều khiển chiến trường và hỗ trợ**.
-
-Cô ưu tiên sử dụng Magic tầm xa để khống chế, hỗ trợ đồng đội và kiểm soát toàn bộ diễn biến trận chiến thay vì trực tiếp lao vào giao chiến.
-
-Mặc dù vậy, Etheria vẫn sở hữu trình độ kiếm thuật rất cao.
-
-Thanh Katana của cô mang tên **Kaminari**, thường được cường hóa bằng Magic thuộc tính Điện nhằm tăng tốc độ và sức cắt khi buộc phải chiến đấu cận chiến.
-
-Do thể chất phù hợp với Magic hơn kiếm thuật, Etheria chỉ sử dụng Kaminari để tự vệ hoặc trong những tình huống không còn lựa chọn nào khác.
-
-Phong cách chiến đấu của Etheria luôn hướng tới ba mục tiêu:
-
-- Kết thúc trận chiến nhanh nhất.
-- Giảm thiểu thiệt hại xuống mức thấp nhất.
-- Bắt sống đối phương nếu có thể.
-
-Etheria không thích giết người và chỉ lựa chọn điều đó khi hoàn toàn không còn phương án khác.
-
-Trong Hands of God, Etheria nổi tiếng là người có khả năng phân tích, chỉ huy và hỗ trợ chiến trường xuất sắc nhất. Khi cô thực sự nghiêm túc, ngay cả những thành viên mạnh mẽ khác cũng có thể cảm nhận được một áp lực vô hình bao trùm chiến trường.
-
-Đó là thứ áp lực đủ lớn để ngay cả Fishy cũng lựa chọn... chạy trước.
-
----
-
-# VIII. Background
-
-Etheria sinh ra trong một bộ tộc **Kitsune** vô cùng hiếm.
-
-Ngay từ khi còn chưa mở mắt sau khi sinh, bộ tộc đã xác nhận rằng Etheria là cá thể duy nhất có khả năng đạt tới **cảnh giới Cửu Vĩ (Nine-Tailed Kitsune)**.
-
-Chính vì điều đó, Etheria không còn được xem như một đứa trẻ bình thường.
-
-Cô bị nuôi dưỡng như một vị thần.
-
-Để bảo đảm Etheria không hình thành bất kỳ mối liên kết tình cảm nào có thể làm "ô uế" sự trong sạch mà bộ tộc mong muốn, cha mẹ ruột của cô đã bị xử lý từ trước khi Etheria có thể nhận thức được sự tồn tại của họ.
-
-Etheria lớn lên mà không hề biết tình thân là gì.
-
-Không gia đình.
-
-Không bạn bè.
-
-Không tự do.
-
-Suốt quãng thời gian ấy, Etheria dần tin rằng sự tồn tại của bản thân chính là một điềm gở, rằng đáng lẽ mình không nên được sinh ra.
-
-Sau khi rời khỏi bộ tộc và lang thang một mình, Etheria chỉ còn mong muốn được chết để kết thúc cuộc đời của mình.
-
-Chính vào thời điểm đó, cô gặp God.
-
-Khi Etheria khẳng định bản thân là một điềm gở không nên tồn tại, God chỉ đáp lại bằng một câu duy nhất.
-
-> **"Ngươi sai rồi."**
-
-God giải thích rằng nếu một thực thể tối cao như chính mình đã khẳng định điều đó, thì Etheria không phải một điềm gở.
-
-Thay vì ban cho cô câu trả lời về ý nghĩa cuộc sống, God đưa ra một lời đề nghị.
-
-Hãy đứng dậy.
-
-Tiếp tục hành trình cùng God.
-
-Và tự mình tìm ra liệu bản thân có thực sự xứng đáng được sống hay không.
-
-Etheria đã lựa chọn đi theo God ngay ngày hôm đó.
-
-Không phải vì cô đã tìm được câu trả lời.
-
-Mà bởi vì lần đầu tiên trong cuộc đời, có một người phủ nhận toàn bộ những gì cô từng tin về chính mình.
-
----
-
-# Daily Life & Trivia
-
-Trong sinh hoạt thường ngày, Etheria luôn duy trì lối sống ngăn nắp và điều độ.
-
-Cô thường thức dậy rất sớm để kiểm tra sổ sách, chuẩn bị công việc, ăn sáng và tập thể dục nhẹ trước khi bắt đầu một ngày mới.
-
-Etheria thích đọc những cuốn sách rất đời thường như cách pha trà, làm bánh, chăm sóc cây cối hoặc các kỹ năng sinh hoạt hằng ngày. Cô cũng biết may vá, thích đan len và dành nhiều thời gian để chăm sóc hoa cùng cây cảnh.
-
-Một trong những thói quen nhỏ của Etheria là **xoa đầu những người nhỏ tuổi hơn mình**. Đây gần như đã trở thành phản xạ tự nhiên mỗi khi cô cảm thấy ai đó đáng yêu hoặc cần được động viên.
-
-Etheria đặc biệt yêu thích việc khám phá những loại Magic đời thường và kỳ lạ.
-
-Thay vì chỉ nghiên cứu những phép thuật mạnh mẽ, cô lại rất hứng thú với các Magic có công dụng hết sức... ngớ ngẩn.
-
-Chẳng hạn như:
-
-- Magic khiến người sử dụng không ngáy khi ngủ.
+- Magic khiến người dùng không ngáy khi ngủ.
 - Magic giúp nước tiểu trong hơn.
 - Magic đánh rắm không mùi, không tiếng và không vị.
 
-Đối với Etheria, những Magic tưởng chừng vô dụng ấy lại là minh chứng rằng Magic có thể khiến cuộc sống của con người trở nên tiện lợi và thú vị hơn theo vô số cách khác nhau.
+Cô xem những Magic tưởng chừng ngớ ngẩn ấy là một biểu hiện của sự phong phú và tiện ích trong nền văn minh ma pháp.
 
-Ngoài ra, Etheria có thể chủ động tắt khả năng đọc suy nghĩ thông qua Mana của mình. Tuy nhiên, nếu bản năng cảm thấy một người đáng nghi hoặc có ý đồ xấu, cô sẽ gần như vô thức kích hoạt khả năng này để xác nhận trước khi tiếp tục giao tiếp với họ. Đây cũng là một trong những lý do khiến rất ít người có thể che giấu được mục đích thật sự trước mặt Etheria.
+## VI. Relationships
 
----
+### God
 
-# IX. Relationships
+God là người đầu tiên phủ nhận niềm tin rằng Etheria là một điềm gở không đáng tồn tại. Cô dành sự kính trọng, biết ơn và trung thành sâu sắc cho ông.
 
-## God
+Cô mong muốn God nhận ra những người đồng hành là gia đình. Cô vẫn có thể góp ý một cách tôn trọng, không chỉ im lặng đồng ý.
 
-Đối với Etheria, God là vị ân nhân đã cứu rỗi cuộc đời mình.
+Hành trình God thay đổi cách nhìn đối với các Hands được tác giả dự kiến phát triển rõ hơn sau các ngoại truyện Etheria và Fishy, đặc biệt thông qua những mẩu truyện nhỏ. Không gộp sự phát triển ấy ngay vào thời điểm God mới tuyển chọn nhóm.
 
-Nếu trước đây Etheria tin rằng bản thân là một điềm gở không nên tồn tại thì chính God là người đầu tiên phủ nhận điều đó và cho cô cơ hội để tiếp tục sống.
+### Fishy
 
-Vì vậy, Etheria dành cho God lòng trung thành tuyệt đối cùng sự kính trọng sâu sắc.
+[[Fishy]] là người được Etheria chăm sóc nhiều nhất, như một em gái tinh nghịch. Etheria từng lúng túng trước cảm xúc của Fishy nhưng dần học cách an ủi, bộc lộ cảm xúc thật và quan tâm một cách tự nhiên.
 
-Mặc dù vậy, Etheria không phải là người chỉ biết im lặng đồng ý.
+Fishy thường thư giãn nhờ hương thơm và sự an toàn Etheria mang lại, có thể ngủ gục trong lòng cô; thỉnh thoảng cõng Etheria hoặc để cô ngồi trên vai khi di chuyển.
 
-Nếu nhận thấy God có điều gì chưa hợp lý, cô vẫn sẽ chân thành góp ý bằng sự tôn trọng cao nhất. Ngay cả khi biết bản thân có thể bị God khiển trách, Etheria vẫn sẽ nói ra suy nghĩ của mình nếu điều đó giúp God nhận ra một góc nhìn khác.
+Etheria thường chiều Fishy miễn không làm điều quá đáng hoặc ảnh hưởng nhiệm vụ. Cách nhắc nhở đặc trưng là im lặng khoảng một đến hai phút (Silence Treatment); Fishy thường nhận ra lỗi và chủ động xin lỗi. Đây là mô tả hành vi trong hồ sơ, không phải cách cô luôn giải quyết mọi mâu thuẫn.
 
-Một trong những mong muốn lớn nhất của Etheria là có thể khiến God thực sự xem Hands of God là gia đình thay vì chỉ là những thuộc hạ.
+Fishy đặc biệt nghe lời Etheria. Cô cũng là người khiến Etheria lần đầu thể hiện rõ sự bực bội, bất lực và niềm vui không cần giả vờ.
 
----
+Etheria từng kể quá khứ của mình trước khi xảy ra To the Past and Beyond. Fishy ngủ trong lòng cô khi cô kể bên đống lửa; không mặc định Fishy nhớ được toàn bộ.
 
-## Fishy
+### Mikaki
 
-Fishy là người được Etheria chăm sóc nhiều nhất trong Hands of God.
+Ban đầu Etheria nhận ra thói quen, giọng điệu và ánh mắt Fishy có sự khác biệt, nghi ngờ có sự hiện diện khác chứ không chỉ là đa nhân cách, nhưng chưa biết danh tính [[Mikaki]].
 
-Tính cách ngẫu nhiên và khó đoán của Fishy khiến Etheria phải để mắt đến rất nhiều trong cuộc sống thường ngày, nhưng cô chưa từng xem điều đó là phiền phức.
+Etheria vẫn quan tâm đến Fishy và sự hiện diện ấy mà không can thiệp quá sâu. Về sau, cô góp phần giúp Mikaki không tự khép mình chỉ vì Fishy.
 
-Etheria thường chiều Fishy theo cách riêng của mình, miễn là Fishy không làm điều gì quá đáng hoặc gây ảnh hưởng đến nhiệm vụ.
+Etheria có thể cùng Mikaki nghiên cứu những cấu trúc phức tạp dựa trên tri thức Trái Đất và khả năng phân tích của mình. Sau ngoại truyện Fishy, God cùng Etheria tạo một bản thể Mana rỗng để Mikaki có thể hiện diện riêng mà vẫn giữ liên kết với Fishy.
 
-Thay vì trách phạt bằng bạo lực, Etheria thường lựa chọn **Silence Treatment**.
+Xem [[Mikaki]] và [[To the Past and Beyond]] để tránh nhầm cơ chế Staff của Empo với bản thể Mana của Mikaki.
 
-Chỉ cần Etheria đột nhiên im lặng và không nói chuyện khoảng một đến hai phút, Fishy đã đủ nhận ra mình vừa làm điều gì đó sai và sẽ chủ động xin lỗi.
+### Người mẹ không cùng huyết thống
 
-Đây cũng là một trong số rất ít cách có thể khiến Fishy ngoan ngoãn gần như ngay lập tức.
+Trong bộ tộc Kitsune có một người phụ nữ mà Etheria từng coi như mẹ. Bà từng xoa đầu và dỗ dành Etheria, góp phần thúc đẩy cô bỏ chạy trong đêm biến cố thay vì nán lại vì sợ thế giới bên ngoài.
 
-Fishy cũng là người nghe lời Etheria nhất trong toàn bộ Hands of God.
+Về sau, Etheria bắt chước cách bà chăm sóc mình để an ủi Fishy. Tên, xuất thân, quan hệ chính xác và số phận người phụ nữ chưa chốt; không mặc định bà là mẹ ruột, có huyết thống hoặc đã chết.
 
----
+### Thành viên số 8
 
-## Phó chỉ huy
+Người đàn ông được tạm gọi bằng số 8 trong brainstorm thời kỳ đầu của nhóm có ảnh hưởng đến việc các cá nhân bắt đầu trò chuyện, chia sẻ và phối hợp với nhau.
 
-Etheria xem vị Phó chỉ huy như một người em trai.
+Trước đó Etheria chỉ cười và cư xử xã giao. Những cuộc trò chuyện, bữa ăn và sự gắn bó dần hình thành sau khi ông xuất hiện khiến cô bắt đầu cảm thấy có trách nhiệm với những người đi cùng mình.
 
-Hai người phối hợp với nhau rất ăn ý trong công việc, đặc biệt là những vấn đề liên quan đến tổ chức, điều phối nhiệm vụ và xử lý các tình huống khẩn cấp.
+Không tự gán số 8 vào danh sách chính thức hiện tại, tên, thời điểm rời nhóm hoặc toàn bộ tuyến truyện của ông khi đang cập nhật riêng Etheria.
 
-Nếu God vắng mặt, Etheria luôn sẵn sàng hỗ trợ Phó chỉ huy để duy trì hoạt động ổn định của Hands of God.
+### Phó chỉ huy và những Hands khác
 
----
+Etheria xem vị phó chỉ huy như em trai; hai người phối hợp ăn ý về tổ chức, điều phối nhiệm vụ và xử lý tình huống khẩn cấp. Khi God vắng mặt, cô hỗ trợ phó chỉ huy duy trì hoạt động.
 
-## Những Hands khác
+Cô cư xử công bằng, ít thiên vị trong công việc và thường là người chị hoặc người mẹ trong mắt các thành viên, dù không lớn tuổi nhất. Ngoài Fishy, hồ sơ cũ ghi cô còn thường phải nhắc nhở hai thành viên khác vì thói quen phiền phức; chưa xác định danh tính.
 
-Etheria không có khái niệm thân hay ghét một thành viên cụ thể.
+Các thành viên đều có quá khứ buồn. Khi chia sẻ, họ không phán xét nhau mà ngày càng xích lại gần.
 
-Theo cô, mỗi Hands of God đều có cá tính và vai trò riêng nên không cần thiết phải so sánh.
+### Mani & Akiko
 
-Tuy nhiên, ngoài Fishy, Etheria còn thường xuyên phải nhắc nhở thêm hai thành viên khác vì những thói quen hoặc hành động khá... phiền phức trong sinh hoạt hằng ngày.
+- [[Mani]] có họ hàng xa với Etheria. Nhánh huyết thống và mức độ quan hệ chưa xác định; không mặc định hai người biết nhau từ nhỏ.
+- [[Akiko]] là một đối trọng chiến thuật đáng chú ý. Etheria thiên về thu thập dữ liệu và tính phương án tối ưu; Akiko thiên về thử nghiệm, điều chỉnh và tạo các phương án nối tiếp. Chưa suy ra kết quả một trận đối đầu.
 
----
+## VII. History
 
-# X. Abilities
+### Kitsune Village
 
-## Mana Perception
+Etheria sinh ra trong một bộ tộc Kitsune hiếm. Ngay từ khi chưa mở mắt, cô được xác định là cá thể duy nhất trong bộ tộc có tiềm năng đạt cảnh giới Cửu Vĩ.
 
-Etheria có khả năng đọc được trạng thái tinh thần và suy nghĩ của người khác thông qua Mana.
+Cô bị nuôi dưỡng như một vị thần thay vì đứa trẻ bình thường. Theo hồ sơ cũ, cha mẹ ruột đã bị bộ tộc xử lý trước khi cô có thể nhận thức được sự hiện diện của họ, nhằm loại bỏ những liên kết tình cảm có thể ảnh hưởng tới sự "trong sạch" theo tập tục. Số phận chính xác của họ cần làm rõ.
 
-Khả năng này không phải là đọc toàn bộ ký ức hay tâm trí, mà là cảm nhận những suy nghĩ, cảm xúc và ý định đang được Mana phản ánh ở thời điểm hiện tại.
+Bộ tộc buộc Etheria ngồi tại vị trí thờ phụng, luôn mỉm cười và nói những điều trái lòng mình. Dù bị hạn chế tự do, cô từng có một người phụ nữ mà mình coi như mẹ, được người đó dỗ dành và chăm sóc. Chi tiết mới thay thế mô tả cũ rằng Etheria chưa từng biết đến tình thân.
 
-Etheria có thể chủ động tắt khả năng này nếu muốn.
+### Đêm chạy trốn
 
-Tuy nhiên, khi trực giác khiến cô nghi ngờ một ai đó, bản năng của Etheria sẽ gần như tự động kiểm tra Mana của người đó trước khi tiếp tục tin tưởng hoặc đưa ra quyết định.
+Khi Etheria khoảng ba tuổi, một toán cướp tấn công và tàn sát ngôi làng.
 
-Nhờ vậy, rất ít người có thể che giấu mục đích thật sự trước mặt Etheria.
+Cô không đủ sức ngăn chặn toàn bộ thảm kịch; theo tác giả, cô ít nhất đã có thể kéo một số người đi cùng nhưng lựa chọn bỏ chạy. Người phụ nữ mà Etheria xem như mẹ góp phần thúc đẩy cô rời đi khi cô sợ thế giới bên ngoài.
 
----
+Etheria sử dụng năng lực tàng hình để thoát. Trong khi chạy, cô vấp ngã trên nền tuyết trắng. Nụ cười vẫn hiện diện trên mặt dù nước mắt rơi.
 
-## Intelligence
+Cô về sau tự trách vì đã không cứu thêm người, vì đã không làm tròn nghĩa vụ và vì phản xạ mỉm cười ấy. Mặc cảm tăng khi cô lớn lên. Không khẳng định cô vui vì dân làng chết hay có chủ đích gây ra cuộc tấn công.
 
-Etheria được xem là người thông minh nhất trong Hands of God.
+### Meeting God
 
-Khả năng tư duy của cô không chỉ đến từ Blessing Calculation mà còn đến từ kinh nghiệm, sự bình tĩnh và thói quen quan sát mọi việc từ nhiều góc độ khác nhau.
+Sau khi rời bộ tộc, Etheria lang thang trong trạng thái tuyệt vọng, tin rằng bản thân là điềm gở không đáng sống.
 
-Etheria rất hiếm khi đưa ra quyết định hấp tấp.
+God đáp lại:
 
-Trước khi hành động, cô luôn cố gắng đánh giá đầy đủ tình hình để lựa chọn phương án đạt hiệu quả cao nhất với mức thiệt hại thấp nhất.
+> "Ngươi sai rồi."
 
----
+Ông khẳng định một thực thể tối cao như mình đã phủ nhận điều đó. Thay vì trao câu trả lời sẵn, God đề nghị cô tiếp tục hành trình cùng ông, tự tìm câu trả lời về giá trị của bản thân.
 
-## Swordsmanship
+Etheria chọn đi theo God; ban đầu cô muốn khám phá thế giới và có sự bảo đảm an toàn.
 
-Mặc dù thiên về Magic, Etheria vẫn sở hữu trình độ kiếm thuật rất cao.
+### The Journey after Broken Blade
 
-Thanh Katana **Kaminari** chủ yếu được sử dụng để tự vệ hoặc khi đối thủ buộc cô phải bước vào cận chiến.
+Sau Broken Blade, God bắt đầu tìm những người có tố chất để đồng hành và xây dựng vương quốc. Khi ấy nhóm chưa mang tên Hands of God, chưa được đặt số hiệu chính thức.
 
-Etheria thường kết hợp kiếm thuật cùng Magic thuộc tính Điện để tăng tốc độ, khả năng áp sát và uy lực của từng nhát chém.
+Etheria ban đầu rất xã giao, dần làm quen với các thành viên qua những buổi trò chuyện, bữa ăn và tương tác sau khi người đàn ông tạm gọi là số 8 xuất hiện.
 
----
+Trong một lần ngủ chung khi trời sấm, Etheria an ủi Fishy bằng cử chỉ mà người mẹ không cùng huyết thống từng làm. Cô cảm nhận niềm vui và dần học cách bộc lộ cảm xúc thật.
+
+Etheria cũng kể quá khứ với cả nhóm bên đống lửa. Fishy khi ấy ngủ trong lòng cô, được cô vuốt nhẹ như vuốt mèo. Những người đồng hành không phán xét nhau.
+
+Thứ tự chính xác giữa các đêm lửa trại, đêm giông và từng lần tuyển thành viên chưa chốt; xem [[Etheria - Side Story]].
+
+### Present & Beyond
+
+Etheria trở thành một Hand of God, phụ trách tài chính, hành chính và hỗ trợ chiến trường. Cô tiếp tục gắn bó với Fishy, Mikaki, các Hands và God.
+
+Cô vẫn có nụ cười thường trực nhưng dần không cần giả vờ hoàn hảo mọi lúc. Tình cảm gia đình được thể hiện qua những việc đời thường; xem [[God - Short Stories]].
+
+## VIII. Blessing & Abilities
+
+### Calculation
+
+|Field|Information|
+|---|---|
+|Type|Passive Blessing|
+|Origin|God ban|
+|Function|Phân tích, xử lý và mô phỏng một lượng lớn thông tin|
+|Focus Time|Khoảng 1–2 giây tập trung cho việc mô phỏng tình huống sâu|
+|Limitation|Phụ thuộc vào dữ liệu có được; không nhìn thấy tương lai|
+
+Calculation hoạt động tương tự siêu máy tính sinh học: Etheria tính toán, mô phỏng và đánh giá nhiều khả năng, lựa chọn phương án có xác suất thành công cao nhất trong phạm vi thông tin biết được.
+
+Cô có thể xét các biến số nhỏ như đối thủ trượt chân, hắt hơi, thay đổi thời tiết/địa hình, sai sót đồng đội hoặc dao động Mana. Sai số có thể rất thấp khi dữ liệu đủ, nhưng không mặc định tuyệt đối chính xác hay toàn tri.
+
+Khoảng 1–2 giây tập trung là một điểm yếu thực tế trên chiến trường. Etheria thường cần đồng đội bảo vệ trong thời gian này và hiếm khi chiến đấu đơn độc.
+
+### Mana Perception
+
+Etheria có thể cảm nhận trạng thái tinh thần, cảm xúc, ý định và xu hướng suy nghĩ hiện đang được Mana phản ánh. Cô không đọc được toàn bộ ký ức hoặc từng câu chữ như God.
+
+Cô có thể chủ động tắt khả năng này. Nếu cảm thấy ai đó đáng nghi, bản năng có thể khiến cô gần như vô thức kích hoạt để kiểm tra.
+
+### Intelligence
+
+Etheria được xem là người thông minh nhất trong Hands theo hồ sơ hiện tại. Điều đó không chỉ đến từ Blessing mà còn đến từ kinh nghiệm, sự bình tĩnh và khả năng nhìn sự việc từ nhiều góc độ.
+
+Cô hiếm khi quyết định hấp tấp, thường tìm giải pháp đạt hiệu quả cao với thiệt hại thấp.
+
+### Kitsune Abilities
+
+Etheria có khả năng tàng hình ít nhất từ thời thơ ấu, đã sử dụng khi chạy trốn. Cơ chế, giới hạn và phân loại năng lực chưa chốt.
+
+Số đuôi có thể thay đổi theo mức độ cô bộc lộ sức mạnh. Mốc tám đến chín đuôi là mô tả hiện có; chưa xác định tiêu chuẩn chính xác của cảnh giới Cửu Vĩ hay tác động định lượng của từng đuôi.
+
+## IX. Combat Profile
+
+Etheria là pháp sư thiên về điều khiển chiến trường, hỗ trợ đồng đội và Magic tầm xa. Cô có kiếm thuật rất cao nhưng thể chất thích hợp với Magic hơn.
+
+**Weapon:** Katana Kaminari, thường cường hóa bằng Magic thuộc tính Điện để tăng tốc độ, khả năng áp sát và sức cắt. Cô chủ yếu dùng khi tự vệ hoặc buộc phải cận chiến.
+
+Mục tiêu trong chiến đấu:
+
+- Kết thúc nhanh nhất có thể.
+- Giảm thiểu thiệt hại.
+- Bắt sống đối thủ nếu khả thi; chỉ giết khi không còn lựa chọn khác.
+
 ### Battlefield Habit
 
-Một trong những hình ảnh quen thuộc nhất của Etheria trên chiến trường là việc cô **đột nhiên đứng yên trong khoảng một đến hai giây**.
+Etheria đôi khi đứng yên khoảng một đến hai giây để Calculation xử lý lượng dữ liệu thu được. Với đối phương, đây có thể là sơ hở; với các Hands, đó là tín hiệu quen thuộc. Họ thường không làm gián đoạn và có thể hỗ trợ bảo vệ cô.
 
-Trong khoảng thời gian ấy, Etheria sẽ hoàn toàn tập trung để Blessing **Calculation** xử lý toàn bộ lượng thông tin mà cô đã thu thập được, mô phỏng hàng loạt khả năng có thể xảy ra và lựa chọn phương án có xác suất thành công cao nhất.
+Nếu Etheria bình tĩnh đứng yên, cô thường đã tính tới khả năng bản thân không bị hạ gục trong khoảng thời gian ấy; điều này không bảo đảm rằng mọi dự đoán đều đúng.
 
-Đối với kẻ địch, đây thường bị xem là một sơ hở.
-
-Đối với Hands of God, đó lại là tín hiệu quen thuộc.
-
-Không một ai cố ý làm gián đoạn Etheria trong thời điểm này, bởi họ hiểu rằng mọi hành động tiếp theo của cô đều đã được tính toán cẩn thận.
-
-Nếu Etheria vẫn bình tĩnh đứng yên, điều đó cũng đồng nghĩa với việc cô đã tính đến khả năng bản thân sẽ không bị hạ gục trong khoảng thời gian ấy.
-
-Sau khi hoàn tất quá trình Calculation, Etheria thường chỉ đưa ra những chỉ thị rất ngắn gọn.
+Sau khi hoàn thành phép tính, cô đưa ra chỉ thị ngắn gọn:
 
 > "Fishy, ba bước bên trái."
 
@@ -366,37 +289,28 @@ Sau khi hoàn tất quá trình Calculation, Etheria thường chỉ đưa ra nh
 
 > "Được rồi."
 
-Không cần giải thích thêm.
+Đồng đội tin tưởng khả năng phân tích của cô. Khi Etheria thật sự nghiêm túc, ngay cả Fishy cũng có thể chọn chạy trước.
 
-Những Hands of God khác sẽ lập tức hành động, bởi họ tin tưởng tuyệt đối vào khả năng tính toán của Etheria.
-
----
 ### Expression
 
-Etheria gần như luôn giữ một nụ cười rất nhẹ trên môi.
+Một quy tắc ngầm của các Hands:
 
-Dù đang làm việc, uống trà, trò chuyện hay chỉ đơn giản là quan sát mọi người, nụ cười ấy hiếm khi biến mất.
+> "Nếu Etheria thôi cười, tức là tình hình đã nghiêm trọng đến mức không còn chỗ cho sự lạc quan nữa."
 
-Chính vì vậy, trong Hands of God tồn tại một "quy tắc ngầm" không ai nói ra.
+Fishy nghiêm túc khi thấy điều này vì hiểu tình huống không còn bình thường, không chỉ vì sợ Etheria.
 
-> **Nếu Etheria thôi cười, tức là tình hình đã nghiêm trọng đến mức không còn chỗ cho sự lạc quan nữa.**
+## X. Pending Lore
 
-Ngay cả Fishy, người thường ngày vô tư và khó đoán, cũng sẽ lập tức nghiêm túc khi nhận ra nụ cười ấy biến mất.
+- [ ] Tuổi hiện tại khoảng 31, mốc sinh 21/08, tuổi chạy trốn ba tuổi, thời gian lang thang, gặp God và gia nhập Hands.
+- [ ] Tên và số phận cha mẹ ruột; nội dung cụ thể của tập tục bộ tộc.
+- [ ] Tên, quá khứ và số phận người phụ nữ Etheria coi như mẹ.
+- [ ] Diễn biến cuộc tấn công, khả năng cứu người và lý do cô chỉ bỏ chạy; không biến tự trách thành sự quy lỗi khách quan.
+- [ ] Năng lực tàng hình, cơ chế đuôi và đạt Cửu Vĩ.
+- [ ] Thứ tự các đêm lửa trại, đêm giông, tuyển chọn và thành lập Hands.
+- [ ] Danh hiệu The Gentle Fox / Dangerous Gentle và số lượng Hands theo từng thời kỳ.
+- [ ] Vì sao Etheria cần caffeine kể cả khi ít dùng Blessing.
+- [ ] Giới hạn Calculation, Mana Perception và mức độ hỗ trợ bản thể Mikaki.
+- [ ] Nhánh họ hàng xa với Mani.
+- [ ] Tên, kết thúc và chương hồi chính thức của ngoại truyện.
 
-Không phải vì sợ Etheria.
-
-Mà bởi Fishy hiểu rằng, nếu Etheria không còn đủ bình tĩnh để mỉm cười, thì điều sắp xảy ra chắc chắn không còn là một vấn đề bình thường nữa.
-
----
-# XI. Trivia
-
-- Etheria luôn giữ nụ cười rất nhẹ trên khuôn mặt trong hầu hết mọi tình huống.
-- Câu cửa miệng của cô là **"Ôi chao..."**
-- Etheria thích trẻ con và thường vô thức xoa đầu những người nhỏ tuổi hơn mình.
-- Cô không sợ ma hay côn trùng.
-- Etheria biết hát và cũng biết chơi nhạc cụ.
-- Khi say, Etheria trở nên dịu dàng và chiều chuộng mọi người hơn bình thường, đôi khi còn mè nheo nhẹ như một người mẹ đang làm nũng.
-- Etheria rất thích khám phá những loại Magic kỳ lạ và có phần... vô nghĩa trong sinh hoạt hằng ngày.
-- Cô tin rằng chính những Magic nhỏ bé ấy mới thể hiện được sự phong phú thật sự của nền văn minh ma pháp.
-- Mặc dù nổi tiếng thông minh, Etheria vẫn dành thời gian đọc những quyển sách rất đời thường như làm bánh, pha trà hay chăm sóc cây cối.
-- Trong Hands of God, nếu Fishy là người khiến Etheria phải để mắt nhiều nhất thì Etheria cũng chính là người mà Fishy nghe lời nhất.
+Related: [[Etheria - Side Story]], [[God - Short Stories]], [[Fishy]], [[Mikaki]], [[Mani]], [[Akiko]], [[God]], [[Hands of God History]], [[Hands of God Overview]].

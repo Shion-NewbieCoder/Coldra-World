@@ -1,1215 +1,599 @@
-# I. Basic Information
-
-
-> Mani Matilda là một nữ chiến binh thuộc chủng tộc Hybrid (Demi-Fox Girl), nổi tiếng bởi niềm đam mê chiến đấu cùng sức mạnh thể chất vượt trội. Với danh hiệu **"Battle Maniac"**, cô luôn tìm kiếm những đối thủ đủ mạnh để có thể chiến đấu hết mình, đồng thời không ngừng vượt qua giới hạn của bản thân.
-
----
-
-## Full Name
-
-**Mani Matilda**
-
----
-
-## Nickname
-
-**Lida**
-
----
-
-## Title
-
-**Battle Maniac**
-
----
-
-## Gender
-
-Female
-
----
-
-## Age
-
-21
-
----
-
-## Date of Birth
-
-08/05/XXXX
-
----
-
-## Height
-
-178 cm
-
----
-
-## Weight
-
-68 kg
-
----
-
-## Race
-
-Hybrid (Demi-Fox Girl)
-
----
-
-## Occupation
-
-- Adventurer
-- Warrior
-
----
-
-## Affiliation
-
-None (Independent)
-
----
-
-## Faction
-
-None
-
----
-
-## Rank
-
-S
-
----
-
-## Status
-
-Alive
-
----
-
-## Current Residence
-
-Unknown
-
----
-
-## First Appearance (Lore)
-
-Một nữ chiến binh sở hữu thân hình săn chắc cùng khí chất mạnh mẽ xuất hiện trước mắt mọi người với nụ cười đầy tự tin. Ngay từ lần đầu gặp mặt, Mani đã để lại ấn tượng là một người luôn sẵn sàng lao vào bất kỳ trận chiến nào nếu tìm thấy đối thủ xứng tầm.
-# II. Appearance
-
-> [!info] Overview
-> Mani sở hữu vẻ đẹp của một nữ chiến binh trưởng thành, nơi sự quyến rũ và sức mạnh tồn tại song song. Cơ thể được rèn luyện qua vô số trận chiến mang đến cho cô những đường nét săn chắc cùng nhiều vết sẹo lớn nhỏ – minh chứng cho một cuộc đời chưa từng ngừng chiến đấu. Chỉ cần đứng trước Mani, người khác cũng có thể cảm nhận được khí chất áp đảo cùng bản năng hiếu chiến luôn hiện hữu.
-
----
-
-## Overall Appearance
-
-Mani là một người phụ nữ cao ráo với vóc dáng cân đối và khỏe khoắn. Dù sở hữu thân hình gợi cảm với những đường cong nổi bật, điều gây ấn tượng mạnh hơn cả vẫn là khối cơ bắp săn chắc được tôi luyện qua nhiều năm khổ luyện. Trên cơ thể cô có không ít vết sẹo, mỗi vết đều là dấu tích của một trận chiến mà cô đã vượt qua.
-
-Khuôn mặt của Mani mang vẻ nữ tính nhưng luôn toát lên sự tự tin. Đôi mắt sắc bén cùng nụ cười đầy hứng khởi khiến cô trông như một chiến binh luôn mong chờ trận chiến tiếp theo.
-
----
-
-## Hair Color
-
-Đỏ máu (Blood Red).
-
----
-
-## Hair Style
-
-Mái tóc được cắt ngang vai với phần đuôi hơi rối tự nhiên do quá trình luyện tập và chiến đấu. Mani gần như không dành nhiều thời gian để chăm chút mái tóc của mình, nhưng chính điều đó lại tạo nên vẻ ngoài mạnh mẽ và phóng khoáng.
-
----
-
-## Eye Color
-
-Đỏ nâu (Reddish Brown).
-
----
-
-## Skin Color
-
-Làn da ngăm khỏe khoắn do thường xuyên luyện tập và hoạt động ngoài trời.
-
----
-
-## Body Type
-
-Thân hình săn chắc với tỷ lệ cơ bắp cao nhưng không quá đồ sộ. Những đường cong của cơ thể vẫn được giữ rõ nét, tạo nên vẻ đẹp vừa mạnh mẽ vừa quyến rũ.
-
----
-
-## Clothing
-
-Mani thường lựa chọn những bộ trang phục ôm sát cơ thể nhằm tạo sự linh hoạt khi chiến đấu. Cô không ngại mặc những bộ đồ tôn lên vóc dáng của mình và xem đó đơn giản là sự thoải mái, hoàn toàn không bận tâm đến ánh nhìn của người khác.
-
----
-
-## Accessories
-
-- Một chiếc vòng cổ bằng vàng được chạm khắc biểu tượng đặc biệt.
-- Khuyên tai vàng ở một bên tai.
-
----
-
-## Identifying Features
-
-- Mái tóc đỏ máu nổi bật.
-- Đôi tai cáo mang sắc đỏ pha đen.
-- Chiếc đuôi cáo luôn chuyển động nhẹ phía sau.
-- Nhiều vết sẹo trên cơ thể do chiến đấu.
-
----
-
-## Typical Expression
-
-Phần lớn thời gian, Mani luôn nở nụ cười đầy tự tin và tràn đầy năng lượng. Khi bước vào chiến đấu, ánh mắt của cô lập tức trở nên sắc bén và đầy hứng khởi.
-
----
-
-## Voice
-
-Giọng nói lớn, rõ ràng và đầy nội lực. Dù vẫn giữ được sự trong trẻo của một người phụ nữ, cách nói chuyện của Mani luôn dứt khoát và mạnh mẽ.
-
----
-
-## Aura / Presence
-
-Mani tỏa ra một chiến khí mang sắc đỏ thẫm như máu. Chỉ riêng sự hiện diện của cô cũng đủ khiến người khác cảm thấy áp lực, giống như đang đứng trước một mãnh thú luôn khao khát được chiến đấu.
-
-# III. Personality
-
-> [!info] Overview
-> Mani là mẫu người sống thẳng thắn và luôn hành động theo cảm xúc nhiều hơn lý trí. Cô không thích những kế hoạch quá phức tạp hay những lời nói vòng vo, mà tin rằng sức mạnh và hành động mới là cách chứng minh bản thân. Dù bề ngoài luôn tràn đầy năng lượng và sự tự tin, sâu trong lòng Mani vẫn là một cô gái mong muốn được thấu hiểu, quan tâm và có một nơi để thuộc về.
-
----
-
-## Three Words to Describe
-
-- Confident
-- Straightforward
-- Passionate
-
----
-
-## Personality Overview
-
-Đối với đồng đội, Mani là một người đáng tin cậy trong những tình huống nguy hiểm. Cô sẵn sàng đứng ở tuyến đầu để bảo vệ người khác và hiếm khi do dự trước bất kỳ trận chiến nào.
-
-Tuy nhiên, Mani không phải mẫu người giỏi suy tính. Cô thường giải quyết vấn đề bằng hành động thay vì dành thời gian phân tích, khiến bản thân dễ rơi vào thế bất lợi trước những đối thủ có đầu óc chiến thuật.
-
-Mặc dù sở hữu vẻ ngoài mạnh mẽ và có phần nam tính, Mani vẫn giữ trong mình những cảm xúc rất đỗi bình thường của một cô gái trẻ. Cô thích được quan tâm, thích cảm giác được dựa dẫm vào người mình tin tưởng và luôn mong một ngày có thể gặp được người thực sự hiểu mình.
-
----
-
-## Strengths
-
-- Ý chí kiên cường và gần như không bao giờ bỏ cuộc.
-- Sở hữu tinh thần chiến đấu cực kỳ mạnh mẽ.
-- Có thể giữ bình tĩnh ngay cả trong những trận chiến khốc liệt.
-- Luôn bảo vệ đồng đội nếu họ ở phía sau mình.
-- Càng chiến đấu lâu càng phát huy được toàn bộ sức mạnh.
-
----
-
-## Weaknesses
-
-- Không giỏi lập kế hoạch hay xây dựng chiến thuật.
-- Dễ bị những đối thủ thông minh khai thác điểm yếu.
-- Đôi khi quá tự tin vào sức mạnh của bản thân.
-- Có xu hướng hành động trước rồi mới suy nghĩ sau.
-
----
-
-## Likes
-
-- Đồ ngọt.
-- Luyện tập.
-- Những trận chiến ngang tài ngang sức.
-- Những người đàn ông có phẩm chất tốt và hiền lành.
-- Được người khác quan tâm.
-
----
-
-## Dislikes
-
-- Những kẻ đạo đức giả.
-- Sự hèn nhát và phản bội.
-- Công việc nhà.
-- Phải thức dậy quá sớm.
-
----
-
-## Values
-
-Mani coi trọng sức mạnh, lòng dũng cảm và sự chân thành. Theo cô, một người mạnh không chỉ là người chiến thắng, mà còn là người đủ khả năng bảo vệ những điều mình yêu quý.
-
----
-
-## Hobbies
-
-- Luyện tập.
-- Thi đấu đối kháng.
-- Ngủ nướng.
-- Tìm kiếm đối thủ mạnh.
-
----
-
-## Habits
-
-- Thường xuyên rủ người khác đấu luyện dù mới gặp lần đầu.
-- Có xu hướng ăn mặc rất thoải mái khi ở nhà.
-- Khi hứng thú, chiếc đuôi cáo sẽ vô thức chuyển động liên tục.
-
----
-
-## Fears
-
-- Bị người khác vượt qua ở lĩnh vực mình tự hào nhất.
-- Đánh mất những người quan trọng.
-- Khiến người khác thất vọng vì bản thân không đủ mạnh.
-
----
-
-## Anger Response
-
-Khi nổi giận, Mani gần như ngừng tranh cãi bằng lời nói. Cô sẽ lao thẳng vào đối phương với ý định phân thắng bại ngay lập tức. Trong trạng thái này, cô trở nên cực kỳ khó kiểm soát và thường cần có người đủ tin cậy đứng ra ngăn cản.
-
----
-
-## Emotional Traits
-
-Bên dưới hình ảnh của một nữ chiến binh luôn mỉm cười trước trận chiến là một cô gái khá nhạy cảm. Mani hiếm khi bộc lộ sự yếu đuối của mình trước người khác, nhưng một khi đã hoàn toàn tin tưởng ai đó, cô sẽ không ngần ngại thể hiện mặt mềm yếu và chân thật nhất của bản thân.
-
-# IV. Philosophy
-
-> [!info] Overview
-> Mani tin rằng sức mạnh là nền tảng để bảo vệ mọi thứ quan trọng trong cuộc sống. Theo cô, lòng tốt hay công lý sẽ trở nên vô nghĩa nếu không có đủ sức mạnh để thực hiện chúng. Chính vì vậy, cô không ngừng rèn luyện bản thân, không chỉ để trở thành người mạnh nhất mà còn để không bao giờ phải bất lực nhìn những người mình yêu quý gặp nguy hiểm.
-
----
-
-## Life Philosophy
-
-"Sức mạnh không tồn tại để áp bức kẻ yếu, mà để bảo vệ những người không thể tự bảo vệ chính mình."
-
-Đối với Mani, việc trở nên mạnh mẽ không phải để chứng minh bản thân vượt trội hơn người khác, mà là để có thể đứng lên khi những người quan trọng cần đến cô.
-
----
-
-## Goal
-
-- Trở thành người mạnh nhất mà bản thân có thể đạt tới.
-- Tìm được một người đủ mạnh, đủ đáng tin cậy và xứng đáng trở thành người đồng hành trong suốt cuộc đời.
-
----
-
-## View of Strength
-
-Mani tin rằng sức mạnh là điều cần thiết để đạt được mọi mục tiêu và bảo vệ những điều mình trân trọng. Theo cô, chỉ có sức mạnh mới mang lại quyền lựa chọn và khả năng thay đổi số phận.
-
-Tuy nhiên, cô cũng cho rằng sức mạnh chỉ thật sự có ý nghĩa khi được sử dụng đúng mục đích.
-
----
-
-## View of Justice
-
-Theo Mani, công lý không thể tồn tại nếu không có người đủ sức thực thi nó.
-
-Kẻ mạnh có trách nhiệm bảo vệ kẻ yếu, còn kẻ yếu cũng nên cố gắng trở nên mạnh mẽ hơn thay vì mãi dựa dẫm vào người khác.
-
----
-
-## View of Family
-
-Gia đình là nơi mang lại cảm giác bình yên và là lý do để cô tiếp tục chiến đấu.
-
-Chính vì từng đánh mất gia đình nên Mani càng tin rằng bản thân tuyệt đối không được phép gục ngã khi vẫn còn người đang chờ mình trở về.
-
----
-
-## View of Friendship
-
-Bạn bè là những người đồng hành đáng tin cậy, cùng nhau vượt qua khó khăn và không ngừng trở nên mạnh mẽ hơn.
-
-Mani luôn sẵn sàng đặt niềm tin vào những người đã chứng minh được sự chân thành của mình.
-
----
-
-## View of Death
-
-Cái chết không đáng sợ đối với Mani.
-
-Điều khiến cô sợ hơn cả là phải ra đi khi vẫn còn những người đang chờ đợi mình trở về hoặc chưa hoàn thành những lời hứa còn dang dở.
-
----
-
-## View of Betrayal
-
-Phản bội là hành động không thể tha thứ.
-
-Đối với Mani, một khi niềm tin đã bị phản bội thì gần như không còn cơ hội để hàn gắn như trước.
-
----
-
-## Greatest Desire
-
-Bên cạnh việc trở nên mạnh mẽ hơn, Mani luôn mong một ngày có thể gặp được một người đủ thấu hiểu con người thật của mình và sẵn sàng đồng hành cùng cô trong mọi hoàn cảnh.
-
----
-
-## Absolute Line
-
-Có những điều Mani tuyệt đối sẽ không làm, dù phải trả bất kỳ cái giá nào.
+# Mani Matilda
+
+Mani Matilda là một nữ chiến binh Hybrid (Demi-Fox Girl), mạo hiểm giả Rank S và thành viên đầu tiên của [[Beast Numbers]]. Với danh hiệu **Battle Maniac**, cô nổi tiếng bởi niềm đam mê chiến đấu, thể chất vượt trội và khả năng trở nên mạnh hơn trong những trận chiến kéo dài.
+
+Niềm yêu thích chiến đấu vốn đã là một phần tính cách của Mani từ khi còn nhỏ. Những biến cố trong cuộc đời khiến cô trưởng thành và hiểu thêm giá trị của sức mạnh, chứ không phải là nguyên nhân duy nhất tạo nên Battle Maniac.
+
+> [!note] Tình trạng hồ sơ  
+> Đây là hồ sơ hợp nhất. Thông tin về tuổi, niên đại và các chi tiết chỉ được phục hồi từ tóm tắt brainstorm được giữ riêng tại mục X, chưa mặc định là canon đã chốt.
+
+## I. Basic Information
+
+|Field|Information|
+|---|---|
+|Full Name|Mani Matilda|
+|Nickname|Lida|
+|Childhood Nickname|Battle Fox|
+|Title|Battle Maniac|
+|Gender|Female|
+|Age|Chưa chốt lại (hồ sơ cũ: 21)|
+|Date of Birth|08/05/XXXX|
+|Height|178 cm|
+|Weight|68 kg|
+|Race|Hybrid (Demi-Fox Girl)|
+|Occupation|Adventurer / Warrior|
+|Affiliation|[[Beast Numbers]] — Number 01|
+|Territory|[[Devil Territory]]|
+|Guild Rank|S|
+|Status|Alive|
+|Current Residence|Chưa xác định; thường xuyên di chuyển|
+
+Mani là thành viên đầu tiên của Beast Numbers. Số hiệu 01 thể hiện thứ tự gia nhập chứ không trao cho cô quyền chỉ huy những thành viên khác. Cô vẫn hoạt động với tư cách mạo hiểm giả và có những hành trình riêng ngoài lãnh thổ.
+
+## II. Appearance
+
+Mani cao ráo, sở hữu một thân hình khỏe khoắn với cơ bắp săn chắc nhưng không quá đồ sộ. Vóc dáng cân đối, các đường cong nữ tính và nhiều vết sẹo lớn nhỏ là những đặc điểm nổi bật của cô. Mani không xấu hổ về những vết sẹo trên cơ thể.
+
+- **Hair:** Màu đỏ máu, dài ngang vai, phần đuôi hơi rối. Mani ít dành thời gian chăm chút tóc.
+    
+- **Eyes:** Đỏ nâu, ánh nhìn sắc bén và đầy hứng khởi khi chiến đấu.
+    
+- **Skin:** Ngăm, do thường xuyên luyện tập và hoạt động ngoài trời.
+    
+- **Demi-Fox Features:** Đôi tai cáo đỏ pha đen và một chiếc đuôi cáo thường chuyển động nhẹ. Khi phấn khích, chiếc đuôi vô thức chuyển động nhiều hơn.
+    
+- **Clothing:** Ưa chuộng trang phục ôm sát, linh hoạt, thoải mái khi vận động; không quá quan tâm đến ánh nhìn của người khác.
+    
+- **Accessories:** Vòng cổ vàng chạm khắc một biểu tượng đặc biệt và khuyên tai vàng ở một bên tai. Ý nghĩa biểu tượng chưa được giải thích.
+    
+- **Expression:** Thường nở nụ cười tự tin, hoạt bát.
+    
+- **Voice:** Lớn, rõ ràng, dứt khoát và đầy nội lực.
+    
+- **Aura / Presence:** Chiến khí đỏ thẫm như máu, khiến người đối diện cảm thấy áp lực như đang đứng trước một mãnh thú.
+    
+
+Ấn tượng đầu tiên trong hồ sơ lore: một nữ chiến binh mạnh mẽ luôn sẵn sàng lao vào trận chiến nếu tìm thấy đối thủ xứng tầm.
+
+## III. Personality & Philosophy
+
+### Personality
+
+**Confident · Straightforward · Passionate**
+
+Mani sống thẳng thắn, nhiệt tình và thường hành động trước khi suy nghĩ. Cô không thích những kế hoạch phức tạp hay lời nói vòng vo. Với đồng đội, Mani là người đáng tin cậy, sẵn sàng đứng ở tuyến đầu để bảo vệ họ.
+
+Cô thích thử thách, giao đấu với người mạnh và gần như không bao giờ chịu bỏ cuộc. Mani có thể giữ bình tĩnh ngay cả trong một trận chiến khốc liệt, nhưng điều này không có nghĩa cô kiểm soát tốt mọi cảm xúc. Khi thực sự nổi giận, cô có xu hướng ngừng tranh luận và trực tiếp lao vào đối phương; một người đủ thân thiết và được cô tin tưởng có thể cần đứng ra ngăn cản.
+
+Mani không phải người giỏi lập chiến lược. Sự tự tin quá mức, tính nóng vội và xu hướng giải quyết vấn đề bằng hành động có thể khiến cô gặp bất lợi trước những đối thủ giỏi tính toán. Tuy nhiên, năng lực đọc tình huống trong chiến đấu trực tiếp lại là một trong những thế mạnh của cô.
+
+Phía sau dáng vẻ mạnh mẽ là một người khá nhạy cảm. Mani thích được quan tâm, mong được thấu hiểu, được dựa vào một người mình thực sự tin tưởng và có một nơi để thuộc về. Cô ít để lộ sự yếu đuối trước người khác.
+
+### Values
+
+Mani coi trọng sức mạnh, lòng dũng cảm và sự chân thành. Cô căm ghét thói đạo đức giả, sự hèn nhát, phản bội và việc lợi dụng kẻ yếu.
+
+- **Strength:** Sức mạnh mang lại khả năng lựa chọn, thay đổi số phận và bảo vệ những người quan trọng. Giá trị của nó phụ thuộc vào cách người sở hữu sử dụng.
+    
+- **Justice:** Công lý cần có người đủ sức thực thi. Kẻ mạnh có trách nhiệm bảo vệ kẻ yếu, nhưng người yếu cũng nên nỗ lực trở nên mạnh hơn thay vì mãi dựa dẫm.
+    
+- **Family:** Gia đình là nơi bình yên và là lý do để Mani tiếp tục chiến đấu.
+    
+- **Friendship:** Những người chân thành, đáng tin cậy có thể trở thành người thân đối với cô. Mani sẵn sàng bảo vệ họ bằng cả mạng sống.
+    
+- **Death:** Cô không sợ cái chết bằng việc ra đi khi vẫn còn người chờ mình trở về hoặc lời hứa chưa hoàn thành.
+    
+- **Betrayal:** Một khi niềm tin bị phản bội, Mani gần như không thể tha thứ hay khôi phục mối quan hệ như trước.
+    
+
+### Goals and Fears
+
+Mani muốn trở nên mạnh nhất trong giới hạn mà bản thân có thể đạt được, không nhất thiết phải vượt qua một cá nhân cụ thể. Cô cũng mong tìm được một người đủ mạnh mẽ, đáng tin cậy, thấu hiểu mình và có thể cùng cô đi hết cuộc đời. Cô có thiện cảm với những người đàn ông hiền lành và có phẩm chất tốt.
+
+Những nỗi sợ chính của Mani:
+
+- Mất đi những người quan trọng.
+    
+- Khiến người khác thất vọng vì bản thân chưa đủ mạnh.
+    
+- Bị vượt qua trong lĩnh vực mình tự hào nhất.
+    
+
+### Absolute Lines
 
 - Không phản bội người mình tin tưởng.
+    
 - Không bỏ rơi đồng đội khi họ cần mình.
-- Không lợi dụng sức mạnh để áp bức người yếu hơn.
-- Không đầu hàng khi vẫn còn khả năng đứng dậy chiến đấu.
-# V. Daily Life
+    
+- Không dùng sức mạnh để áp bức kẻ yếu.
+    
+- Không đầu hàng khi vẫn còn có thể đứng dậy chiến đấu.
+    
+
+## IV. Daily Life & Trivia
+
+Ngoài những trận chiến, Mani sống khá đơn giản. Cô thích ăn uống, vận động, ngắm cảnh và nghỉ ngơi; không thích bị gò bó bởi những công việc phức tạp.
+
+### Routine and Habits
+
+- Ghét dậy sớm. Nếu không có việc quan trọng hoặc ai đánh thức, cô thường ngủ nướng rồi tìm đồ ăn ngay sau khi thức dậy.
+    
+- Một ngày thông thường gồm ăn uống, tắm rửa, luyện tập hoặc giao đấu, nghỉ ngơi, ngắm cảnh, ăn tối và có thể tiếp tục luyện tập nếu còn sức.
+    
+- Thường xuyên tự đặt ra các bài tập vượt quá giới hạn hiện tại, đôi khi luyện quá sức.
+    
+- Thích rủ người khác đấu luyện ngay cả khi mới gặp.
+    
+- Có khẩu phần lớn, đặc biệt sau khi luyện tập hay chiến đấu.
+    
+- Ưu tiên nhiệm vụ nguy hiểm, độ khó cao hoặc có phần thưởng tốt; ít hứng thú với nhiệm vụ đơn giản và phần thưởng thấp.
+    
+- Không thích việc nhà; mặc đồ rất thoải mái khi ở nhà.
+    
+- Khi ở một mình hoặc tại nơi an toàn và riêng tư, cô thường ngủ khỏa thân vì thấy thoải mái.
+    
+- Tư thế ngủ xấu, hay lăn lộn; ngáy to khi mệt.
+    
 
-> [!info] Overview
-> Bên ngoài những trận chiến, Mani có một cuộc sống khá đơn giản và phóng khoáng. Phần lớn thời gian của cô đều xoay quanh việc ăn uống, luyện tập và nghỉ ngơi. Cô không thích những công việc quá phức tạp hay gò bó, luôn ưu tiên sự thoải mái trong mọi sinh hoạt hằng ngày.
+### Preferences and Skills
 
----
+|Field|Information|
+|---|---|
+|Favorite Food|Thịt và đồ ngọt|
+|Favorite Drink|Nước|
+|Favorite Color|Đỏ|
+|Favorite Animal|Cáo|
+|Favorite Season|Mùa đông|
+|Favorite Flower|Chưa xác định|
+|Dominant Hand|Phải|
+|Blood Type|Chưa xác định|
+|Zodiac|Chưa xác định|
+|Cooking|Biết nấu, ở mức tạm được|
+|Swimming|Biết|
+|Singing|Rất tệ|
+|Dancing|Cứng nhắc|
+|Alcohol Tolerance|Cao|
 
-## Morning Routine
+## V. Relationships
 
-Mani là một người cực kỳ ghét phải dậy sớm. Nếu không có việc quan trọng hoặc không bị ai đánh thức, cô thường ngủ đến khá muộn mới chịu rời khỏi giường.
+Mani khá cảnh giác với người lạ, đặc biệt sau biến cố Wild Frost. Cô dễ hình thành sự tôn trọng thông qua chiến đấu, nhưng việc thật sự tin tưởng và mở lòng với ai đó cần thời gian.
 
-Sau khi thức dậy, việc đầu tiên cô làm thường là tìm thứ gì đó để ăn trước khi bắt đầu một ngày mới.
+### Family
 
----
+|Character|Relationship|
+|---|---|
+|Garlen|Cha ruột; nhà thám hiểm, con trai của Cido và Nino|
+|Momo|Mẹ ruột; người dân Wild Frost Village|
+|[[Cido]] Matilda|Ông nội ruột và người thầy quan trọng nhất|
+|Nino|Bà nội ruột|
+|[[Etheria]]|Có quan hệ họ hàng xa; nhánh và mức độ huyết thống chưa xác định|
 
-## Daily Routine
+Số phận chính xác của Garlen và Momo sau cuộc tấn công Wild Frost vẫn cần được thống nhất (xem mục X).
 
-Một ngày bình thường của Mani thường diễn ra theo trình tự:
+### Cido
 
-- Thức dậy và ăn sáng.
-- Tắm rửa, thay quần áo.
-- Luyện tập hoặc tìm đối thủ để giao đấu.
-- Nghỉ ngơi và ngắm cảnh.
-- Ăn tối.
-- Tiếp tục luyện tập nếu còn dư sức.
-- Đi ngủ.
+Cido là người có ảnh hưởng sâu sắc nhất đến Mani, không chỉ về võ thuật mà còn về cách sử dụng sức mạnh để sống và bảo vệ người khác. Ở lần đầu gặp gỡ, cô chỉ nghĩ:
 
-Đối với Mani, một ngày không được vận động gần như là một ngày lãng phí.
+> "Lão già này nhìn yếu chết đi được..."
 
----
+Mani ban đầu không tin ông lão có thể dạy mình điều gì. Theo thời gian, sự kiên nhẫn, kinh nghiệm và những sinh hoạt bình thường cùng Cido giúp cô dần đặt niềm tin vào ông.
 
-## Eating Habits
+Cô thường gọi Cido là **Ông già**, chưa từng gọi ông là Thầy. Đó là cách xưng hô thân mật, không mang ý thiếu tôn trọng. Cô cũng đã gọi ông là **ông nội** trong lời chia tay.
 
-Mani có khẩu vị rất lớn, đặc biệt yêu thích các món thịt. Cô có thể ăn nhiều hơn người bình thường sau mỗi buổi luyện tập hoặc trận chiến để bù lại lượng năng lượng đã tiêu hao.
+- **Trust:** ★★★★★ — Absolute.
+    
+- **Respect:** ★★★★★.
+    
+- **Status:** Deceased; thời điểm qua đời cần đồng bộ timeline.
+    
 
-Bên cạnh đó, cô cũng rất thích các món tráng miệng ngọt.
+Cido là người cô tôn trọng nhất và sự mất mát của ông vẫn có ảnh hưởng sâu sắc đến Mani. Hồ sơ cũ ghi rằng sau khi Cido qua đời, cô chưa có ai đủ thân thiết để hoàn toàn mở lòng như với ông; chưa có cập nhật xác định một người khác thay thế vị trí này.
 
----
+### Devil & Beast Numbers
 
-## Sleeping Habits
+Mani là Number 01 của [[Beast Numbers]]. Cô từng dành nhiều thời gian sinh sống, luyện tập và gắn bó với mọi người trong Devil Territory. [[Devil]] là người đứng đầu tổ chức; số hiệu của Mani không mặc định khiến cô trở thành cấp trên của các thành viên khác.
 
-Khi ở một mình hoặc tại nơi mà bản thân cảm thấy an toàn, Mani thường ngủ trong trạng thái khỏa thân vì cho rằng đó là cách thoải mái nhất.
+Cô không có mặt tại Devil Territory khi cặp sinh đôi Vampire (Number 02 và 03) qua đời do một sinh vật từ Rift, vì đang thực hiện hành trình riêng. Mức độ thân thiết với hai thành viên và phản ứng cụ thể của cô khi biết tin chưa được phát triển.
 
-Tư thế ngủ của cô khá xấu, thường xuyên lăn lộn khiến chăn gối bị xáo trộn mỗi khi thức dậy.
+### Akiko
 
----
+Mani là người phát hiện [[Akiko]] trong thời gian cô bé bị giam giữ. Sau đó, cô đưa Akiko về Beast Numbers. Akiko về sau trở thành Number 06.
 
-## Training
+Việc Mani từng bị bắt làm nô lệ và được Cido giúp đỡ là nền tảng quan trọng để phát triển mối quan hệ giữa hai người. Tuy nhiên, chưa xác định Mani đã biết bao nhiêu về Empo hoặc Staff ngay tại lần gặp đầu tiên.
 
-Luyện tập là một phần không thể thiếu trong cuộc sống của Mani.
+### Other Relationships & Reputation
 
-Cô luôn đặt ra những bài tập vượt quá giới hạn hiện tại của bản thân và hiếm khi cho phép mình nghỉ ngơi hoàn toàn. Theo suy nghĩ của cô, chỉ có việc liên tục vượt qua giới hạn mới giúp một người trở nên mạnh hơn.
+- **Closest Person:** Chưa xác nhận người thân thiết nhất hiện tại sau khi Cido mất.
+    
+- **Biggest Rival:** Chưa có; Mani muốn tìm một đối thủ xứng tầm.
+    
+- **Most Hated:** Chưa xác định một cá nhân ở hiện tại.
+    
+- **Wants to Surpass:** Chính bản thân mình.
+    
+- **Wants to Protect:** Những người cô công nhận là bạn bè, đồng đội và gia đình.
+    
+- **Public Reputation:** Mạo hiểm giả thường lao lên tuyến đầu và yêu thích các nhiệm vụ khó, đúng với danh hiệu Battle Maniac.
+    
+- **Enemy Reputation:** Đối thủ nguy hiểm, ngày càng khó đánh bại khi giao tranh kéo dài.
+    
 
----
+## VI. History
 
-## Work
+### 1. Wild Frost Village
 
-Là một mạo hiểm giả, Mani khá kén chọn công việc.
+Wild Frost Village là ngôi làng hẻo lánh nằm giữa một vùng núi tuyết. Xung quanh có nhiều quái thú; các trưởng làng duy trì một kết giới giúp ngôi làng không bị chúng phát hiện như bình thường. Người ngoài vẫn có thể tiếp cận nếu tìm được đường, nhưng địa hình và quái thú khiến hành trình rất nguy hiểm.
 
-Cô hiếm khi nhận những nhiệm vụ đơn giản hoặc có phần thưởng thấp. Thay vào đó, cô luôn ưu tiên các nhiệm vụ nguy hiểm hoặc có độ khó cao để vừa kiếm được nhiều tiền, vừa có cơ hội chiến đấu với những đối thủ mạnh.
+Người dân sống hòa đồng, kiên cường và có thực lực. Wild Frost không phải một cộng đồng yếu đuối hoàn toàn phụ thuộc vào sự bảo hộ từ bên ngoài.
 
----
+Garlen vốn là một nhà thám hiểm, vô tình đi lạc đến ngôi làng và được người dân cứu chữa. Ông chia sẻ kiến thức, giúp đỡ mọi người và thường xuyên tiếp xúc với Momo. Hai người dần yêu nhau rồi nên duyên.
 
-## Free Time Activities
+Mani sinh ra trong một gia đình yêu thương và cộng đồng quý mến cô. Khi còn nhỏ, cô hiền lành, ngây ngô, năng động và rất thích luyện tập với cha mẹ. Người dân và những đứa trẻ khác gọi cô là **Battle Fox**.
 
-Khi không phải chiến đấu hoặc làm nhiệm vụ, Mani thường:
+Garlen vẫn thường rời làng để thám hiểm, sau đó mang kiến thức, những câu chuyện mới về kể cho gia đình và dân làng. Ông cũng mang thảo dược về thăm cha mình là Cido.
 
-- Luyện tập.
-- Nghỉ ngơi.
-- Ngắm cảnh.
-- Tìm kiếm những đối thủ mạnh để giao lưu.
+### 2. The Fall of Wild Frost
 
----
+Trong thời kỳ nạn săn bắt và buôn bán nô lệ Demi-Human lan rộng, xuất hiện những lời đồn về giá trị của máu và nội tạng từ các chủng tộc khác, đặc biệt là Hybrid.
 
-## Bad Habits
+Hendricson, một người giàu có, chủ động nhắm đến Wild Frost. Hắn giả dạng nhà thám hiểm, tiếp cận Garlen và dùng thủ đoạn để biết được sự tồn tại của ngôi làng trong vùng núi tuyết.
 
-- Không thích làm việc nhà.
-- Thường ăn mặc quá thoải mái khi ở nhà.
-- Có xu hướng luyện tập quá sức mà không quan tâm đến tình trạng cơ thể.
+Hendricson lần theo Garlen nhưng mất dấu. Hắn tiếp tục cử người vào núi, chịu nhiều tổn thất trước khi hoàn thành bản đồ và tìm được đường đến làng.
 
----
+Cuộc tấn công được tiến hành. Tiếng động thu hút quái vật, khiến khu vực trở thành một cuộc chiến hỗn loạn. Mani tuy muốn làm gì đó nhưng bất lực trước tình hình.
 
-## What Others Usually See
+> [!note] Khoảng trống trong nguồn  
+> Phần lời kể trực tiếp của tác giả trong hội thoại lưu trữ dừng giữa biến cố này. Các sự kiện về nhóm trẻ sống sót, số phận cha mẹ Mani và diễn biến sau đó được giữ ở mục X để đối chiếu trước khi xác lập bản kể chính thức.
 
-Trong mắt người khác, Mani là một cô gái hoạt bát, tràn đầy năng lượng và luôn mỉm cười.
+### 3. Slavery and Awakening
 
-Sự tự tin, tinh thần cạnh tranh và niềm đam mê chiến đấu khiến cô luôn trở thành tâm điểm mỗi khi xuất hiện.
+Mani từng sống dưới thân phận nô lệ và bị Hendricson giam giữ, hành hạ cả về thể xác lẫn tinh thần. Trong giai đoạn bị dồn đến giới hạn, cô tự thức tỉnh Blessing **Brute Force** và thoát khỏi nơi giam cầm.
 
----
+Diễn biến chính xác của thời kỳ này, bao gồm các lần bị bắt hoặc mua bán, cái chết của Hendricson, sự biến đổi trong lần thức tỉnh và việc Mani đến vùng núi gặp Cido, cần đối chiếu mục X.
 
-## Hidden Side
+### 4. Meeting Cido
 
-Ít ai biết rằng phía sau vẻ ngoài mạnh mẽ ấy là một cô gái khá nhạy cảm.
+Sau khi thoát khỏi Hendricson, Mani gặp Cido. Cô cảnh giác với người lạ, đặc biệt là con người, nhưng dần cảm thấy ông có nét quen thuộc.
 
-Mani luôn cố gắng tỏ ra kiên cường trước mọi người, nhưng sâu trong lòng cô vẫn tồn tại nỗi sợ mất đi những người mình yêu quý và mong muốn có một người thật sự hiểu được con người thật của mình.
+Cido kiên trì dạy Mani võ thuật và cách kiểm soát sức mạnh, từ căn bản đến nâng cao, giống những điều ông từng dạy Garlen. Ông giúp cô phát triển nền tảng đã có từ thời luyện tập với cha mẹ, chuyển từ chiến đấu chủ yếu dựa trên bản năng sang võ thuật có kiểm soát.
 
-# VI. Relationships
+Trong nhiều năm sống cùng nhau, hai người luyện tập, sinh hoạt, ăn uống, trò chuyện và kể cho nhau nghe những câu chuyện. Cido nhận ra Mani là cháu gái ruột của mình, nhưng không nói thẳng vì không muốn cô cảm thấy bị ràng buộc và ở mãi trên núi thay vì tiếp tục hành trình. Mani cũng dần nhận ra mối quan hệ qua ký ức về Garlen.
 
-> [!info] Overview
-> Do quá khứ từng bị phản bội và mất đi gia đình từ khi còn nhỏ, Mani không phải kiểu người dễ dàng đặt niềm tin vào người khác. Phần lớn các mối quan hệ của cô đều bắt đầu từ sự tôn trọng trong chiến đấu hơn là những cuộc trò chuyện thông thường.
->
-> Một khi đã công nhận ai đó, Mani sẽ xem họ như người thân và sẵn sàng đánh đổi cả mạng sống để bảo vệ họ.
+Cido từng nghiên cứu căn bệnh khiến Nino mất kiểm soát Mana và cơ thể dần hoại tử. Ông tìm ra cách xử lý nhưng quá muộn để cứu vợ. Những kiến thức đó về sau giúp ông hướng dẫn Mani kiểm soát Brute Force: hai tình trạng có điểm tương đồng về cơ chế, không phải cùng một căn bệnh.
 
----
+#### Hai ông cháu và Garlen
 
-# Important Characters
+Mani hỏi dò Cido vì sao ông không có con.
 
-## Cido
+> Cido: "Ta có chứ, một đứa năng động, thích khám phá và luôn lạc quan, như nhóc vậy đó."
+> 
+> Mani: "Và chân thối, ngủ ngáy, nấu ăn dở tệ?"
+> 
+> Cido cười lớn: "Trúng hết."
 
-> "Ông già."
+Mani cũng cười. Đây là một trong những khoảnh khắc hai người nhận ra nhau qua ký ức về Garlen.
 
-### Relationship
+#### Bánh Momo
 
-Người thầy duy nhất của Mani.
+Momo là một loại quả giống đào, có màu đỏ hồng và vị nhạt. Garlen thích bánh Momo ăn nhạt, chấm cùng đồ mặn; Nino từng làm món bánh ấy cho ông từ khi còn nhỏ.
 
-Sau khi cuộc đời rơi xuống tận đáy, Cido là người đã dạy cho cô võ thuật cũng như cách sử dụng sức mạnh của bản thân. Mặc dù chưa bao giờ gọi ông là "thầy", Mani luôn dành cho ông sự kính trọng tuyệt đối.
+Vào ngày sinh nhật Garlen, Mani tự vào bếp. Cido mỉm cười hỏi: "Bánh Momo sao?" Mani trả lời: "Vâng."
 
-Thay vì những cách xưng hô trang trọng, cô chỉ đơn giản gọi ông là **"Ông già"** — một cách gọi nghe có vẻ thiếu tôn trọng nhưng thực chất lại là cách xưng hô thân thiết nhất mà cô dành cho ông.
+Cido chuẩn bị đĩa chấm. Hai người cùng làm bánh, ngồi trước hiên nhà ăn và kể chuyện. Mani thấy bánh nhạt nhưng vẫn cố ăn, còn Cido trêu cô.
 
----
+Cuối cảnh, trong phòng Mani có một mẩu giấy ghi:
 
-### First Impression
+> "Sinh nhật của bố"
 
-"Lão già này nhìn yếu chết đi được..."
+#### Tiễn biệt
 
-Đó là suy nghĩ đầu tiên của Mani khi gặp Cido.
+Khi quyết định để Mani tiếp tục hành trình, Cido chuẩn bị hành lý cho cô cẩn thận. Mani mỉm cười chấp nhận, rồi dặn ông:
 
-Cô hoàn toàn không tin một ông lão già nua như vậy lại có thể dạy mình bất cứ điều gì.
+> "Đừng có chết trước khi cháu về đó, ông nội."
 
----
+Cido nhìn thấy hình bóng con trai mình trong Mani và đáp:
 
-### Current Opinion
+> "Ta không có chết dễ thế đâu nhóc, đi đường bảo trọng nhá, Mani."
 
-Đối với Mani, Cido là người có ảnh hưởng lớn nhất đến cuộc đời mình.
+Hai người chia tay trong tiếng cười. Cảnh này tương ứng với lời Garlen từng nói khi rời nhà:
 
-Ông không chỉ dạy cô cách chiến đấu mà còn giúp cô tìm lại lý do để tiếp tục sống sau khi mất tất cả.
+> "Con đi đây, đừng có chết trước con đó ông già."
 
-Nếu gia đình là người sinh ra Mani...
+Cido về sau qua đời. Thời điểm, nguyên nhân và việc có những lần gặp lại sau cuộc chia tay này hay không cần được thống nhất với timeline của gia đình.
 
-Thì Cido chính là người tạo nên con người của Mani ở hiện tại.
+Xem thêm [[Cido]] về Nino, Garlen và lịch sử gia đình Matilda.
 
----
+### 5. Devil Territory and Beast Numbers
 
-### Trust Level
+Mani đến Devil Territory, trở thành thành viên đầu tiên của Beast Numbers. Cô từng dành nhiều thời gian tại đây để luyện tập, gắn bó với mọi người và nghe các câu chuyện về những đứa trẻ khác từng sống tại Wild Frost.
 
-★★★★★ (Absolute)
+Một phần mục tiêu hành trình của Mani là tìm kiếm những người còn thất lạc sau biến cố ngôi làng. Vì vậy, cuộc sống của cô không chỉ giới hạn trong Devil Territory.
 
-Không có bất kỳ ai mà Mani tin tưởng hơn Cido.
+Trong thời gian Mani đi thực hiện hành trình riêng, Number 02 và Number 03 — cặp sinh đôi Vampire — qua đời do một sinh vật từ Rift. Lịch sử tổ chức và những sự kiện liên quan được lưu trong [[Beast Numbers]].
 
----
+### 6. Finding Akiko
 
-### Respect
+Trong hành trình tìm kiếm những người còn lại, Mani vô tình tìm thức ăn rồi đến nơi Akiko bị giam giữ. Sau đó cô đưa Akiko về Beast Numbers. Akiko về sau là Number 06.
 
-★★★★★
+Diễn biến riêng của Akiko, Empo và Staff được lưu tại [[Akiko]]; không mặc định Mani biết toàn bộ câu chuyện ngay lần đầu gặp mặt.
 
-Mani dành cho Cido sự kính trọng tuyệt đối.
+### 7. Present
 
-Cho dù ngoài miệng luôn gọi ông là "ông già", cô chưa bao giờ có ý xem thường ông.
+Mani tiếp tục hoạt động với tư cách chiến binh, mạo hiểm giả và Beast Numbers Number 01. Cô không ngừng tìm kiếm thử thách, rèn luyện bản thân và theo đuổi những mục tiêu riêng.
 
----
+Ký ức về Wild Frost, Garlen, Momo và Cido vẫn là một phần quan trọng trong cuộc đời cô. Những mất mát không xóa đi sự vui vẻ và niềm yêu thích chiến đấu mà cô đã có từ nhỏ.
 
-### Story Development
+## VII. Combat Profile
 
-Sau khi được Cido cứu giúp và huấn luyện, Mani dần trưởng thành từ một cô gái chỉ biết chiến đấu bằng bản năng thành một chiến binh thực thụ.
+Mani là chiến binh chuyên cận chiến, dựa trên thể chất, võ thuật, Mana, Ki và Blessing. Cô có sức mạnh thể chất vượt xa phần lớn chiến binh thông thường ngay cả khi không sử dụng Mana hay Blessing.
 
-Dù Cido hiện đã qua đời, những lời dạy và triết lý của ông vẫn luôn ảnh hưởng đến cách Mani sống và chiến đấu.
+|Field|Information|
+|---|---|
+|Combat Role|Tank / Main DPS|
+|Primary Range|Close Range|
+|Secondary Range|Mid Range|
+|Preferred Weapon|Gauntlets / Bare Hands|
+|Fighting Style|Áp sát, duy trì áp lực, kiểm soát khoảng cách và tấn công trực diện|
 
----
+### Fighting Style & Battle Intelligence
 
-### Current Status
+Mani thường đảm nhận vị trí tiên phong, trực tiếp chịu áp lực của đối phương và gây sát thương lớn ở cự ly gần. Cô liên tục áp sát, không cho kẻ địch dễ dàng giữ khoảng cách và hiếm khi rút lui khi trận chiến đã bắt đầu.
 
-Deceased
+Dù không phải nhà chiến thuật, cô có bản năng chiến đấu sắc bén và kinh nghiệm từ nhiều cuộc giao tranh sinh tử. Khi trận chiến kéo dài, Mani dần nhận ra nhịp độ, thói quen, điểm mù và sơ hở của đối thủ để thích nghi và khai thác chúng.
 
-Cái chết của Cido trở thành một trong những mất mát lớn nhất trong cuộc đời Mani.
+Khả năng chịu đau của Mani rất cao do quá khứ bị hành hạ và kinh nghiệm thực chiến. Cô vẫn có thể tiếp tục chiến đấu sau khi chịu nhiều thương tích, miễn là cơ thể còn đủ khả năng đứng dậy.
 
----
+### Blessing — Brute Force
 
-### Quote
+|Field|Information|
+|---|---|
+|Type|Passive Blessing, có cách chủ động vận dụng|
+|Origin|Self-Awakened|
+|Function|Chuyển sát thương nhận phải thành sức mạnh tấn công|
+|Damage Sources|Tổn thương thể chất và tâm lý|
+|Limitation|Sát thương tác động trực tiếp lên linh hồn không được tính theo hồ sơ hiện có|
 
-> "Ông già... cảm ơn vì đã không bỏ rơi tôi."
+Brute Force tự thức tỉnh trong Mani, không bắt buộc phải được God hoặc Devil trực tiếp ban cho cô.
 
----
+Blessing cho phép Mani tích lũy sát thương mà bản thân chịu, bao gồm cả sát thương tâm lý, và chuyển chúng thành sức mạnh tấn công. Vì vậy, quá trình giao tranh kéo dài có thể giúp cô trở nên nguy hiểm hơn.
 
-# General Relationships
+- **Passive:** Tích lũy và chuyển hóa sát thương. Hồ sơ cũ mô tả bản năng hiếu chiến và khả năng chịu đòn được phát huy trong những trận chiến dài; chưa xác định đó là hiệu ứng độc lập hay đặc điểm vốn có của Mani.
+    
+- **Active Use:** Sau khi tích lũy đủ, Mani có thể dùng lượng sức mạnh này để cường hóa toàn bộ cơ thể hoặc dồn vào một đòn đánh quyết định.
+    
+- **Control:** Cido giúp cô học cách kiểm soát Blessing, dựa trên kiến thức về cơ chế mất kiểm soát Mana từng nghiên cứu cho Nino.
+    
 
-## Closest Person
+Sát thương tâm lý không mặc định đồng nghĩa với sát thương trực tiếp vào linh hồn. Điều kiện cũ chỉ cho phép tích lũy khi cơ thể bị thương đã được thay thế bởi mô tả bao gồm cả tâm lý.
 
-Hiện tại chưa có.
+**Weaknesses:**
 
-Sau khi Cido qua đời, Mani gần như không còn ai đủ thân thiết để cô có thể hoàn toàn mở lòng.
+- Nếu bị hạ gục ngay lập tức, Mani không kịp phát huy sức mạnh tích lũy.
+    
+- Các cuộc giao tranh kết thúc quá nhanh hạn chế hiệu quả Blessing.
+    
+- Năng lực tác động trực tiếp vào linh hồn vẫn là một điểm yếu.
+    
+- Ngưỡng kích hoạt, tỷ lệ chuyển đổi, giới hạn tích lũy và cơ chế mất hoặc tiêu hao sức mạnh chưa chốt; cần đồng bộ với [[Blessing Overview]].
+    
 
----
+### Magic
 
-## Most Respected
+Mani có lượng Mana dồi dào nhưng chủ yếu sử dụng để hỗ trợ chiến đấu cận chiến.
 
-Cido.
+- **Reinforcement Magic:** Cường hóa sức mạnh, tốc độ, độ bền và phản xạ.
+    
+- **Recovery Magic:** Tăng tốc quá trình hồi phục sau khi bị thương; không thể hồi phục thương tích chí mạng.
+    
+- **Offensive Magic:** Không chuyên về ma thuật tấn công tầm xa.
+    
 
-Người đã thay đổi cuộc đời cô nhiều hơn bất kỳ ai khác.
+### Ki & Martial Arts
 
----
+Mani có trình độ Ki rất cao. Cô dùng Ki để cảm nhận hiện diện và chuyển động, gia tăng nhận thức, hỗ trợ phản xạ và tăng hiệu quả các đòn đánh.
 
-## Biggest Rival
+Cido hoàn thiện võ thuật của Mani dựa trên nền tảng cô từng rèn luyện với cha mẹ. Phong cách tập trung vào áp sát, giữ khoảng cách có lợi, tấn công liên tục và chiến đấu trực diện.
 
-Hiện chưa có.
+Cô thành thạo bao tay chiến đấu và tay không; có rất ít kinh nghiệm dùng kiếm, không chuyên giáo hay cung.
 
-Mani luôn mong muốn gặp được một đối thủ đủ mạnh để có thể xem là kỳ phùng địch thủ.
+### Strengths and Weaknesses
 
----
+|Strengths|Weaknesses|
+|---|---|
+|Thể chất, sức bền và khả năng chịu đòn nổi trội|Không giỏi xây dựng chiến thuật phức tạp|
+|Ý chí mạnh mẽ và bản năng chiến đấu xuất sắc|Dễ bị đối thủ giỏi tính toán khai thác|
+|Tích lũy kinh nghiệm và thích nghi theo nhịp giao tranh|Khó tiếp cận đối thủ chuyên tầm xa|
+|Brute Force phát huy khi trận chiến kéo dài|Nhạy cảm với năng lực tác động trực tiếp lên linh hồn|
+|Võ thuật cận chiến và khả năng sử dụng Ki|Khó phát huy Blessing nếu bị hạ gục quá nhanh|
 
-## Most Hated
+## VIII. Statistics
 
-Hiện chưa xác định.
+Các đánh giá sau được giữ từ hồ sơ cũ để tham khảo. Đây là thang chỉ số nội bộ của nhân vật, không khẳng định xếp hạng tuyệt đối so với toàn thế giới. **Guild Rank: S**; đánh giá tổng thể cũ: **Near SS Rank**. Hai cách ghi cần được thống nhất với hệ thống Rank chính thức trước khi sử dụng trong so sánh sức mạnh.
 
-Tuy nhiên, Mani đặc biệt căm ghét những kẻ phản bội, đạo đức giả và những người lợi dụng kẻ yếu để trục lợi.
+### Basic Attributes
 
----
+|Attribute|Rating|Description|
+|---|---|---|
+|Strength|SS|Thể chất, lực tấn công và sức mạnh cơ bắp|
+|Speed|A+|Tốc độ di chuyển và áp sát|
+|Agility|A|Phản xạ và sự linh hoạt|
+|Durability|SS|Độ bền và khả năng chịu đòn|
+|Stamina|SS+|Khả năng duy trì giao tranh kéo dài|
+|Mana|A|Lượng Mana phục vụ cường hóa và hồi phục|
+|Ki|S|Khả năng sử dụng Ki|
+|Intelligence|B|Tư duy học thuật và chiến lược|
+|Battle IQ|A+|Kinh nghiệm và quyết định trong giao tranh|
+|Adaptability|SS|Khả năng thích nghi với đối thủ|
+|Willpower|SS|Ý chí và sự kiên cường|
+|Potential|SS|Tiềm năng tiếp tục phát triển|
 
-## Wants to Protect
+### Weapon Mastery
 
-Những người mà cô công nhận là đồng đội hoặc người thân.
+|Weapon|Proficiency|
+|---|---|
+|Gauntlets|★★★★★|
+|Bare Hands|★★★★★|
+|Sword|★☆☆☆☆|
+|Spear|☆☆☆☆☆|
+|Bow|☆☆☆☆☆|
 
-Đối với Mani, chỉ cần đã được cô chấp nhận, họ sẽ luôn nằm trong phạm vi mà cô sẵn sàng chiến đấu để bảo vệ.
+### Combat Specialization
 
----
+|Role|Proficiency|
+|---|---|
+|Tank|★★★★★|
+|Main DPS|★★★★★|
+|Assassin|★☆☆☆☆|
+|Support|★☆☆☆☆|
+|Healer|★★☆☆☆|
+|Mage|☆☆☆☆☆|
+|Crowd Control|★★☆☆☆|
 
-## Wants to Surpass
+### Survival Skills
 
-Hiện chưa có.
+|Skill|Rating|
+|---|---|
+|Survival|A|
+|Tracking|B|
+|Hunting|A|
+|Cooking|C|
+|First Aid|B|
+|Navigation|B|
 
-Mục tiêu của Mani không phải vượt qua một cá nhân cụ thể, mà là vượt qua giới hạn của chính bản thân mình.
+## IX. Quotes
 
----
-
-## Public Reputation
-
-Trong giới mạo hiểm giả, Mani được biết đến như một chiến binh luôn lao lên tuyến đầu và đặc biệt yêu thích những trận chiến khó khăn.
-
-Nhiều người xem cô là một "Battle Maniac" đúng như danh hiệu của mình.
-
----
-
-## Enemy Reputation
-
-Trong mắt kẻ địch, Mani là một đối thủ cực kỳ nguy hiểm.
-
-Càng kéo dài trận chiến, cô càng trở nên mạnh mẽ và khó bị đánh bại hơn, khiến nhiều đối thủ lựa chọn kết thúc trận chiến càng nhanh càng tốt thay vì đánh lâu dài.
-
-# VII. History
-
-> [!info] Overview
-> Cuộc đời của Mani là chuỗi những mất mát, đau khổ và không ngừng vùng vẫy để sinh tồn. Chính những biến cố ấy đã biến một cô bé hiền lành trở thành nữ chiến binh được biết đến với danh hiệu **"Battle Maniac"**. Dù quá khứ để lại vô số vết thương cả về thể xác lẫn tinh thần, Mani chưa từng cho phép bản thân gục ngã trước số phận.
-
----
-
-# Family
-
-Mani sinh ra tại **Wild Frost Village**, một ngôi làng hẻo lánh với cuộc sống yên bình.
-
-Cha cô là **Garlen**, còn mẹ là **Momo**. Cả hai đều hết mực yêu thương con gái và mang đến cho Mani một tuổi thơ ngắn ngủi nhưng hạnh phúc.
-
-Đó cũng là khoảng thời gian bình yên duy nhất trong cuộc đời cô.
-
----
-
-# Childhood
-
-Trong những năm đầu đời, Mani là một cô bé khá hồn nhiên và giàu tình cảm. Cô lớn lên giữa thiên nhiên của Wild Frost Village, luôn được cha mẹ che chở và chưa từng phải lo nghĩ về những khó khăn của thế giới bên ngoài.
-
-Tuy nhiên, tất cả đã kết thúc khi cô mới chỉ **5 tuổi**.
-
----
-
-# The Fall of Wild Frost Village
-
-Khi nạn buôn bán nô lệ Demi-Human lan rộng, Wild Frost Village trở thành mục tiêu của những kẻ săn nô lệ.
-
-Ngôi làng nhanh chóng bị tàn phá.
-
-Cha mẹ của Mani bị bắt giữ và sau đó bị bán đi như những món hàng. Không lâu sau, cả hai đều bị sát hại, để lại Mani hoàn toàn cô độc giữa một thế giới đầy bạo lực.
-
-Đó là ngày cô mất đi gia đình và cũng là ngày tuổi thơ của Mani chấm dứt.
-
----
-
-# Slave Years
-
-Sau khi bị bắt, Mani phải trải qua gần **4 năm** sống dưới thân phận nô lệ.
-
-Trong khoảng thời gian ấy, cô liên tục bị mua đi bán lại giữa nhiều chủ nhân khác nhau, sống như một món hàng thay vì một con người.
-
-Cuộc sống khắc nghiệt buộc cô phải học cách nhẫn nhịn, chịu đựng và tìm mọi cơ hội để tiếp tục sống sót.
-
----
-
-# Hendricson
-
-Bước ngoặt lớn nhất xảy ra khi Mani bị bán cho **Bá tước Hendricson**.
-
-Ẩn sau vẻ ngoài của một quý tộc quyền lực là một kẻ có thú vui hành hạ Demi-Human.
-
-Trong suốt khoảng thời gian sống dưới quyền Hendricson, Mani phải chịu đựng vô số trận đòn, sự tra tấn và những hành hạ cả về thể xác lẫn tinh thần.
-
-Chính quãng thời gian ấy đã dần bào mòn sự ngây thơ còn sót lại trong cô.
-
----
-
-# Awakening
-
-Năm **10 tuổi**, khi cơ thể và tinh thần đã bị dồn đến giới hạn cuối cùng, Mani vô tình thức tỉnh Blessing của mình.
-
-Sức mạnh vừa bộc phát đã giúp cô phá vỡ xiềng xích và tự giải thoát khỏi nơi giam cầm.
-
-Đó là lần đầu tiên Mani thật sự chiến đấu để giành lấy tự do bằng chính đôi tay của mình.
-
-Kể từ ngày ấy, cô không còn là cô bé yếu đuối của Wild Frost Village nữa.
-
----
-
-# Meeting Cido
-
-Một năm sau, khi mới **11 tuổi**, Mani gặp **Cido**.
-
-Ấn tượng đầu tiên của cô về ông chỉ là một "ông già" trông vô hại và chẳng có gì đặc biệt.
-
-Tuy nhiên, chính người đàn ông ấy lại nhìn thấy tiềm năng bên trong Mani và quyết định dạy cô võ thuật.
-
-Ban đầu, Mani hoàn toàn không tin tưởng ông.
-
-Nhưng theo thời gian, sự kiên nhẫn và kinh nghiệm của Cido đã dần thay đổi cô.
-
----
-
-# Training
-
-Trong suốt **2 năm**, Mani được Cido trực tiếp huấn luyện.
-
-Ông không chỉ dạy cô cách chiến đấu mà còn dạy cách kiểm soát sức mạnh, giữ vững ý chí và chiến đấu vì một mục đích thay vì chỉ để sinh tồn.
-
-Nhờ những năm tháng ấy, Mani dần trưởng thành từ một cô bé chỉ biết dùng bản năng thành một chiến binh thực thụ.
-
----
-
-# Farewell
-
-Nhiều năm sau khi Mani đã đủ trưởng thành để tự bước đi trên con đường của mình, Cido qua đời vì tuổi già.
-
-Dù chưa từng khóc trước mặt người khác, cái chết của ông trở thành một trong những mất mát lớn nhất mà Mani từng trải qua.
-
-Cho đến tận bây giờ, cô vẫn luôn nhớ những lời dạy của "ông già" và xem đó là kim chỉ nam trong cuộc sống.
-
----
-
-# Current Status
-
-Đến hiện tại, đã khoảng **9–10 năm** kể từ ngày Cido qua đời.
-
-Mani tiếp tục sống với tư cách một mạo hiểm giả độc lập, không ngừng rèn luyện và tìm kiếm những đối thủ mạnh.
-
-Bên cạnh khát vọng trở thành người mạnh nhất, cô vẫn luôn mang theo trong tim ký ức về Wild Frost Village, cha mẹ mình và người thầy đã thay đổi cả cuộc đời cô.
-
-# VIII. Combat Profile
-
-> [!info] Overview
-> Mani là một chiến binh cận chiến thuần túy, nổi bật với sức mạnh thể chất áp đảo, khả năng chịu đòn đáng kinh ngạc và tinh thần chiến đấu không biết sợ hãi. Thay vì dựa vào những chiến thuật phức tạp, cô lựa chọn đối mặt trực diện với đối thủ và áp đảo họ bằng sức mạnh, kinh nghiệm cùng khả năng thích nghi trong giao tranh.
-
----
-
-## Combat Role
-
-- Tank
-- Main DPS
-
-Mani thường đảm nhận vai trò tiên phong trong đội hình, trực tiếp thu hút hỏa lực của đối phương đồng thời gây ra lượng sát thương lớn ở cự ly gần.
-
----
-
-## Fighting Style
-
-Phong cách chiến đấu của Mani mang đậm tính áp sát.
-
-Cô sử dụng những đòn đánh mạnh mẽ, liên tục gây áp lực lên đối thủ bằng thể chất vượt trội và gần như không cho họ cơ hội giữ khoảng cách.
-
-Mani hiếm khi rút lui khi trận chiến đã bắt đầu.
-
----
-
-## Combat Range
-
-**Primary:** Close Range
-
-**Secondary:** Mid Range
-
-Toàn bộ sức mạnh của Mani được phát huy tốt nhất khi chiến đấu ở khoảng cách gần.
-
----
-
-## Preferred Weapon
-
-**Gauntlets (Bao tay chiến đấu)**
-
-Đôi nắm đấm chính là vũ khí nguy hiểm nhất của Mani.
-
----
-
-## Battle Intelligence
-
-Mani không phải một nhà chiến thuật.
-
-Tuy nhiên, cô sở hữu bản năng chiến đấu cực kỳ xuất sắc cùng nhiều năm kinh nghiệm thực chiến.
-
-Trong một trận chiến kéo dài, Mani có thể dần nhận ra thói quen, điểm mù và sơ hở của đối thủ để khai thác chúng.
-
----
-
-## Mana Control
-
-Mani sở hữu lượng Mana dồi dào.
-
-Mana của cô chủ yếu được dùng để:
-
-- Cường hóa thể chất.
-- Gia tăng sức mạnh.
-- Hồi phục cơ thể sau khi bị thương.
-
-Thay vì sử dụng nhiều phép thuật, Mani tập trung gần như toàn bộ Mana vào việc tối ưu khả năng chiến đấu cận chiến.
-
----
-
-## Ki Control
-
-Mani là một bậc thầy trong việc sử dụng Ki.
-
-Các giác quan của cô đã được rèn luyện đến mức cực kỳ nhạy bén, cho phép cảm nhận chuyển động và phản ứng gần như theo bản năng trong giao tranh.
-
----
-
-## Weapon Mastery
-
-### Gauntlets
-
-★★★★★
-
-Đây là loại vũ khí Mani thành thạo nhất.
-
----
-
-### Sword
-
-★☆☆☆☆
-
-Mani gần như không sử dụng kiếm và cũng không có nhiều kinh nghiệm với loại vũ khí này.
-
----
-
-## Combat Experience
-
-Trải qua vô số trận chiến lớn nhỏ từ khi còn rất trẻ, Mani tích lũy được lượng kinh nghiệm thực chiến vô cùng phong phú.
-
-Phần lớn kinh nghiệm của cô đều đến từ những trận chiến sinh tử thay vì các buổi huấn luyện thông thường.
-
----
-
-## Adaptability
-
-Đây là một trong những điểm mạnh lớn nhất của Mani.
-
-Càng chiến đấu lâu, cô càng hiểu rõ đối thủ, dần thích nghi với nhịp độ giao tranh và phát huy tối đa sức mạnh của bản thân.
-
----
-
-## Strengths
-
-- Thể chất vượt trội.
-- Khả năng chịu đòn cực cao.
-- Ý chí chiến đấu mạnh mẽ.
-- Kinh nghiệm thực chiến phong phú.
-- Càng giao tranh lâu càng phát huy sức mạnh.
-- Bản năng chiến đấu rất tốt.
-
----
-
-## Weaknesses
-
-- Không giỏi lập chiến thuật.
-- Dễ gặp bất lợi trước những đối thủ có trí tuệ vượt trội.
-- Khó tiếp cận những kẻ chuyên chiến đấu tầm xa.
-- Dễ bị khắc chế bởi các năng lực tác động trực tiếp lên linh hồn.
-
----
-
-## Combat Analysis
-
-Mani là mẫu chiến binh càng đánh càng mạnh.
-
-Nếu không thể kết thúc trận chiến trong thời gian ngắn, đối thủ sẽ phải đối mặt với một Mani ngày càng thích nghi và ngày càng nguy hiểm hơn.
-
-Ngược lại, những kẻ sở hữu chiến thuật tốt, khả năng giữ khoảng cách hoặc các năng lực đặc biệt nhắm vào linh hồn sẽ gây ra rất nhiều khó khăn cho cô.
-
-# IX. Abilities
-
-> [!info] Overview
-> Mani là một chiến binh thiên về cận chiến, kết hợp giữa thể chất vượt trội, Blessing, Mana và Ki để tạo nên phong cách chiến đấu áp đảo. Khác với những pháp sư chuyên sử dụng ma thuật tấn công, Mani chủ yếu dùng phép thuật để cường hóa cơ thể, hỗ trợ chiến đấu và tăng khả năng sinh tồn.
-
----
-
-# Blessings
-
-## Brute Force
-
-### Type
-
-Passive Blessing
-
-### Description
-
-Brute Force là Blessing cho phép chủ sở hữu tích lũy lượng sát thương mà bản thân phải chịu trong giao tranh.
-
-Lượng sát thương này sẽ được chuyển hóa thành sức mạnh, giúp Mani càng chiến đấu lâu càng trở nên mạnh mẽ hơn.
-
----
-
-### Passive Effect
-
-- Luôn duy trì bản năng hiếu chiến.
-- Khả năng chịu đòn được phát huy tối đa trong giao tranh kéo dài.
-
----
-
-### Active Effect
-
-Sau khi tích lũy đủ sát thương, Mani có thể:
-
-- Cường hóa toàn bộ cơ thể.
-- Hoặc dồn toàn bộ sức mạnh vào một đòn đánh quyết định.
-
----
-
-### Activation Conditions
-
-- Phải nhận sát thương từ bất kỳ nguồn nào.
-- Đòn đánh phải gây tổn thương lên cơ thể.
-
----
-
-### Weaknesses
-
-- Không tích lũy được sát thương gây trực tiếp lên linh hồn.
-- Không kích hoạt nếu bị hạ gục ngay lập tức.
-- Không phù hợp với các trận chiến kết thúc quá nhanh.
-
----
-
-# Magic
-
-## Magic Affinity
-
-Mana Reinforcement
-
-Mana Recovery
-
----
-
-## Reinforcement Magic
-
-Mani sử dụng Mana để tăng cường:
-
-- Sức mạnh cơ bắp.
-- Tốc độ.
-- Độ bền.
-- Khả năng phản xạ.
-
-Đây là loại ma thuật được cô sử dụng thường xuyên nhất.
-
----
-
-## Recovery Magic
-
-Thông qua Mana, Mani có thể tăng tốc quá trình hồi phục của cơ thể sau khi bị thương.
-
-Khả năng này không thể hồi phục những thương tích chí mạng nhưng rất hiệu quả trong các trận chiến kéo dài.
-
----
-
-## Offensive Magic
-
-Không chuyên.
-
-Mani gần như không sử dụng các phép thuật tấn công tầm xa vì phong cách chiến đấu của cô tập trung hoàn toàn vào cận chiến.
-
----
-
-# Ki
-
-## Ki Mastery
-
-Mani đạt trình độ rất cao trong việc sử dụng Ki.
-
-Ki được cô dùng để:
-
-- Cảm nhận sự hiện diện.
-- Gia tăng nhận thức.
-- Hỗ trợ phản xạ.
-- Tăng cường hiệu quả của từng đòn đánh.
-
----
-
-# Martial Arts
-
-Toàn bộ võ thuật của Mani được truyền dạy bởi Cido.
-
-Phong cách chiến đấu tập trung vào:
-
-- Cận chiến.
-- Áp sát.
-- Khóa khoảng cách.
-- Liên tục tạo áp lực.
-
----
-
-# Physical Ability
-
-Đây là nền tảng sức mạnh lớn nhất của Mani.
-
-Ngay cả khi không sử dụng Blessing hay Mana, thể chất của cô vẫn vượt xa phần lớn chiến binh thông thường.
-
----
-
-# Weapon Mastery
-
-## Gauntlets
-
-★★★★★
-
-Loại vũ khí thành thạo nhất.
-
----
-
-## Bare Hands
-
-★★★★★
-
-Ngay cả khi không mang vũ khí, Mani vẫn có thể chiến đấu bằng tay không với hiệu quả rất cao.
-
----
-
-## Sword
-
-★☆☆☆☆
-
-Không thành thạo.
-
----
-
-# Special Traits
-
-## Battle Instinct
-
-Mani sở hữu bản năng chiến đấu cực kỳ nhạy bén.
-
-Trong giao tranh, cô có thể dần thích nghi với nhịp độ của đối thủ và khai thác những sơ hở xuất hiện theo thời gian.
-
----
-
-## Pain Tolerance
-
-Sau nhiều năm bị tra tấn và chiến đấu liên tục, Mani sở hữu khả năng chịu đau vượt xa người bình thường.
-
-Ngay cả khi cơ thể đã chịu nhiều thương tích, cô vẫn có thể tiếp tục chiến đấu miễn là còn đủ sức đứng dậy.
-
-# X. Statistics
-
-> [!info] Overview
-> Dưới đây là bảng đánh giá tổng quan về năng lực hiện tại của Mani. Các chỉ số được xây dựng dựa trên khả năng chiến đấu, kinh nghiệm và tiềm năng phát triển của cô, không phản ánh sức mạnh tuyệt đối so với toàn bộ thế giới.
-
----
-
-## Overall Rank
-
-**Near SS Rank**
-
----
-
-## Basic Attributes
-
-| Attribute | Rating | Description |
-|-----------|:------:|-------------|
-| Strength | SS | Thể chất và lực tay vượt trội, là nền tảng cho toàn bộ phong cách chiến đấu của Mani. |
-| Speed | A+ | Tốc độ di chuyển và áp sát rất tốt, nhưng không phải điểm mạnh lớn nhất. |
-| Agility | A | Phản xạ nhanh, di chuyển linh hoạt trong cận chiến. |
-| Durability | SS | Khả năng chịu đòn và sức bền cực kỳ cao. |
-| Stamina | SS+ | Có thể chiến đấu trong thời gian rất dài mà không suy giảm đáng kể hiệu suất. |
-| Mana | A | Lượng Mana khá lớn, chủ yếu dùng để cường hóa cơ thể và hồi phục. |
-| Ki | S | Thành thạo sử dụng Ki trong chiến đấu. |
-| Intelligence | B | Không phải người có tư duy học thuật hay chiến lược. |
-| Battle IQ | A+ | Kinh nghiệm thực chiến phong phú giúp cô đưa ra quyết định nhanh trong giao tranh. |
-| Adaptability | SS | Một trong những điểm mạnh nhất. Càng chiến đấu lâu càng thích nghi tốt hơn với đối thủ. |
-| Willpower | SS | Ý chí cực kỳ kiên cường, rất khó bị khuất phục. |
-| Potential | SS | Vẫn còn rất nhiều tiềm năng để phát triển trong tương lai. |
-
----
-
-## Weapon Mastery
-
-| Weapon | Proficiency |
-|---------|:-----------:|
-| Gauntlets | ★★★★★ |
-| Bare Hands | ★★★★★ |
-| Sword | ★☆☆☆☆ |
-| Spear | ☆☆☆☆☆ |
-| Bow | ☆☆☆☆☆ |
-
----
-
-## Combat Specialization
-
-- Tank ★★★★★
-- Main DPS ★★★★★
-- Assassin ★☆☆☆☆
-- Support ★☆☆☆☆
-- Healer ★★☆☆☆
-- Mage ☆☆☆☆☆
-- Crowd Control ★★☆☆☆
-
----
-
-## Survival Skills
-
-| Skill | Rating |
-|-------|:------:|
-| Survival | A |
-| Tracking | B |
-| Hunting | A |
-| Cooking | C |
-| First Aid | B |
-| Navigation | B |
-
----
-
-## Overall Evaluation
-
-Mani là một chiến binh thiên về cận chiến với khả năng chịu đòn, sức mạnh thể chất và ý chí chiến đấu thuộc hàng đầu. Cô phát huy hiệu quả nhất trong những trận chiến kéo dài, nơi kinh nghiệm, sự thích nghi và Blessing có thể được tận dụng tối đa.
-
-Điểm yếu lớn nhất của Mani là thiếu tư duy chiến thuật và gặp khó khăn khi đối đầu với các đối thủ chuyên chiến đấu tầm xa hoặc sở hữu năng lực đặc biệt khắc chế cận chiến.
-
-# XI. Trivia
-
-## General
-
-- **Dominant Hand:** Right
-- **Blood Type:** Unknown
-- **Birthday:** 08/05
-- **Zodiac:** Unknown
-
----
-
-## Favorites
-
-- **Favorite Food:** Đồ ngọt, các món thịt.
-- **Favorite Drink:** Water
-- **Favorite Color:** Red
-- **Favorite Flower:** Unknown
-- **Favorite Animal:** Cáo.
-- **Favorite Season:** Winter
-
----
-
-## Personal
-
-- **Can Cook:** Có, nhưng chỉ ở mức tạm được.
-- **Can Swim:** Có 
-- **Can Sing:** Không , rất tệ
-- **Can Dance:** Không , quá cứng 
-- **Alcohol Tolerance:** Khỏe 
-- **Morning Person?:** Không.
-- **Sleeping Position:** Rất xấu.
-- **Snoring:** Rất to và ồn khi mệtmệt.
-
----
-
-## Habits
-
-- Thích tìm đối thủ mạnh để giao đấu.
-- Khi hứng thú, đuôi cáo sẽ vô thức chuyển động.
-- Rất ghét phải dậy sớm.
-
----
-
-## Fun Facts
-
-- Không hề xấu hổ về những vết sẹo trên cơ thể.
-- Xem việc luyện tập là một phần không thể thiếu của cuộc sống.
-- Luôn gọi Cido là **"Ông già"**, chưa từng gọi là "Thầy".
-
-
-# XII. Quotes
-
-## Daily
+**Daily**
 
 > "Có gì ăn không?"
 
 > "Đừng lười biếng nữa, ra luyện tập thôi."
 
----
-
-## Battle
+**Battle**
 
 > "Đừng làm ta thất vọng."
 
 > "Đứng dậy đi! Ta còn chưa nóng người nữa."
 
----
-
-## Emotional
+**Emotional**
 
 > "Ông già... nếu ông còn ở đây thì tốt biết mấy."
 
----
+> "Ông già... cảm ơn vì đã không bỏ rơi tôi."
 
-## Philosophy
+**Philosophy**
+
+> "Sức mạnh không tồn tại để áp bức kẻ yếu, mà để bảo vệ những người không thể tự bảo vệ chính mình."
 
 > "Sức mạnh không phải để bắt nạt kẻ yếu... mà để bảo vệ những người quan trọng."
 
-# XIII. Gallery
+Các lời thoại trong cảnh sinh nhật Garlen và tiễn biệt được lưu cùng bối cảnh ở mục VI.
 
-- Character Illustration
-- Casual Outfit
-- Battle Outfit
-- Expressions
-- Weapons
-- Concept Art
+## X. Timeline & Pending Lore
 
-# XIV. Timeline
+Phần này dành cho tác giả để rà soát. Các dữ kiện chưa chốt không được dùng để khẳng định sự kiện trong phần hồ sơ chính.
 
-| Age | Event |
-|-----:|-------|
-| 0 | Sinh ra tại Wild Frost Village. |
-| 5 | Ngôi làng bị phá hủy, cha mẹ qua đời, bị bắt làm nô lệ. |
-| 5–9 | Sống dưới thân phận nô lệ. |
-| 10 | Thức tỉnh Blessing và trốn thoát khỏi Hendricson. |
-| 11 | Gặp Cido và bắt đầu học võ. |
-| 13 | Kết thúc quá trình huấn luyện dưới sự chỉ dạy của Cido. |
-| ~21 | Cido qua đời vì tuổi già. |
-| Hiện tại | Trở thành một mạo hiểm giả độc lập với danh hiệu **Battle Maniac**. |
+### Timeline
+
+|Event|Mốc cũ|Mốc / ghi chú brainstorm mới|
+|---|---|---|
+|Sinh tại Wild Frost|0|Ngày sinh 08/05; năm chưa xác định|
+|Wild Frost bị tấn công|5 tuổi|Khoảng 6 tuổi theo tóm tắt|
+|Nhóm trẻ trốn thoát|Không có|Khoảng 2 năm sinh tồn sau biến cố|
+|Thời kỳ nô lệ|5–9 tuổi; bị mua bán nhiều lần|Có thể bị bắt vào khoảng 8 tuổi; cần đối chiếu diễn biến|
+|Thức tỉnh Brute Force|10 tuổi|Tóm tắt mới gợi mốc khoảng 8 tuổi|
+|Gặp Cido|11 tuổi|Chưa chốt tuổi gặp|
+|Sống và luyện tập cùng Cido|2 năm, 11–13 tuổi|Nhiều năm; chưa chốt thời lượng|
+|Đến Devil Territory, đoàn tụ|Không có|Khoảng 16 tuổi theo tóm tắt; chưa chốt|
+|Gia nhập Beast Numbers|Không có|Number 01, thành viên đầu tiên|
+|Hành trình riêng tìm nhóm trẻ|Không có|Đã xác nhận, chưa chốt thời lượng|
+|Number 02 và 03 qua đời|Không có|Trong lúc Mani đang đi hành trình riêng|
+|Mani cứu Akiko|Akiko 15 tuổi|Chưa chốt tuổi Mani và niên đại chung|
+|Cido qua đời|Mani khoảng 21 tuổi / khoảng 9–10 năm trước|Hai mốc cũ mâu thuẫn; nguyên nhân cũ là tuổi già|
+|Hiện tại|21 tuổi; mạo hiểm giả độc lập|Beast Numbers Number 01; tuổi cần điều chỉnh|
+
+Nếu giữ đồng thời các mốc cũ Akiko hiện 24 tuổi, được cứu lúc 15 tuổi, và mốc tóm tắt Mani đã đến Devil Territory lúc khoảng 16 tuổi trước khi cứu Akiko, tuổi hiện tại của Mani phải ít nhất khoảng 25. Đây là suy luận có điều kiện, không phải tuổi đã được tác giả chốt.
+
+Không tự thay đổi tuổi Akiko, tuổi Mani hoặc số năm Cido qua đời để ép timeline khớp.
+
+### Recovered Brainstorm — Chờ tác giả xác nhận
+
+Các nội dung dưới đây được phục hồi từ phản hồi và bản tóm tắt hội thoại cũ. Đoạn tác giả trực tiếp kể về cuộc tấn công Wild Frost bị cắt giữa chừng trong nguồn lưu trữ; vì vậy cần giữ chúng để không mất ý tưởng, nhưng không coi chúng là thông tin xác nhận trực tiếp đầy đủ.
+
+#### Nhóm trẻ Wild Frost
+
+- Mani khoảng sáu tuổi cùng ba đứa trẻ lớn nhất dẫn một nhóm 16 đứa trẻ chạy trốn sau cuộc tấn công.
+    
+- Cả nhóm sống khoảng hai năm trong một căn nhà bỏ hoang hoặc nhà tranh.
+    
+- Bốn đứa lớn từng giao ước rằng nếu một người bị bắt, những người còn lại phải tiếp tục bảo vệ cả nhóm.
+    
+- Mani bị bắt vào khoảng tám tuổi.
+    
+- Chưa rõ tổng số 16 có bao gồm Mani hay không, danh tính các đứa trẻ và cách sinh tồn cụ thể.
+    
+
+Hồ sơ cũ kể Garlen và Momo bị bắt, bán làm nô lệ rồi bị sát hại; Mani bị bắt từ khoảng năm tuổi và bị mua đi bán lại trong gần bốn năm. Phiên bản này cần đối chiếu với hành trình của nhóm trẻ; chưa khẳng định chính xác số phận cha mẹ.
+
+#### Hendricson và lần thức tỉnh đầu tiên
+
+- Hồ sơ cũ gọi hắn là Bá tước Hendricson, một quý tộc có thú vui hành hạ Demi-Human.
+    
+- Tóm tắt ghi hắn bị mất một mắt, một chân biến dạng và mất nhiều thuộc hạ trong cuộc tấn công, dẫn đến thù hằn cá nhân với người Wild Frost.
+    
+- Mani từng kết bạn với một cô bé trong nơi giam giữ. Cô bé đem đến cho Mani một phần bình yên nhưng về sau bị sát hại, trở thành một trong những yếu tố khiến Mani bộc phát sức mạnh.
+    
+- Khi thức tỉnh, Mani được ghi là đã giết Hendricson và biến đổi thành một sinh vật có hình dạng khó xác định. Chưa chốt ngoại hình hay việc đó là trạng thái mất kiểm soát ban đầu hay một hình thái riêng của Brute Force.
+    
+- Tóm tắt ghi Mani tỉnh lại trên núi, trên người có áo choàng, rồi lần theo mùi thức ăn và gặp Cido. Chưa rõ nguồn gốc chiếc áo choàng.
+    
+
+#### Đoàn tụ và nhóm trẻ còn thất lạc
+
+- Tóm tắt ghi Mani đến Devil Territory lúc khoảng 16 tuổi và đoàn tụ với bốn người trong nhóm trẻ năm xưa; họ đã lớn lên và có cuộc sống tại đó.
+    
+- Tác giả xác nhận Mani từng gắn bó tại Devil Territory và lên đường tìm những người còn lại. Chi tiết số người đoàn tụ, danh tính và mốc tuổi vẫn phải đối chiếu.
+    
+
+**Hướng brainstorm chưa chốt:** Một trong những đứa trẻ thất lạc có thể phản bội Mani hoặc trở thành ác nhân. Chưa xác định rằng sự kiện này thực sự sẽ xảy ra.
+
+### Những điểm cần chốt
+
+- Tuổi hiện tại, năm sinh và các mốc thời gian của Mani.
+    
+- Diễn biến kết giới Wild Frost và thời điểm quái vật xâm nhập.
+    
+- Số phận chính xác của Garlen và Momo.
+    
+- Số lượng, tuổi, tên và hành trình sinh tồn của nhóm trẻ Wild Frost.
+    
+- Diễn biến giam giữ, lần thức tỉnh Brute Force và hành trình đến gặp Cido.
+    
+- Thời lượng sống cùng Cido, những lần trở về (nếu có) và thời điểm ông qua đời.
+    
+- Thời điểm Mani đến Devil Territory, gia nhập Beast Numbers, thực hiện hành trình riêng và gặp Akiko.
+    
+- Phản ứng của Mani trước sự mất mát của Number 02 và 03 nếu tuyến truyện cần phát triển.
+    
+- Cơ chế, giới hạn và cách tiêu hao sức mạnh của Brute Force.
+    
+- Hệ thống Rank và thang đánh giá chỉ số.
+    
+- Nhánh huyết thống giữa Mani và Etheria.
+    
+
+### Related Files
+
+- [[Cido]] — lịch sử gia đình Matilda, Nino, Garlen và các cảnh liên quan.
+    
+- [[Beast Numbers]] — số hiệu thành viên, tổ chức và lịch sử hoạt động.
+    
+- [[Devil]] / [[Devil Territory]] — bối cảnh lãnh thổ và tổ chức.
+    
+- [[Akiko]] — tuyến truyện riêng, Empo, Staff và sự kiện được Mani cứu.
+    
+- [[Blessing Overview]] — hệ thống Blessing.
+    
+
+### Gallery (chưa bổ sung ảnh)
+
+Character Illustration · Casual Outfit · Battle Outfit · Expressions · Weapons · Concept Art

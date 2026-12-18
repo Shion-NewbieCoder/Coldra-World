@@ -1,574 +1,265 @@
 # Akiko Gingo
 
-> _"Nếu có thể làm mà không cần tốn công, vậy tại sao phải làm theo cách khó hơn?"_
+> "Nếu có thể làm mà không cần tốn công, vậy tại sao phải làm theo cách khó hơn?"
 
----
+Akiko Gingo là một Half-Elf, pháp sư chuyên Wind Magic và thành viên số 06 của [[Beast Numbers]]. Cô nổi tiếng bởi sự lười biếng, tư duy thực dụng và khả năng biến những phương án đơn giản thành một chuỗi giải pháp chiến thuật.
 
-# Thông tin cơ bản
+> [!note] Hồ sơ  
+> Bản hợp nhất cập nhật số hiệu và lore đã brainstorm về Empo, Staff cùng tuổi thơ. Tuổi hiện tại và các mốc thời gian giữ theo hồ sơ cũ đến khi đồng bộ timeline. Xem [[Empo]] về cơ chế linh hồn, [[Akiko - Side Story]] về diễn biến ngoại truyện chưa viết thành chương.
 
-**Tên đầy đủ:** Akiko Gingo
+## I. Basic Information
 
-**Giới tính:** Nữ
+|Field|Information|
+|---|---|
+|Full Name|Akiko Gingo|
+|Gender|Female|
+|Age|24 (mốc cũ, cần đồng bộ timeline)|
+|Race|Half-Elf|
+|Height|155 cm|
+|Birthplace|Một khu rừng Elf|
+|Affiliation|[[Beast Numbers]] — Number 06|
+|Territory|[[Devil Territory]]|
+|Rank|A+|
+|Occupation|Beast Numbers / Mage|
+|Status|Alive|
+|Blessing|Mark & Exchange|
+|Specialty|Wind Magic|
+|Equipment|Staff do Empo chế tạo|
 
-**Tuổi:** 24
+Akiko từng được ghi là thành viên thứ 13. Số hiệu chính thức đã được tác giả chuyển thành 06. Số hiệu phản ánh thứ tự gia nhập, không phải cấp bậc chỉ huy. Akiko là một trong những nhân vật có khả năng đảm nhiệm trách nhiệm lớn nếu Devil vắng mặt, nhưng chưa được bổ nhiệm làm người kế nhiệm.
 
-**Chủng tộc:** Half-Elf
+## II. Appearance
 
-**Quê quán:** Một khu rừng Elf
+Akiko có vóc dáng nhỏ nhắn, vẻ ngoài dễ thương, mái tóc nâu đen và đôi mắt xanh lá. Đôi tai Elf không có đặc điểm quá khác biệt so với Elf thông thường.
 
-**Nghề nghiệp:** Thành viên Beast Numbers
+- **Clothing:** Phong cách NEET pha Mage, ưu tiên đồ thoải mái, giữ ấm, tiện dụng. Quần áo đôi lúc xộc xệch, tóc thường để tự nhiên.
+- **Expression:** Thường có vẻ thiếu năng lượng, luộm thuộm như vừa rời chỗ nghỉ để đi làm việc.
+- **Serious Expression:** Hơi nheo mắt và cau mày khi tập trung suy nghĩ. Các Beast Numbers vẫn thường trêu rằng biểu cảm ấy dễ thương hơn là đáng sợ.
+- **Equipment:** Một cây Staff luôn lơ lửng bên cạnh, vừa hỗ trợ sinh hoạt, vừa là chỗ để Akiko dựa vào khi không muốn đứng lâu.
 
-**Rank hiện tại:** A+
+## III. Personality & Philosophy
 
-**Phe:** Devil
+**Lazy · Intelligent · Practical · Eccentric · Straightforward**
 
-**Vị trí:** Một trong những thành viên quan trọng của Beast Numbers
+Akiko lười từ nhỏ. Bi kịch gia đình không tạo ra tính lười của cô; nó khiến cô thu mình, cảnh giác và khó đặt niềm tin vào người khác.
 
-**Trạng thái:** Còn sống
+Cô không lười làm mọi thứ một cách tuyệt đối, mà không thích bỏ công sức vào những việc bản thân xem là không cần thiết. Nếu có một cách dễ hơn để đạt cùng kết quả, Akiko sẽ chọn cách ấy. Cô không cần chứng minh rằng mình có thể làm mọi thứ theo cách khó hơn.
 
----
+Akiko nói thẳng, không cố làm lời nói dễ nghe nếu thấy điều gì vô nghĩa. Cô có khiếu hài hước lập dị: những câu đùa có thể dài dòng, nghiêm túc hoặc lệch khỏi cách nghĩ thông thường. Những người hiểu được kiểu hài hước đó có thể thấy rất thú vị.
 
-# Ngoại hình
+Akiko vốn có thiên phú và học nhanh, dù thường không mặn mà với việc học hay phát huy năng lực của mình. Empo là người nhận ra tiềm năng đó và muốn cô trải nghiệm thế giới.
 
-Akiko là một Half-Elf sở hữu ngoại hình khá dễ thương, tuy nhiên ấn tượng ban đầu về cô lại thường bị che lấp bởi phong cách có phần luộm thuộm và rất thiếu năng lượng.
+### Values
 
-Akiko cao khoảng 155 cm, có mái tóc màu nâu đen và đôi mắt xanh lá. Đôi tai Elf của cô không có đặc điểm quá khác biệt so với những Elf thông thường.
+- Sức mạnh không quyết định tất cả; cách hiểu và vận dụng năng lực quan trọng hơn việc chỉ sở hữu năng lực mạnh.
+- Cô không tham vọng trở thành người mạnh nhất hay chứng minh bản thân với ai.
+- Cô không tiếc công sức khi thực sự có lý do để hành động, nhất là khi người quan trọng gặp nguy hiểm.
+- Akiko muốn bảo vệ ngôi nhà thứ hai và cuộc sống bình thường ở Devil Territory. Việc mọi người vẫn có thể ăn uống, cười đùa, phá phách và cãi nhau đã đủ với cô.
 
-Phong cách ăn mặc của Akiko mang hơi hướng NEET, kết hợp giữa trang phục thoải mái, đồ mang phong cách Mage và những bộ quần áo giữ ấm. Cô thường ưu tiên sự dễ chịu và tiện dụng hơn là vẻ ngoài chỉnh tề.
+> "Nó có thể được sử dụng như thế nào?"
 
-Mặc dù bản thân vốn đã có vẻ ngoài đáng yêu, Akiko lại không phải kiểu người dành nhiều thời gian chăm chút cho ngoại hình. Quần áo đôi khi hơi xộc xệch, mái tóc thường để tự nhiên và tổng thể luôn mang lại cảm giác như cô vừa mới rời khỏi một góc nào đó để đi làm việc.
+### Habit & Daily Life
 
-Akiko thường giữ bên mình một cây Staff luôn lơ lửng cạnh cơ thể. Tuy nhiên, thay vì chỉ xem đó là một món vũ khí, Akiko thường dùng nó như một vật để dựa vào mỗi khi cảm thấy mỏi hoặc đơn giản là không muốn phải tự đứng quá lâu.
+- Ưa quần áo thoải mái, ít dành thời gian chỉnh chu ngoại hình.
+- Không thích tự đi bộ hay đứng lâu nếu có cách thay thế.
+- Thường đặt Mark lên đồng minh thân thiết để Exchange, bám theo họ trong sinh hoạt hoặc hành quân.
+- Thích có Staff bên cạnh, dựa vào Staff và độc thoại với nó.
+- Xem cả những việc nhỏ nhặt như di chuyển, bố trí vật thể và lựa chọn vị trí là cơ hội giảm công sức. Chính điều này tạo nền tảng cho tư duy chiến thuật.
 
----
+## IV. Relationships
 
-# Tính cách
+### Family
 
-Akiko là một người:
+|Person|Relationship|
+|---|---|
+|Cha|Elf có địa vị cao trong tộc|
+|Mẹ|Human, thương nhân lái buôn|
+|[[Empo]] Gingo|Anh ruột, hơn Akiko bốn tuổi|
+|Người thân phản bội|Con trai thứ của trưởng làng; hồ sơ cũ gọi là "cậu", quan hệ huyết thống chính xác chưa chốt|
 
-- Lười.
-    
-- Thông minh.
-    
-- Thực dụng.
-    
-- Lập dị.
-    
-- Nói thẳng.
-    
-- Có khiếu hài hước rất riêng.
-    
+Cha mẹ quen nhau qua hoạt động buôn bán, trao đổi và dần yêu nhau. Akiko bị kỳ thị vì là Half-Elf, nhưng địa vị của cha khiến những người trêu chọc không dám quá đáng khi gia đình còn được bảo vệ.
 
-Akiko không phải kiểu người lười làm mọi thứ một cách tuyệt đối. Cô chỉ không thích làm những việc mà bản thân cho rằng không cần thiết.
+Empo mạnh mẽ, vui vẻ, hòa đồng, luôn sẵn sàng giúp người khác và có tính cách trái ngược với sự khép kín của Akiko. Anh là người Akiko tin tưởng nhất trong gia đình, dạy cô đọc, viết và truyền lại những kinh nghiệm mà việc học nhanh không thể thay thế.
 
-Nếu có một cách đơn giản hơn để đạt được cùng một kết quả, Akiko gần như luôn lựa chọn cách đó. Cô không thích tiêu tốn công sức chỉ để chứng minh rằng bản thân có thể làm một việc theo cách khó hơn.
+### Empo & Staff
 
-Sự lười biếng của Akiko vì vậy không đồng nghĩa với yếu kém hay thiếu khả năng. Ngược lại, cô có xu hướng suy nghĩ rất thực tế và luôn tìm cách giảm lượng công sức cần bỏ ra để đạt được mục tiêu.
+Empo từng hứa sẽ luôn ở bên Akiko. Anh tự chế tạo Staff, dùng một phần linh hồn làm nền tảng cho bình chứa thứ hai có thể bảo vệ em gái và hỗ trợ cô khám phá thế giới.
 
-Akiko là người khá thẳng tính. Nếu cảm thấy một điều gì đó vô nghĩa hoặc không cần thiết, cô có thể nói thẳng ra mà không cố gắng làm cho câu nói trở nên dễ nghe hơn.
+Staff không phải Empo được hồi sinh hoàn chỉnh; nó lưu giữ một phần linh hồn, bản tính, phẩm chất và thói quen chăm sóc Akiko của anh, cùng khả năng Ma pháp mà Empo đã ứng dụng vào món quà. Staff không nói chuyện bằng lời như một con người.
 
-Cô cũng có khiếu hài hước khá lập dị. Những câu nói của Akiko đôi khi nghe dài dòng, nghiêm túc hoặc hoàn toàn lệch khỏi cách suy nghĩ thông thường. Người khác có thể không hiểu cô đang đùa, nhưng những người đủ tầm để bắt được cách hài hước ấy thường sẽ cảm thấy nó rất thú vị.
+Ban đầu Akiko chưa hiểu đầy đủ Staff là gì; cô có thể cho rằng anh trai đã huấn luyện hoặc dùng kỹ thuật Magic đặc biệt. Sau bi kịch, cô tìm hiểu sâu hơn, nhất là trong thời gian bị giam. Cú gõ nhẹ vào trán giống hệt Empo là khoảnh khắc giúp cô thực sự nhận ra và chấp nhận phần bản chất ấy.
 
-Mặc dù thực dụng và lười biếng, Akiko không phải người xấu. Cô vẫn có thể quan tâm và hành động vì người khác, đặc biệt là đối với những người mà bản thân thật sự coi trọng.
+Akiko hiện hiểu Staff không thể thay thế Empo. Cô độc thoại, trò chuyện với Staff như một thói quen, không phải vì tin anh đã sống lại.
 
----
+Xem [[Empo]] về Staff, Clone Magic và Mana.
 
-# Blessing
+### Mani
 
-## Mark & Exchange
+[[Mani]] là Number 01, người đưa Akiko ra khỏi làng khi cô khoảng 15 tuổi theo timeline cũ.
 
-Blessing của Akiko là một hệ thống gồm hai cơ chế gắn liền với nhau: **Mark** và **Exchange**.
+Ban đầu Akiko cảnh giác và giữ khoảng cách. Dần dần, Mani trở thành người cô đặc biệt tin tưởng; mối quan hệ phát triển thành tình chị em như gia đình.
+
+### Devil
+
+Akiko thường gọi [[Devil]] là "bà già". Devil không để tâm và thường xưng hô với các thành viên như "nhóc", "đứa" hoặc "thằng".
+
+Devil biết một phần quá khứ nhưng không ép Akiko kể lại, không xem cô khác biệt do hoàn cảnh hay sức mạnh. Với Devil, quá khứ không thay đổi việc Akiko vẫn là Akiko hiện tại.
+
+Hồ sơ cũ ghi cảnh Devil vỗ lưng Akiko, cười lớn, thông báo cô đã trở thành thành viên và có Blessing. Cách chấp nhận đầy tự nhiên ấy có ý nghĩa lớn với Akiko. Cần giữ cảnh này đồng thời phù hợp với quy trình tuyển chọn Beast Numbers đã cập nhật (Devil kiểm tra thực lực, quan sát, kích Blessing, sau đó tổ chức tiệc).
+
+Akiko là một trong những người không hoàn toàn xem việc Devil giám sát và bảo hộ là điều tiêu cực.
+
+### Beast Numbers
+
+Akiko ban đầu xem nơi này chỉ là chỗ được đưa tới. Mọi người không soi mói, không bắt cô kể quá khứ hay chứng minh vô tội, không đối xử với cô như đối tượng cần thương hại. Họ đối xử với Akiko như một người bình thường và đồng đội.
+
+Theo thời gian, cô dần mở lòng; họ trở thành gia đình của cô. Trong một buổi tối cả nhóm cùng Devil ngồi ăn uống, cười nói, cô vô thức nhận ra:
+
+> Có lẽ đây là nhà.
+
+Akiko thường là bộ não chiến thuật của nhóm, cũng là một dạng linh vật vì vẻ ngoài, tính lười và sự lập dị. Dù mọi người thường cãi nhau hay phá phách, họ cùng coi trọng nguyên tắc:
+
+> Nếu có thể cứu, thì cứu.
+
+Cô sẵn sàng hy sinh mình để bảo vệ đồng đội và người dân, nhưng biết những thành viên khác cũng sẽ làm điều tương tự. Vì thế, những cuộc tranh cãi có thể bắt đầu bằng "Không ai được phép hy sinh.", rồi lại có người lao ra cứu người khác, người được cứu nổi giận và cả nhóm tiếp tục cãi nhau.
+
+### Etheria
+
+[[Etheria]] là một trong những đối trọng trực tiếp của Akiko về tư duy tính toán và chiến thuật. Akiko không cố biến trận chiến thành bài toán có một đáp án duy nhất; cô luôn quan sát, thử nghiệm và thích nghi dựa trên thông tin mới.
+
+Không tự mặc định hai người từng có trận chiến cụ thể hoặc ai là người vượt trội hơn.
+
+## V. History
+
+### Childhood
+
+Akiko lớn lên trong làng Elf cùng cha mẹ và Empo. Cô vốn thông minh, lười, thực dụng và có nhiều thiên phú. Empo dạy cô đọc viết, đồng thời muốn em gái nhìn thấy thế giới bên ngoài, bởi trải nghiệm là vô giá.
+
+Hai anh em có lời hứa riêng từ nhỏ rằng Empo sẽ luôn ở bên em gái. Akiko đủ thông minh để nghĩ rằng lời hứa chỉ nhằm làm mình vui và yên tâm, cho đến khi nó được thực hiện theo cách cô không ngờ tới.
+
+Empo áp dụng bản chất Clone Magic và những kiến thức thu được từ phân thân của mình để chế tạo Staff, chấp nhận bản thân yếu đi một chút nhằm để lại vật đồng hành có thể bảo vệ Akiko.
+
+Cuốn sổ trong ngoại truyện thuộc về Empo, người từng dạy Akiko đọc và viết.
+
+### The Fall of the Family
+
+Một người thân của Akiko, con trai thứ của trưởng làng, âm thầm nuôi nhốt quái vật từ Rift. Hắn định tạo biến cố và lợi dụng định kiến với gia đình Akiko để tranh chức trưởng làng.
+
+Khi thời cơ đến, hắn thả sinh vật ra tấn công ngôi làng. Cha mẹ và Empo cố gắng cứu người dân trong hỗn loạn nhưng bị hắn tấn công lén. Akiko tận mắt chứng kiến mất mát của gia đình.
+
+Akiko biết người đứng sau sự việc nhưng không có bằng chứng; cô hiểu với thân phận Half-Elf đã bị kỳ thị, rất khó có ai tin mình.
+
+### The Cage
+
+Akiko bị nhốt trong một chiếc cũi ngay giữa làng, chịu sự bêu rếu và ngược đãi. Chiếc cũi được dự kiến thiết kế để khắc chế Wind Magic, nhưng không phải là lý do duy nhất khiến Akiko không thoát khỏi nơi đó.
+
+Cô mất phương hướng, sợ thế giới bên ngoài, không còn mong muốn bước đi. Staff cố gắng hỗ trợ và tìm cách thoát, nhưng Akiko vẫn chọn ở lại vì đó còn là nơi quen thuộc duy nhất. Lúc này cô chưa có Mark & Exchange, vì Blessing được Devil ban sau khi gia nhập.
+
+Staff giữ ấm cho cô vào ban đêm tới khi cạn Mana. Akiko về sau truyền Mana cho Staff, muốn nó tự rời đi nhưng nó vẫn ở lại. Khi cô tức giận, bất lực và bật khóc, Staff gõ nhẹ lên trán, đúng vị trí và lực gõ mà trước đây chỉ Empo từng làm.
+
+Akiko hiểu thêm về Staff, không còn cảm thấy mình hoàn toàn cô độc và quyết tâm rời khỏi làng.
+
+Ngày hôm sau, khi Akiko đang chuẩn bị rời đi, Mani xuất hiện và đấm tung chiếc cũi. Theo tuyến Mani, cô vô tình đến đây khi lần theo mùi thức ăn trên hành trình tìm nhóm trẻ Wild Frost.
+
+Chi tiết về chiếc cũi, lời thoại và các cảnh được giữ tại [[Akiko - Side Story]].
+
+### A New Home
+
+Mani đưa Akiko đến Devil Territory. Cô từng cảnh giác nhưng dần tìm lại niềm tin, trở thành Beast Numbers Number 06 và nhận Blessing từ Devil.
+
+Cảnh kết dự kiến của ngoại truyện diễn ra tại phòng Akiko trong nơi ở Beast Numbers: cô ngủ gục, Staff dùng Magic mang chăn đến đắp và ghi dòng cuối trong cuốn sổ Empo — "Kết Thúc".
+
+## VI. Blessing — Mark & Exchange
+
+Hai cơ chế gắn liền với nhau, được Devil ban sau khi Akiko gia nhập Beast Numbers.
 
 ### Mark
 
-Akiko có thể đặt một Mark lên mục tiêu.
+- Đặt Mark trực tiếp lên mục tiêu hoặc thông qua thứ Akiko nhìn thấy bằng mắt.
+- Có thể đánh dấu cả vật thể lẫn sinh vật.
+- Không giới hạn rõ số lượng Mark có thể duy trì cùng lúc theo hồ sơ hiện có.
+- Mark tồn tại đến khi được sử dụng theo mô tả cũ; đối thủ đủ mạnh có thể phá Mark.
+- Người bị Mark nhận biết mình bị đánh dấu; Akiko nhận biết trạng thái Mark đã đặt.
 
-Mark có thể được đặt trực tiếp lên mục tiêu hoặc thông qua bất cứ thứ gì mà Akiko có thể nhìn thấy thông qua đôi mắt của mình.
-
-Akiko không bị giới hạn về số lượng Mark có thể duy trì cùng lúc.
-
-Mark sẽ tồn tại cho đến khi được sử dụng.
-
-Akiko có thể đặt Mark lên cả vật thể lẫn sinh vật.
-
-Người bị Mark sẽ nhận biết được rằng bản thân đã bị đánh dấu, đồng thời Akiko cũng có thể nhận biết trạng thái của những Mark mà mình đã đặt.
+Cơ chế chính xác về việc tự hủy Mark, tồn tại khi Exchange liên tục và các môi trường đặc biệt cần đồng bộ với hệ thống Blessing.
 
 ### Exchange
 
-Exchange cho phép Akiko trao đổi vị trí giữa bản thân và một mục tiêu đã được Mark, hoặc trao đổi vị trí giữa những mục tiêu đã được Mark với nhau.
+Akiko trao đổi vị trí của bản thân với mục tiêu đã Mark, hoặc giữa hai mục tiêu đã Mark với nhau. Khoảng cách không phải giới hạn theo mô tả đã có.
 
-Khoảng cách không phải là giới hạn đối với Exchange.
+Một đồng đội, vật thể nhỏ hay mục tiêu ở vị trí thích hợp có thể trở thành điểm di chuyển. Cô thường sử dụng Blessing ngay cả trong đời sống để không phải đi bộ vô ích.
 
-Akiko có thể sử dụng Blessing này cho nhiều mục đích khác nhau, từ di chuyển thông thường cho đến chiến đấu và phối hợp với đồng đội.
+### Practical Limitations
 
-Akiko đặc biệt thích sử dụng Mark và Exchange để giảm bớt việc phải di chuyển bằng cách thông thường.
+Đối thủ đủ mạnh có thể phá Mark. Kẻ hiểu rõ mối liên kết cũng có thể tìm cách lợi dụng nó để phản công, phủ đầu Akiko. Sức mạnh phụ thuộc vào lựa chọn mục tiêu, vị trí và thời điểm, không chỉ khoảng cách.
 
-Nếu đã có một người hoặc vật thể phù hợp ở vị trí cần đến, Akiko thường không thấy lý do gì để phải tự mình đi bộ tới đó.
+Không nhầm Mark của Akiko với dấu ấn bảo hộ do Devil tạo cho Beast Numbers.
 
-### Giới hạn thực tế
+## VII. Wind Magic & Staff
 
-Mặc dù Mark & Exchange có tính linh hoạt rất cao, Blessing này không phải công cụ tuyệt đối.
+### Wind Magic
 
-Những đối thủ mạnh có thể phá bỏ Mark đã được đặt lên bản thân.
+Wind Magic là hệ Akiko thành thạo nhất. Cô hiểu nguyên lý của nó và có thể tự phát triển Spell mới bằng cách áp dụng nguyên lý điều khiển gió, không chỉ sử dụng những phép có sẵn.
 
-Một số đối thủ có khả năng quan sát và hiểu rõ cơ chế của Mark còn có thể lợi dụng chính mối liên kết này để phản công và phủ đầu Akiko.
+Các hệ Magic khác thường chỉ ở mức cơ bản; cô không có hứng thú học những thứ không thật sự cần thiết.
 
-Vì vậy, sức mạnh thực sự của Blessing không nằm ở việc nó có thể dịch chuyển bao xa, mà nằm ở cách Akiko lựa chọn mục tiêu, vị trí và thời điểm sử dụng.
+### Staff
 
----
+- Vũ khí duy nhất cô thực sự sử dụng thành thạo; cũng là vật hỗ trợ sinh hoạt.
+- Làm từ gỗ lấy ở một khu rừng già, do Empo tự chế tạo.
+- Mang một phần linh hồn Empo, hoạt động độc lập và có thể lựa chọn ở lại bảo vệ Akiko.
+- Cần Mana để duy trì và thi triển phép. Akiko có thể cung cấp Mana rất hiệu quả do quan hệ huyết thống với Empo; người ngoài khó đạt hiệu quả tương đương.
+- Có thể tự thi triển Magic song song với Akiko.
+- Có cơ chế bảo vệ, trực tiếp can thiệp dù bản thân có nguy cơ bị phá hủy hay xóa bỏ vĩnh viễn.
+- Không sở hữu Clone Magic, không thể nói chuyện bằng lời. Giao tiếp qua hành động và có thể sử dụng Magic để viết.
 
-# Trang bị
+Chi tiết về cấu tạo, giới hạn và ý chí của Staff: [[Empo]].
 
-## Staff
+## VIII. Combat Profile
 
-Akiko sở hữu một cây Staff được làm từ loại gỗ lấy từ một khu rừng già.
+Akiko có hai trạng thái gần như trái ngược. Trong đời thường, cô tìm cách giảm công sức. Khi thật sự nghiêm túc, cô tập trung cao độ, liên tục tính toán, quan sát kết quả và cập nhật phương án.
 
-Cây Staff này không chỉ đơn thuần là một món trang bị chiến đấu.
+### Multi-layered Solutions
 
-Akiko đã truyền một lượng Mana đủ lớn vào Staff để khiến nó có thể tự hoạt động và hỗ trợ cô trong sinh hoạt thường ngày.
+Akiko không tìm kiếm một kế hoạch hoàn hảo ngay từ đầu. Cô xây dựng chuỗi phương án dự phòng: nếu một giải pháp thất bại, thông tin thu được trở thành nền tảng cho giải pháp tiếp theo.
 
-Về bản chất, Staff giống như một dạng "AI bảo mẫu" luôn ở bên cạnh Akiko.
+### Position Control
 
-Nó có thể hỗ trợ Akiko trong nhiều tình huống khác nhau, đồng thời luôn lơ lửng bên cạnh để cô có thể dựa vào mỗi khi mỏi hoặc không muốn đứng quá lâu.
+Cô âm thầm thiết lập mạng lưới Mark trên chiến trường. Vật thể nhỏ, đồng đội, mục tiêu hay vị trí thích hợp đều có thể tham gia vào chuỗi giải pháp. Exchange kết hợp Wind Magic tạo ra liên tục những cơ hội di chuyển, tấn công và thay đổi bố cục giao tranh.
 
-Đối với Akiko, Staff vừa là vũ khí, công cụ hỗ trợ và cũng gần như là một người luôn phải để mắt đến cô.
+### No Wasted Movement
 
----
+Khi nghiêm túc, cô hiếm khi thực hiện hành động không có mục đích:
 
-# Triết lý sử dụng Blessing
+- Ném vật thể có thể nhằm tạo điểm Exchange thay vì tấn công.
+- Một bước lùi có thể chuẩn bị cho lần đổi chỗ tiếp theo.
+- Một Wind Spell có thể đồng thời tấn công, làm đổi quỹ đạo vật và tạo khoảng trống.
 
-Akiko không xem Mark & Exchange là một năng lực chỉ dành cho chiến đấu.
+Staff thi triển phép song song để tăng số hành động cô có thể triển khai, đồng thời ưu tiên hỗ trợ sinh tồn.
 
-Đối với cô, đây trước hết là một công cụ để loại bỏ những việc không cần thiết.
+### Strengths & Limitations
 
-Nếu có thể di chuyển mà không cần đi bộ, Akiko sẽ không đi bộ.
+- Nền tảng mạnh nhất là tư duy linh hoạt, tạo phương án tiếp nối, hiểu Wind Magic và kiểm soát vị trí.
+- Rất nghiêm túc khi người thân hay người dân gặp nguy hiểm.
+- Thể chất, sử dụng vũ khí khác và mức độ thành thạo các hệ Magic khác không phải sở trường.
+- Mark có thể bị phá và bị khai thác bởi đối thủ hiểu rõ cơ chế.
+- Staff phụ thuộc Mana; Akiko không thể xem nó như vật có năng lượng vô hạn.
 
-Nếu có thể để một đồng minh trở thành điểm di chuyển thuận tiện, Akiko sẽ tận dụng điều đó.
+## IX. Present
 
-Nếu một vật thể có thể được đặt ở vị trí thích hợp để tạo ra một phương án khác, Akiko sẽ ghi nhớ vị trí đó.
+Akiko coi Devil Territory là nơi mình chọn sống, Beast Numbers là gia đình thứ hai. Cô muốn bảo vệ cuộc sống bình thường của họ, không nhất thiết phải trở thành nhân vật mạnh nhất.
 
-Chính thói quen tối ưu hóa những thứ nhỏ nhặt trong cuộc sống cũng trở thành nền tảng cho cách Akiko sử dụng Blessing khi chiến đấu.
+Cô vẫn là người lười biếng từng sợ thế giới bên ngoài, nhưng giờ đây không còn cô độc. Việc đứng dậy vì những người quan trọng không đối lập với con người thật của Akiko; cô vốn là người chỉ bỏ công sức khi thực sự có lý do.
 
----
+## X. Pending Lore
 
-# Quá khứ
+- [ ] Tuổi hiện tại 24, tuổi cứu 15 và mốc chênh bốn tuổi với Empo; đối chiếu timeline Mani, Devil và Beast Numbers.
+- [ ] Quan hệ huyết thống chính xác của người phản bội (hồ sơ cũ gọi là cậu, đồng thời là con trai thứ của trưởng làng).
+- [ ] Tên làng, tên cha mẹ, tuổi các biến cố và thời gian bị giam.
+- [ ] Cấu tạo cũi khắc chế Wind Magic và lý do Staff không bị tịch thu hoặc phá hủy.
+- [ ] Cách Staff đề xuất phương án thoát và giao tiếp không lời trong các cảnh cụ thể.
+- [ ] Kiểm tra quy trình gia nhập Beast Numbers và cảnh Devil ban Blessing.
+- [ ] Giới hạn Mark & Exchange và Mana của Staff.
+- [ ] Tên chính thức của ngoại truyện.
 
-## Gia đình
-
-Akiko sinh ra trong một gia đình có xuất thân đặc biệt giữa cộng đồng Elf.
-
-Cha của cô là một Elf có địa vị cao trong tộc, trong khi mẹ cô là một con người và làm nghề thương nhân lái buôn. Hai người quen biết nhau thông qua việc buôn bán và trao đổi, sau đó dần nảy sinh tình cảm.
-
-Akiko là con lai giữa Elf và Human. Ngay từ khi còn nhỏ, sự khác biệt về chủng tộc khiến cô thường xuyên bị trêu chọc và kỳ thị bởi những người trong làng. Tuy nhiên, vì cha cô có địa vị cao nên những người đó không dám làm bất cứ điều gì quá đáng với Akiko.
-
-Akiko có một người anh trai tên là **Empo Gingo**, hơn cô bốn tuổi.
-
-Empo có tính cách hoàn toàn trái ngược với sự khép kín của Akiko. Anh mạnh mẽ, vui vẻ, hòa đồng và luôn sẵn sàng giúp đỡ người khác.
-
-Đối với Akiko, Empo không chỉ là anh trai mà còn là người mà cô tin tưởng nhất trong gia đình.
-
-Empo cũng là người sớm nhận ra rằng Akiko có tố chất đặc biệt. Nếu được lựa chọn một điều mà Empo từng nhìn thấy trước về tương lai của em gái, có lẽ đó chính là việc Akiko sẽ trở thành một người tài năng.
-
----
-
-## Biến cố
-
-Biến cố lớn nhất trong cuộc đời Akiko bắt đầu từ chính người cậu của cô, người con trai thứ của trưởng làng.
-
-Người này đã âm thầm nuôi nhốt một con quái vật xuất hiện từ Rift trong thời gian dài.
-
-Mục đích của hắn là lợi dụng sự tồn tại của con quái vật để tạo ra một biến cố đủ lớn, sau đó sử dụng sự kỳ thị dành cho gia đình Akiko nhằm có thể đạt chức vị trưởng làng.
-
-Khi thời cơ đến, hắn cố tình thả con quái vật ra khỏi nơi giam giữ và để nó tấn công ngôi làng.
-
-Cha mẹ và Empo của Akiko đã cố gắng cứu những người dân xung quanh trong lúc hỗn loạn.
-
-Tuy nhiên, ngay sau đó, người cậu đã trực tiếp ra tay và đâm lén cha mẹ cùng Empo của Akiko.
-
-Akiko tận mắt chứng kiến toàn bộ sự việc.
-
-Sau biến cố, thay vì được bảo vệ, Akiko lại trở thành mục tiêu để những người trong làng trút sự căm ghét và kỳ thị.
-
-Cô bị nhốt trong một chiếc cũi ngay giữa làng, bị bêu rếu, chửi rủa và đối xử như một kẻ đáng phải chịu đau khổ.
-
-Akiko biết rất rõ người đứng sau tất cả mọi chuyện.
-
-Cô biết chính cậu của mình là người đã sắp đặt biến cố ấy.
-
-Nhưng Akiko cũng hiểu rằng mình không có bằng chứng.
-
-Và với thân phận một Half-Elf vốn đã bị kỳ thị từ nhỏ, cô biết sẽ chẳng có ai tin lời mình.
-
-Vì vậy, dù biết sự thật, Akiko vẫn không thể làm gì.
-
-Sau biến cố, cô tiếp tục sống trong chiếc cũi giữa làng cho đến khi được Beast Numbers tìm thấy.
-
----
-
-# Beast Numbers
-
-## Thành viên thứ mười ba
-
-Akiko được đưa về Beast Numbers khi cô mười lăm tuổi.
-
-Người đầu tiên gặp và đưa cô rời khỏi ngôi làng là **Mani**, thành viên đầu tiên của Beast Numbers.
-
-Akiko ban đầu vẫn còn rất cảnh giác với người khác và khó có thể tin tưởng bất kỳ ai.
-
-Tuy nhiên, Beast Numbers không cố gắng ép cô phải kể lại quá khứ.
-
-Không ai soi mói.
-
-Không ai yêu cầu cô phải chứng minh mình vô tội.
-
-Cũng không ai đối xử với cô như một kẻ cần được thương hại.
-
-Họ đơn giản đối xử với Akiko như một thành viên trong nhóm hoặc một người đồng đội.
-
-Chính sự tự nhiên đó dần khiến Akiko mở lòng.
-
----
-
-## Một gia đình bất đắc dĩ
-
-Beast Numbers gồm tổng cộng mười ba thành viên, được Devil tập hợp từ những cá thể bất thường, mạnh mẽ và đặc biệt theo những cách riêng, đồng thời sở hữu ý chí bất khuất.
-
-Các thành viên được xếp thứ tự dựa trên thời điểm gia nhập.
-
-Akiko là một trong những thành viên quan trọng của nhóm và cũng là bộ não chính trong nhiều hoạt động của Beast Numbers.
-
-Tuy nhiên, ngoài vai trò chiến thuật, Akiko còn dần trở thành một dạng linh vật của cả nhóm.
-
-Các thành viên thường xuyên hoạt động cùng nhau, nhưng do mỗi người đều sở hữu tính cách rất khác biệt nên những cuộc cãi vã, tranh luận và cả những trò phá phách là chuyện xảy ra thường xuyên.
-
-Đối với Akiko, ban đầu Beast Numbers chỉ là nơi cô bị đưa tới.
-
-Về sau, họ dần trở thành đồng đội.
-
-Rồi trở thành những người mà cô tin tưởng.
-
-Cho đến một buổi tối bình thường, khi cả nhóm cùng Devil ngồi ăn uống, cười đùa và nói chuyện, Akiko chỉ vô thức nhận ra một điều rất đơn giản:
-
-**Có lẽ đây là nhà.**
-
-Không có khoảnh khắc đặc biệt nào diễn ra.
-
-Chỉ là từ một lúc nào đó, Akiko đã thôi xem mình là một người đang tạm thời ở cùng họ.
-
----
-
-# Empo và Staff
-
-Empo từng tự tay làm một cây Staff dành cho Akiko.
-
-Đối với anh, đó không chỉ là một món quà mà còn là thứ có thể ở bên cạnh em gái ngay cả khi bản thân anh không thể làm điều đó.
-
-Sau biến cố, cây Staff ấy vẫn còn tồn tại.
-
-Một phần linh hồn của Empo vẫn ẩn chứa bên trong nó.
-
-Chính phần linh hồn ấy khiến Staff có khả năng hoạt động như một người bảo mẫu luôn ở cạnh Akiko.
-
-Staff vẫn giữ những nét tính cách vốn thuộc về Empo: quan tâm, bảo vệ và luôn để ý đến Akiko.
-
-Đối với Akiko, Staff đã trở thành một sự hiện diện quen thuộc trong cuộc sống.
-
-Nó lơ lửng bên cạnh cô, hỗ trợ trong sinh hoạt, đồng thời cũng là nơi để Akiko dựa vào mỗi khi mỏi hoặc đơn giản là không muốn tự mình đứng quá lâu.
-
-Akiko không xem Staff chỉ là một món vũ khí.
-
-Nó là một phần ký ức về người anh trai đã mất và cũng là một trong những thứ vẫn ở bên cô cho đến hiện tại.
-
----
-
-Cây Staff ấy vẫn còn lưu giữ một phần linh hồn của Empo.
-
-Phần linh hồn còn sót lại không khiến Empo thực sự sống lại, cũng không biến Staff thành một con người hoàn chỉnh. Nó chủ yếu giữ lại tính cách, bản năng và cách Empo từng chăm sóc Akiko.
-
-Vì vậy, Staff có xu hướng tự động quan tâm đến Akiko, hỗ trợ cô trong sinh hoạt và đặc biệt ưu tiên sự an toàn của cô.
-
-Akiko biết rõ điều này ngay từ đầu.
-
-Cô cũng hiểu rằng Staff không thể thực sự nói chuyện với mình bằng lời nói. Tuy nhiên, Akiko vẫn thường xuyên tự độc thoại và trò chuyện với Staff như thể đang nói chuyện với Empo.
-
-Đối với Akiko, đó không phải là một cách cố gắng phủ nhận cái chết của anh trai.
-
-Đó chỉ đơn giản là một thói quen cô đã giữ lại.
-
-Trong những tình huống nguy hiểm, Staff có thể tự mình sử dụng phép thuật và phối hợp song song với những phép thuật mà Akiko đang thi triển.
-
-Staff cũng sở hữu một cơ chế bảo vệ Akiko, cho phép nó chủ động can thiệp để bảo vệ cô ngay cả khi bản thân có nguy cơ bị phá hủy hoặc bị xóa bỏ vĩnh viễn.
-
----
-
-# Mani
-
-Mani là thành viên đầu tiên của Beast Numbers mà Akiko gặp và cũng là người trực tiếp đưa Akiko ra khỏi ngôi làng năm cô mười lăm tuổi.
-
-Ban đầu, Akiko vẫn giữ khoảng cách và cảnh giác với Mani như với những người khác.
-
-Tuy nhiên, theo thời gian, mối quan hệ giữa hai người dần trở thành một mối quan hệ chị em theo đúng nghĩa gia đình.
-
-Akiko đặc biệt tin tưởng Mani.
-
-Việc Mani đưa Akiko về Beast Numbers cũng trở thành một trong những bước ngoặt lớn nhất trong cuộc đời cô.
-
----
-
-# Devil
-
-Đối với Akiko, Devil thường được gọi đơn giản là **"bà già"**, giống cách phần lớn thành viên khác trong Beast Numbers vẫn gọi.
-
-Devil cũng không quá để tâm tới cách gọi đó và thường thoải mái gọi các thành viên bằng những cách như "nhóc", "đứa" hoặc "thằng".
-
-Devil nhìn Akiko như một thành viên bình thường trong Beast Numbers.
-
-Không có sự phân biệt đặc biệt chỉ vì quá khứ hay năng lực của cô.
-
-Devil biết một phần về quá khứ của Akiko, nhưng không ép cô kể lại.
-
-Bản thân Devil cũng không có hứng thú soi mói quá khứ của các thành viên. Theo Devil, biết hay không biết những chuyện đã xảy ra không thay đổi việc Akiko hiện tại vẫn là Akiko.
-
-Khi Devil ban Blessing cho Akiko, khoảnh khắc ấy không hề long trọng.
-
-Devil chỉ đơn giản vỗ vào lưng Akiko, cười lớn rồi thông báo rằng cô đã là thành viên mới của Beast Numbers và đã có Blessing.
-
-Đối với Akiko, đó cũng là một trong những khoảnh khắc đầu tiên khiến cô cảm nhận rằng mình thực sự được chấp nhận.
-
----
-
-# Beast Numbers
-
-Beast Numbers gồm tổng cộng mười ba thành viên.
-
-Đây là một nhóm tập hợp những cá thể bất thường, mạnh mẽ và đặc biệt theo những cách riêng, cùng với ý chí bất khuất mà Devil lựa chọn để tập hợp lại.
-
-Các thành viên được xếp thứ tự dựa trên thời điểm gia nhập.
-
-Mặc dù sở hữu sức mạnh và tính cách rất khác nhau, những thành viên của Beast Numbers đều có chung một cốt lõi:
-
-> **Nếu có thể cứu, thì cứu.**
-
-Họ thường xuyên hoạt động cùng nhau.
-
-Do mỗi người đều có cá tính riêng, Beast Numbers thường xuyên xảy ra những cuộc tranh cãi, cãi vã và những trò phá phách vô nghĩa.
-
-Tuy nhiên, đằng sau những điều đó là một tập thể thật sự coi nhau như đồng đội và gia đình.
-
-Akiko là một trong những thành viên quan trọng nhất về mặt chiến thuật.
-
-Cô thường đảm nhiệm vai trò bộ não chính của nhóm, đồng thời cũng trở thành một dạng linh vật vì tính cách lười biếng, vẻ ngoài dễ thương và cách cư xử có phần lập dị.
-
-Akiko đã coi Beast Numbers là **ngôi nhà thứ hai** của mình.
-
-Chính vì vậy, nếu một thành viên Beast Numbers hoặc người dân trong Devil Territory gặp nguy hiểm, sự lười biếng thường ngày của Akiko sẽ biến mất gần như hoàn toàn.
-
-Cô có thể lập tức chuyển sang trạng thái suy nghĩ nghiêm túc và tìm kiếm phương án giải quyết.
-
-Akiko sẵn sàng hy sinh bản thân để bảo vệ những người mà cô coi là gia đình.
-
-Tuy nhiên, cô biết rõ những thành viên khác cũng sẽ làm điều tương tự.
-
-Vì vậy, những cuộc tranh cãi quen thuộc của Beast Numbers thường bắt đầu từ việc:
-
-> **"Không ai được phép hy sinh."**
-
-Sau đó, rất có thể vẫn sẽ có người lao ra cứu người khác.
-
-Người được cứu sẽ nổi giận.
-
-Cả nhóm tiếp tục cãi nhau.
-
-Nhưng cuối cùng, họ vẫn sẽ tiếp tục chiến đấu cùng nhau.
-
----
-
-# Wind Magic
-
-Akiko có năng khiếu đặc biệt với **Wind Magic**.
-
-Đây là hệ Magic mà cô sử dụng thường xuyên nhất và cũng là hệ mà cô đã đạt được mức độ thành thạo cao nhất.
-
-Akiko không chỉ sử dụng những phép thuật Wind Magic có sẵn.
-
-Nhờ hiểu rõ bản chất của việc điều khiển gió, cô có thể tự mình áp dụng nguyên lý của Wind Magic để xây dựng và phát triển thêm nhiều Spell khác nhau.
-
-Mặc dù hình thức sử dụng có thể thay đổi, bản chất của những phép thuật này vẫn thuộc về Wind Magic.
-
-Akiko chỉ biết và sử dụng những loại Magic khác ở mức cơ bản.
-
-Cô không có hứng thú học quá nhiều hệ thống khác nếu chúng không thực sự cần thiết.
-
----
-
-# Trang bị và Staff trong chiến đấu
-
-Staff là vũ khí duy nhất mà Akiko thực sự sử dụng.
-
-Cô không thành thạo những loại vũ khí khác, phần lớn bởi Akiko vốn không thích vận động và không muốn dành thời gian rèn luyện những kỹ năng mà bản thân cho rằng không cần thiết.
-
-Trong chiến đấu, Staff có thể tự mình sử dụng phép thuật song song với Akiko.
-
-Điều này cho phép Akiko triển khai nhiều hành động cùng lúc mà không cần tự mình thực hiện toàn bộ.
-
-Staff cũng có thể tự động kích hoạt cơ chế bảo vệ Akiko khi nhận thấy cô đang gặp nguy hiểm.
-
-Ngay cả khi một đòn tấn công có thể khiến Staff bị phá hủy hoặc xóa bỏ vĩnh viễn, nó vẫn ưu tiên bảo vệ Akiko.
-
----
-
-# Phong cách chiến đấu
-
-Akiko có hai trạng thái gần như trái ngược nhau.
-
-Trong cuộc sống thường ngày, cô rất lười vận động và luôn tìm cách giảm bớt những việc bản thân phải làm.
-
-Trong chiến đấu, đặc biệt là khi thật sự nghiêm túc, đặc điểm ấy gần như biến mất.
-
-Akiko bước vào trạng thái tập trung cao độ và bắt đầu suy nghĩ liên tục về những giải pháp có thể nối tiếp nhau.
-
-Cô không chỉ chuẩn bị một phương án.
-
-Akiko có xu hướng xây dựng cả một chuỗi phương án dự phòng, trong đó mỗi giải pháp có thể trở thành nền tảng cho giải pháp tiếp theo nếu phương án trước đó thất bại.
-
-Cô không cố gắng khiến một kế hoạch hoàn hảo ngay từ đầu.
-
-Thay vào đó, Akiko liên tục quan sát kết quả, cập nhật thông tin và thay đổi lựa chọn phù hợp với tình hình thực tế.
-
----
-
-## Mark & Exchange trong chiến đấu
-
-Mark & Exchange là nền tảng quan trọng nhất trong cách Akiko chiến đấu.
-
-Akiko có thể sử dụng Mark để biến những vật thể và đồng đội xung quanh trở thành các điểm có thể khai thác về mặt vị trí.
-
-Cô có thể đặt Mark lên nhiều mục tiêu cùng lúc và duy trì chúng cho đến khi cần sử dụng.
-
-Trong những trận chiến kéo dài, Akiko thường âm thầm tạo ra một mạng lưới vị trí để có thể thay đổi chiến trường theo ý mình.
-
-Một vật thể nhỏ, một đồng đội, một điểm trên địa hình hay chính đối thủ đều có thể trở thành một phần trong chuỗi giải pháp của Akiko.
-
-Akiko không nhất thiết phải tự mình tiếp cận mục tiêu.
-
-Nếu có thể trao đổi vị trí với một điểm đã được Mark, cô sẽ sử dụng Exchange thay vì di chuyển theo cách thông thường.
-
-Điều này khiến Akiko có thể kết hợp tốc độ di chuyển, thay đổi vị trí và Wind Magic thành một chuỗi hành động liên tục.
-
----
-
-## Không có động tác thừa
-
-Khi thật sự nghiêm túc, Akiko gần như không thực hiện bất kỳ động tác nào nếu nó không có mục đích.
-
-Một chuyển động nhỏ có thể đồng thời phục vụ nhiều mục đích khác nhau.
-
-Một vật thể được ném đi có thể không phải để tấn công mà để tạo ra một điểm Exchange.
-
-Một bước lùi có thể là để đưa bản thân vào vị trí thích hợp cho một lần đổi chỗ tiếp theo.
-
-Một Spell Wind Magic có thể vừa dùng để tấn công, vừa thay đổi quỹ đạo vật thể, đồng thời tạo ra một khoảng trống cho hành động tiếp theo.
-
-Akiko thường không giải thích những điều này trong lúc chiến đấu.
-
-Chính vì vậy, đối thủ đôi khi có thể cho rằng cô vừa thực hiện một hành động vô nghĩa, chỉ để nhận ra vài giây sau rằng hành động đó đã trở thành một phần của kế hoạch lớn hơn.
-
----
-
-# Trạng thái nghiêm túc
-
-Khi Akiko thật sự bước vào trạng thái chiến đấu nghiêm túc, cô thường hơi nheo mắt và cau mày nhẹ.
-
-Đây là dấu hiệu cho thấy cô đang suy nghĩ rất sâu và bắt đầu tính toán các phương án.
-
-Tuy nhiên, những thành viên Beast Numbers thường xuyên trêu chọc cô vì biểu cảm này thay vì cảm thấy đáng sợ.
-
-Theo họ, Akiko khi nghiêm túc vẫn trông rất dễ thương.
-
-Akiko thường không phản ứng quá nhiều với những lời trêu chọc đó nếu chúng không ảnh hưởng đến nhiệm vụ.
-
----
-
-# Di chuyển
-
-Akiko hiếm khi thích đi một mình.
-
-Một trong những lý do đơn giản nhất là cô không thích phải tự mình di chuyển quá nhiều.
-
-Akiko có xu hướng đặt Mark lên những đồng minh thân thiết để có thể sử dụng Exchange và bám theo họ thay vì tự đi bộ.
-
-Đối với Akiko, nếu đã có một người mà mình có thể trao đổi vị trí cùng, thì việc phải đi bộ cả quãng đường là một điều hoàn toàn không cần thiết.
-
-Thói quen này diễn ra cả trong cuộc sống hàng ngày lẫn những chuyến hành quân.
-
-Trong chiến đấu, thói quen tưởng như lười biếng ấy lại trở thành một lợi thế chiến thuật, bởi Akiko đã quen với việc coi đồng đội như những điểm vị trí có thể phối hợp thay vì chỉ đơn thuần là những người đứng bên cạnh mình.
-
----
-
-# Sự đối đầu với Etheria
-
-Trong thế giới của Coldra, Akiko là một trong những đối trọng trực tiếp với **Etheria**.
-
-Cả hai đều nổi bật bởi cách sử dụng trí não và năng lực tính toán, nhưng hướng tiếp cận của họ không hoàn toàn giống nhau.
-
-Akiko không cố gắng biến mọi trận chiến thành một bài toán có một đáp án duy nhất.
-
-Cô quan sát, thử nghiệm, thay đổi và liên tục tìm kiếm phương án tiếp theo dựa trên những gì đối phương vừa thể hiện.
-
-Mark & Exchange cùng Wind Magic cho phép Akiko biến những ý tưởng ấy thành hành động thực tế trên chiến trường.
-
-Đối với Akiko, một kế hoạch tốt không nhất thiết phải đúng ngay từ đầu.
-
-Điều quan trọng là cô phải luôn có một con đường khác để tiếp tục.
-
----
-
-# Triết lý
-
-Akiko không tin rằng sức mạnh quyết định tất cả.
-
-Một Blessing đơn giản vẫn có thể trở nên đáng sợ nếu người sử dụng hiểu rõ giới hạn và khả năng khai thác của nó.
-
-Theo Akiko, điều đáng quan tâm không phải là một năng lực có bao nhiêu sức mạnh, mà là:
-
-> **Nó có thể được sử dụng như thế nào?**
-
-Cô không thích làm những việc không cần thiết.
-
-Nhưng một khi đã có lý do thực sự để hành động, Akiko sẽ không tiếc công sức.
-
-Đặc biệt, khi người cô coi trọng bị đe dọa, toàn bộ thái độ lười biếng thường ngày sẽ biến mất.
-
----
-
-# Mục tiêu
-
-Điều Akiko muốn bảo vệ nhất chính là **ngôi nhà thứ hai của mình**.
-
-Beast Numbers là gia đình của cô.
-
-Devil Territory là nơi cô lựa chọn để sống.
-
-Vì vậy, Akiko muốn bảo vệ những người ở đó bằng mọi giá.
-
-Cô không có tham vọng trở thành người mạnh nhất.
-
-Cô cũng không muốn chứng minh bản thân với bất kỳ ai.
-
-Đối với Akiko, chỉ cần những người mà cô coi là gia đình vẫn còn có thể cãi nhau, phá phách, ăn uống và tiếp tục sống cùng nhau đã là đủ.
-
----
-
-# Ghi chú
-
-Akiko vốn đã lười từ nhỏ.
-
-Biến cố gia đình không tạo ra sự lười biếng của cô, mà chỉ khiến Akiko thu mình hơn và trở nên khó tin người.
-
-Việc Beast Numbers đối xử với cô như một thành viên bình thường là một trong những nguyên nhân lớn nhất khiến cô dần mở lòng trở lại.
-
-Akiko không phải một thiên tài vì bản thân luôn biết đáp án.
-
-Cô nguy hiểm vì biết cách tiếp tục suy nghĩ khi đáp án đầu tiên thất bại.
-
-Và khi Akiko thật sự muốn đứng dậy vì những người mình coi trọng, rất khó để khiến cô quay trở lại với vẻ lười biếng thường ngày.
+Related: [[Empo]], [[Akiko - Side Story]], [[Mani]], [[Beast Numbers]], [[Devil]], [[Etheria]], [[Blessing Overview]].
