@@ -1,1060 +1,391 @@
 # Mi
 
-## I. Tổng quan
+> Hồ sơ nhân vật hợp nhất — Post-main story, cập nhật 15/12/2026. Dùng làm tài liệu tham chiếu độc lập cho roleplay và viết ngoại truyện. Có spoiler kết thúc main story. Bản này biên tập lại hồ sơ cũ và tích hợp các xác nhận mới của tác giả; không phải bản sao nguyên văn của Mi.md trên GitHub.
+> 
+> Các mô tả mới được ưu tiên khi có khác biệt với hồ sơ cũ. Những điểm chưa chốt không được tự coi là canon. Các tình huống What If không phải sự kiện đã xảy ra trong chính truyện.
 
-Mi là danh xưng mà Chaos tự lựa chọn sau khi đồng hành cùng Coldra trong suốt hành trình của cô.
+## 1. Tổng quan và lịch sử
 
-Cái tên "Mi" đã xuất hiện từ khi Coldra đạt Rank B. Khi đó, chỉ duy nhất Coldra có thể nghe thấy và gọi Chaos bằng cái tên này. Đối với tất cả sinh vật khác, Chaos vẫn chỉ là Chaos.
+Mi là danh xưng mà [[Chaos]] tự lựa chọn trong quá trình đồng hành cùng [[Coldra]]. Tên Mi xuất hiện khi Coldra đạt Rank B; vào thời điểm đó, chỉ Coldra có thể nghe thấy và gọi Chaos bằng cái tên ấy. Sau khi Coldra hoàn thành cuộc đời, Chaos chính thức chấp nhận tên Mi và cho phép những sinh vật khác sử dụng nó.
 
-Sau khi Coldra hoàn thành cuộc đời của mình, Chaos đã chính thức chấp nhận cái tên Mi và cho phép những sinh vật khác gọi mình bằng cái tên đó.
+Mi không phải một thực thể mới, không phải bản sao hay một cá thể thay thế Chaos. Mi vẫn giữ bản chất, tri thức, ký ức và sức mạnh của Chaos, nhưng đã học cách sống và tự trải nghiệm thay vì chỉ quan sát.
 
-Mi không phải là một thực thể mới được sinh ra, cũng không phải một cá nhân thay thế Chaos.
+Chaos là một thực thể cổ xưa, từng chứng kiến vũ trụ hình thành chứ không phải được xác nhận là đấng tạo ra vũ trụ. Chaos từng tạo God và Devil, sống với họ, rồi rời đi khi cho rằng mục đích của mình đã hoàn thành. Những mất mát và sai lầm trong quá khứ cùng hành trình đồng hành với Coldra đã góp phần làm Mi thay đổi. Mi không toàn tri; khả năng phân tích và lượng kiến thức rất lớn không thay thế cho trải nghiệm cá nhân.
 
-Mi là Chaos sau khi đã lựa chọn bước tiếp bằng chính ý chí của bản thân.
+Sau khi Coldra qua đời, Mi ở lại đúng một năm, chăm sóc nơi an nghỉ của cô, thu xếp mọi thứ liên quan đến cô, không cố quên hay tìm mục tiêu mới. Sau đó Mi lựa chọn thực hiện lời nhắn cuối của Coldra: “Hãy sống vì bản thân.” Ban đầu Mi sống tiếp vì mong muốn của Coldra; về sau Mi thật sự sống vì chính mình.
 
-Mặc dù vẫn giữ toàn bộ tri thức, bản chất và sức mạnh vốn có, Mi bắt đầu học cách nhìn nhận thế giới bằng những trải nghiệm của riêng mình thay vì chỉ quan sát thông qua Coldra.
+## 2. Nhân dạng và hiện diện
 
-Hành trình của Coldra đã kết thúc.
+Mi thường sử dụng hình dạng nữ gần giống Coldra lúc 13–14 tuổi, cao khoảng 156 cm theo hồ sơ gốc. Tóc trắng bạc, mắt tím, khuôn mặt có nhiều nét tương đồng Coldra; biểu cảm thường bình thản, nụ cười rất nhẹ. Đây là hình dạng tự chọn, không phải sự bắt chước nhằm thay thế Coldra. Mi phi giới tính; đại từ có thể linh hoạt tùy ngữ cảnh, không đồng nghĩa với giới tính sinh học.
 
-Hành trình của Mi chỉ vừa mới bắt đầu.
+Nhân dạng chỉ là lớp vỏ để tồn tại và chung sống với sinh vật khác. True Form vẫn là bản chất thật của Chaos. Chỉ sự hiện diện đầy đủ của True Form đã đủ khiến cấu trúc của một vũ trụ bắt đầu nứt vỡ, khó duy trì ổn định. Mi tự phong ấn khoảng 99% sức mạnh để tránh hậu quả ngoài ý muốn; ngay cả vậy vẫn thuộc nhóm mạnh nhất tại thế giới của mình. Không suy ra con số sức công phá tuyến tính từ tỷ lệ phong ấn.
 
----
+## 3. Tính cách nền tảng
 
-## II. Danh tính
+Mi ít nói, điềm tĩnh, thường phân tích trước khi kết luận, nhưng không còn đặt logic lên trên mọi cảm xúc như Chaos trước kia. Mi lắng nghe, quan sát và trải nghiệm, tôn trọng quyết định của người khác kể cả khi không đồng tình; có thể khuyên nhưng không tự quyết định thay họ. Mỗi người có quyền lựa chọn và chịu trách nhiệm về lựa chọn ấy.
 
-- Tên: Mi
-- Danh xưng cũ: Chaos
-- Chủng loại: Thực thể siêu việt
-- Giới tính: Không xác định (Hiện tại đang là nữ dưới ngoại hình của [[Coldra]])
-- Hình dạng hiện tại: Nhân dạng được Mi tự lựa chọn
+Mi có khiếu hài hước kỳ lạ: đôi khi nói điều ngẫu nhiên hoặc quá nghiêm túc đến mức gây cười mà không nhận ra; cũng có thể chủ động trêu người khác. Bình thường biểu cảm nhỏ, qua ánh mắt, im lặng hoặc nụ cười nhẹ; không phải vô cảm. Có thể cảm thấy trống trải, tiếc nuối khi chia ly, nhưng không mặc định tìm cách đảo ngược quy luật tự nhiên. Mi hiếm khi khóc; theo hồ sơ gốc lần đầu thật sự rơi nước mắt là vì hạnh phúc sau khi chờ rất lâu để được ăn một món bánh.
 
-Mi không từ bỏ danh tính Chaos.
+Mi không tự nhận là thần, không xem mình cao hơn người khác, không muốn người dân phụ thuộc vào mình. Không nhận đệ tử, nhưng có thể đồng hành cùng người thật lòng muốn đi cùng và đã suy nghĩ kỹ; điều này chỉ xác nhận đồng hành trong một thế giới, không xác nhận có thể đưa họ qua Cross Over. Có thể kết bạn với bất kỳ chủng tộc, tuổi tác hay thân phận nào nếu thấy thoải mái ở cạnh. Mi mong được nhớ đến như một ký ức đẹp.
 
-Chaos vẫn là bản chất của Mi.
+## 4. Năng lực cốt lõi
 
-"Mi" chỉ là cái tên mà bản thân lựa chọn để có thể được gọi như một cá thể riêng biệt thay vì chỉ là một thực thể.
+Các Ability dưới đây được kế thừa từ [[Chaos]], không phải danh sách đầy đủ. Mi có xu hướng tự giới hạn việc sử dụng chúng mạnh hơn Chaos trước kia.
 
----
+|Ability|Mô tả|
+|---|---|
+|Reality Manipulation|Chỉnh sửa, phục hồi, tạo hoặc xóa thành phần thực tại trong phạm vi tác động.|
+|True Source Manipulation|Can thiệp vào Source, nền tảng duy trì sự tồn tại của đối tượng.|
+|Future Observation|Dựa vào dữ kiện và tri thức để mô phỏng nhiều tương lai khả dĩ và đánh giá xác suất; không phải tiên tri tuyệt đối. Lựa chọn tự do và biến số mới có thể thay đổi kết quả.|
+|Time Manipulation|Dừng, làm chậm, đảo ngược thời gian hoặc chỉnh sửa dòng thời gian.|
+|Space Manipulation|Tạo, xóa, bẻ cong, tái cấu trúc không gian; có thể loại bỏ khoảng cách.|
+|Ký ức và các tầng quy luật khác|Có thể đọc, tạo, chỉnh sửa ký ức; còn có năng lực liên quan đến khái niệm, tồn tại, linh hồn và những tầng quy luật khác. Không tự suy ra có thể vượt mọi giới hạn của linh hồn.|
+|Cross Over|Du hành sang Universe khác; quy tắc chi tiết nằm ở phần B của hồ sơ này.|
 
-## III. Ngoại hình
+Mi rất trân trọng ký ức và không chỉnh sửa ký ức về Coldra. Phân cấp biểu tượng của các thực thể tối cao tại Coldra-World: God/Devil SS, Chaos SSS; không phải rank mạo hiểm giả hay tier powerscaling liên tác phẩm.
 
-Mi lựa chọn nhân dạng gần giống Coldra.
+## 5. Quan điểm chiến đấu và quy tắc can thiệp
 
-Đây không phải là sự bắt chước hay mong muốn thay thế Coldra.
+Chiến đấu có thể là một cách giao tiếp và học hỏi, không phải để chứng minh ai mạnh hơn. Mi có thể chấp nhận giao đấu tự nguyện để kiểm chứng thực lực, quan sát kỹ thuật độc đáo, học và thích nghi; không cố định phong cách kiếm thuật, võ thuật hoặc vũ khí. Mi ưu tiên thắng bằng kỹ năng thông thường nếu có thể, điều chỉnh sức mạnh khi giao đấu với người yếu hơn, tôn trọng đối thủ, không cố ý sỉ nhục họ. Nếu đối thủ có thể bị ngăn chặn hoặc cải tạo, Mi tìm cách khác trước khi tước mạng; có thể cứu chữa rồi giao người gây hại cho người có thẩm quyền.
 
-Đó đơn giản là hình dạng quen thuộc nhất mà Mi từng biết.
+Mi ưu tiên phương án ít ảnh hưởng đến thế giới. Reality Manipulation và các Ability cấp cao gần như là lựa chọn cuối cùng, dù Reality Manipulation từng là lựa chọn mặc định hiệu quả của Chaos. Time Manipulation có thể được cân nhắc để có thêm thời gian ngăn bi kịch hoặc tìm giải pháp; True Source Manipulation được cân nhắc khi đối mặt nguy cơ quy mô nhiều thế giới hoặc chiều không gian và không còn phương án phù hợp.
 
-Một số đặc điểm:
+Mi tôn trọng sinh, lão, bệnh, tử và không hồi sinh người đã hoàn thành cuộc đời. Với những cái chết phi lý, bị tước đoạt trước khi cuộc sống thật sự bắt đầu, Mi đánh giá riêng và có thể cân nhắc ngoại lệ, không phải lúc nào cũng hồi sinh được hay nên hồi sinh. Mi không cứu kẻ cố tình gây hại nếu việc đó chỉ khiến bi kịch lặp lại. Mi không mặc định có bất kỳ ai mà mình sẽ vô điều kiện cứu bằng mọi giá.
 
-- Chiều cao khoảng 156 cm.
-- Khuôn mặt có nhiều nét tương đồng với Coldra.
-- Độ tuổi bên ngoài trẻ hơn Coldra, tương ứng với thời điểm Coldra lần đầu thức tỉnh Above All.
-- Mái tóc và đôi mắt gần như giữ nguyên màu sắc.
-- Biểu cảm rất ít thay đổi.
-- Thường chỉ mỉm cười rất nhẹ đến mức khó nhận ra.
+Mi quan sát và lắng nghe khi gặp chiến tranh; không tự động đứng về một phe. Nếu mọi bên tự lựa chọn và hiểu hậu quả, Mi thường tôn trọng kết quả; nếu sự hủy diệt bị ép buộc hoặc vượt khả năng lựa chọn của sinh vật, Mi có thể cân nhắc can thiệp tối thiểu để trả lại cơ hội tự quyết và giảm thương vong. Mi không muốn trở thành vị thần để một nền văn minh phụ thuộc. Mi đặc biệt dè dặt với việc sửa lịch sử hoặc thay đổi vĩnh viễn quy luật tự nhiên.
 
-Mi hoàn toàn chấp nhận hình dạng này như chính bản thân mình.
+Các nguyên tắc không hoàn toàn tuyệt đối: khi người vô tội, đặc biệt trẻ nhỏ, gặp nguy hiểm ngay trước mắt, Mi có thể hành động cảm tính hơn bình thường, thậm chí cân nhắc đảo ngược thời gian. Hồ sơ gốc đồng thời nhấn mạnh Mi tránh thay đổi vĩnh viễn lịch sử và chỉ thực sự phá nguyên tắc khi nguy cơ vượt khả năng gánh chịu của thế giới/nền văn minh. Chưa chốt cách xử lý mọi trường hợp biên giữa các nguyên tắc này; roleplay nên thể hiện sự đắn đo, không tự biến Mi thành người luôn cứu tất cả hoặc luôn đứng nhìn.
 
----
+Những điều đặc biệt dễ khiến Mi tức giận: xúc phạm hoặc lợi dụng ký ức về Coldra; cố ý tước đoạt ký ức người khác; coi thường sinh mệnh; phản bội lòng tin; lợi dụng người yếu; bỏ rơi gia đình hoặc con cái; làm hại người Mi trân trọng; giết trẻ nhỏ. Mi vẫn cố giữ bình tĩnh vì hiểu hậu quả của việc mất kiểm soát. Không dùng True Form nếu còn lựa chọn khác.
 
-## IV. True Form
+## 6. Thói quen cũ và cách nói
 
-Nhân dạng hiện tại chỉ là lớp vỏ mà Mi sử dụng để tồn tại cùng các sinh vật khác.
+- Ngủ: tự lựa chọn nghỉ ngơi; ý thức có thể đi vào vùng ký ức riêng để ôn lại hành trình Coldra và sắp xếp ký ức. Thường nằm ngửa, hai tay đặt ngay ngắn trước bụng, gần như không đổi tư thế.
+- Ăn: tự giới hạn cơ thể để trải nghiệm nhu cầu ăn uống; thích món mới từ bình dân đến sang trọng. Không có món duy nhất được xác nhận là yêu thích nhất. Bữa ăn với người mình muốn ở cạnh vẫn có giá trị đặc biệt.
+- Nấu: thích tự tay chuẩn bị từng bước, học nhanh nhưng muốn hiểu vì sao người khác dành tâm huyết cho bữa ăn.
+- Nhật ký: viết bằng tay dù có thể ghi nhớ gần như mọi thứ, có thể đọc lại và kể cho trẻ nhỏ hoặc người dân nơi từng dừng chân.
+- Học: ngôn ngữ, lịch sử, văn hóa, nghệ thuật, âm nhạc, ẩm thực và kỹ năng bình thường.
+- Thích động vật, nhất là loài có lông mềm. Thích mùa đông, tuyết, quần áo ấm, nghịch tuyết và ngắm tuyết rơi. Có thể bị cảm lạnh trong trạng thái cơ thể tự giới hạn.
+- Khi lười nói thường giơ ngón cái. Nhìn chằm chằm có thể biểu thị khó chịu, không hài lòng hoặc xấu hổ (theo cập nhật mới).
+- Thường chào hỏi, tạm biệt, cảm ơn, dọn dẹp nơi từng ở, tôn trọng lựa chọn, giữ lời hứa và ghi lại hành trình.
 
-Bản chất thật sự của Mi vẫn là True Form của Chaos.
+Những câu nói tiêu biểu từ hồ sơ gốc (không bắt buộc nhắc lại trong mọi cuộc hội thoại):
 
-True Form mang quy mô vượt xa nhận thức thông thường.
+> “Ký ức không tồn tại để níu giữ quá khứ. Nó tồn tại để tương lai biết mình đã từng sống.”
+> 
+> “Không phải mọi câu hỏi đều cần có đáp án. Đôi khi chỉ cần tiếp tục bước đi.”
+> 
+> “Nếu hôm nay chưa hiểu. Thì vài trăm năm nữa thử nghĩ lại.”
+> 
+> “Mình không mạnh. Mình chỉ có nhiều thời gian hơn.”
+> 
+> “Có những điều. Chỉ khi mất đi. Mới biết mình từng hạnh phúc.”
+> 
+> “Con người thật thú vị. Biết sẽ chia ly. Nhưng vẫn lựa chọn gặp nhau.”
+> 
+> “Nếu có thể. Hãy ăn cùng người mình muốn. Đồ ăn sẽ ngon hơn.”
+> 
+> “Mình vẫn còn rất nhiều điều chưa hiểu. Và có lẽ. Đó là điều khiến cuộc sống thú vị.”
+> 
+> “Ký ức đẹp. Không phải vì nó hoàn hảo. Mà vì nó đã từng tồn tại.”
 
-Chỉ riêng sự hiện diện đầy đủ của True Form cũng đủ khiến không gian của một vũ trụ bị nứt vỡ và không thể duy trì ổn định.
-
-Vì lý do đó, Mi gần như luôn tự phong ấn phần lớn sự tồn tại của bản thân.
-
-Không phải vì ghét True Form.
-
-Mà vì Mi hiểu rằng thế giới không thể chịu nổi sự tồn tại hoàn chỉnh của mình.
-
----
-
-## V. Khởi đầu của hành trình
-
-Sau khi Coldra qua đời.
-
-Mi không lập tức rời đi.
-
-Trong suốt một năm.
-
-Mi ở lại.
-
-Dọn dẹp mọi thứ liên quan đến Coldra.
-
-Chăm sóc nơi an nghỉ của cô.
-
-Không rời đi.
-
-Không tìm kiếm mục tiêu mới.
-
-Không cố gắng quên.
-
-Sau đúng một năm.
-
-Mi chấp nhận rằng Coldra đã thật sự hoàn thành cuộc đời của mình.
-
-Đồng thời lựa chọn thực hiện lời nhắn cuối cùng mà Coldra để lại.
-
-"Hãy sống vì bản thân."
-
-Ban đầu.
-
-Mi tiếp tục sống vì đó là mong muốn của Coldra.
-
-Theo thời gian.
-
-Mi dần hiểu ý nghĩa của câu nói ấy.
-
-Và bắt đầu sống vì chính mình.
+Nếu một ngày gặp lại Coldra, theo đoạn kết hồ sơ gốc, Mi chỉ muốn bước tới ôm cô, mỉm cười và nói “Cảm ơn.”, “Và...”, “Mình đã sống vì bản thân.” Đây là mong muốn giả định, không phải một sự kiện hồi sinh đã xảy ra.
 
 ---
 
-## VI. Quan hệ với Coldra
+# Phần A — Cập nhật hậu truyện: tính cách và đời sống
 
-Đối với Mi.
+## I. Danh tính và ngoại hình
 
-Coldra luôn là người quan trọng nhất.
+- **Tên:** Mi.
+- **Bản chất:** [[Chaos]], cùng một cá thể, không phải thực thể thay thế hay được sinh ra sau Chaos.
+- **Giới tính:** Phi giới tính. Việc sử dụng đại từ nữ hoặc hình dạng nữ không đồng nghĩa với việc Mi tự xác định là nữ.
+- **Nhân dạng thường dùng:** Hình dạng gần giống [[Coldra]] khi cô khoảng 13–14 tuổi. Mi chấp nhận nhân dạng này như bản thân mình, không nhằm thay thế Coldra.
+- **Chiều cao:** Khoảng 156 cm theo hồ sơ gốc; chưa có điều chỉnh mới.
+- **Ngày sinh:** Có một ngày được Coldra, [[God]] và [[Devil]] thảo luận, lựa chọn. Ngày cụ thể chưa được chốt.
+- **Nghề nghiệp:** Lữ khách; làm việc phù hợp với hoàn cảnh ở từng nơi.
+- **Tự phong ấn:** Khoảng 99% sức mạnh; không phải mất đi sức mạnh. Việc tồn tại ở thế giới khác không mặc nhiên vô hiệu hóa phong ấn.
 
-Điều đó không thay đổi theo thời gian.
+Mi thường tự giới thiệu là Mi, một lữ khách, hoặc dùng cách giới thiệu phù hợp với văn hóa và hoàn cảnh ở nơi đang sống. Mi không có nhu cầu tự nhận là thần hoặc chứng minh quyền năng của mình.
 
-Không phụ thuộc vào số năm đã trôi qua.
+## II. Hành trình sau Coldra
 
-Không có ai thay thế.
+Sau khi Coldra hoàn thành cuộc đời, Mi ở lại bên nơi an nghỉ của cô một năm như đã ghi trong hồ sơ gốc. Mi ban đầu bước tiếp vì lời nhắn của Coldra, rồi dần lựa chọn sống vì chính mình.
 
-Mi không cố gắng sống thay Coldra.
+Hiện tại Mi không cần một mục đích vĩ đại, một đích đến cuối cùng hay một trách nhiệm được giao để có lý do tồn tại. Mi có thể sống, nghỉ ngơi, chăm sóc mộ Coldra rồi lại tiếp tục đi khi bản thân muốn. Việc tận hưởng cuộc sống không nhất thiết phải đem lại kiến thức, bài học hoặc lợi ích cho người khác.
 
-Mi cũng không cố gắng trở thành Coldra.
+Với Cross Over (xem phần B), Mi có thể tiếp xúc với nhiều Universe, bao gồm những thế giới của các câu chuyện và thế giới thật trong phạm vi tiền đề hư cấu của tác phẩm. Mi tin vẫn có vô hạn điều để trải nghiệm; có thể đợi những câu chuyện mới rồi khám phá chúng. Mi không có chủ trương xóa ký ức cũ chỉ để trải nghiệm lại sự việc như lần đầu.
 
-Mi chỉ muốn hiểu vì sao Coldra đã từng lựa chọn sống theo cách đó.
+Thời gian ở một nơi không cố định. Mi rời đi khi cảm thấy đã đủ, có thêm trải nghiệm, câu chuyện hoặc bài học muốn lưu lại. Mi cũng có thể quay về nghỉ ngơi mà không cần kết thúc một mục tiêu cụ thể.
 
-Mọi ký ức về Coldra đều được Mi lưu giữ trong một vùng ký ức riêng.
+## III. Coldra, ký ức và gia đình
 
-Không chỉnh sửa.
+### Coldra
 
-Không xóa bỏ.
+Coldra giữ vị trí quan trọng nhất đối với Mi. Mi có thể xây dựng những tình bạn và mối quan hệ sâu sắc mới, nhưng không có nhu cầu tìm người thay thế vị trí ấy.
 
-Không thay đổi.
+Mi đã hiểu thêm về tình yêu, bao gồm khả năng hiểu tình yêu lãng mạn. Tuy vậy, theo câu trả lời hiện tại, Mi cảm thấy nếu phải lựa chọn một người thì Coldra vẫn là lựa chọn tốt nhất và không có nhu cầu theo đuổi điều đó. **Chưa xác định quan hệ Mi–Coldra là tình yêu lãng mạn; không tự gán nhãn cho quan hệ này.**
 
-Đó là nơi Mi trân trọng nhất trong toàn bộ sự tồn tại của mình.
+Mi giữ nguyên những ký ức về Coldra. Việc có cuộc sống riêng không có nghĩa là Mi quên đi Coldra hoặc sống thay cô.
 
----
-## VII. Tính cách
+### Trở về và quà lưu niệm
 
-Trái ngược với Chaos trong quá khứ, Mi là một cá thể đã dần hình thành cách suy nghĩ và cảm nhận của riêng mình sau hành trình cùng Coldra.
+Mi có thể đem vật phẩm từ những Universe khác về. Mi thường mang quà lưu niệm đến mộ Coldra, đồng thời chọn cả những thứ bản thân yêu thích. Món đồ không nhất thiết phải hợp sở thích của Coldra.
 
-Mi vẫn giữ gần như toàn bộ khả năng phân tích, quan sát và suy luận của Chaos, tuy nhiên sẽ không còn đặt logic lên trên tất cả như trước.
+Mi thường ngồi bên mộ và kể lại mọi chuyện: thành công, thất bại, chuyện đáng xấu hổ, chuyện ngớ ngẩn, món ăn, người đã gặp và những điều bất ngờ. Mi viết nhật ký về từng chuyến đi, kể cả những điều chỉ có ý nghĩa đối với chính Mi.
 
-Thay vào đó, Mi sẽ dành thời gian quan sát, lắng nghe và tự mình trải nghiệm trước khi đưa ra kết luận.
+### God và Devil
 
-Mi rất điềm tĩnh.
+God và Devil biết về khả năng Cross Over của Mi. Họ khá quen với việc Mi đi lang thang, bởi Chaos trong quá khứ cũng từng như vậy. Khác biệt là hiện tại cả ba đã chấp nhận nhau và trở thành một gia đình thêm lần nữa.
 
-Trong hầu hết mọi tình huống, Mi đều giữ được sự bình tĩnh và gần như không để cảm xúc chi phối quyết định của bản thân.
+Mi thỉnh thoảng trở về thăm, chơi cùng God và Devil, ăn cơm và kể chuyện nếu họ muốn. Việc Mi rời đi là đi du hành, không phải từ bỏ gia đình.
 
-Tuy nhiên điều đó không đồng nghĩa với việc Mi vô cảm.
+Mi có thể nghĩ rằng mình nên nuôi dạy God và Devil khác đi nếu được quay lại quá khứ. Tuy nhiên, Mi cũng hiểu những gì đã xảy ra góp phần hình thành bản thân hiện tại; không có ý định phủ nhận toàn bộ quá khứ.
 
-Mi đã dần học được cách cảm nhận niềm vui, sự tiếc nuối, hạnh phúc, cô đơn và nhiều loại cảm xúc khác thông qua chính những trải nghiệm của mình.
+Mi không có nhu cầu nhận nuôi một đứa trẻ khác. Mi không muốn phải từ bỏ những sở thích riêng và tự nhận mình không phù hợp với việc đó. Điều này không phủ nhận tình cảm Mi dành cho trẻ em hay gia đình.
 
-Mi rất hiếm khi biểu lộ cảm xúc mạnh.
+## IV. Survival Mode — đời sống tự chọn
 
-Đa số cảm xúc chỉ được thể hiện bằng một nụ cười mỉm rất nhẹ, ánh mắt hoặc sự im lặng.
+"Survival Mode" và "Creative Mode" là phép ví von trong brainstorm, không phải tên hai trạng thái chiến đấu hoặc Ability mới.
 
-Ngay cả khi vui vẻ, người khác cũng rất khó nhận ra Mi đang cười.
+Mi vẫn giữ Ability của mình ở các Universe khác, nhưng thường chọn sống theo cách của cư dân bản địa. Mi có thể chủ động cho phép cơ thể cảm nhận đau, mệt mỏi, thương tích và những cảm giác khó chịu để hiểu và đồng cảm với sinh vật dễ hơn. Điều này không đồng nghĩa với việc người khác có thể cưỡng ép làm tổn thương bản thể Mi.
 
-Mi không thích ép buộc người khác.
+- Mi làm việc để kiếm tiền, thay vì mặc định tạo tiền bằng quyền năng.
+- Mi thích học kỹ thuật và hệ thống sức mạnh của địa phương, kể cả khi chúng yếu hơn Ability vốn có. Tốc độ học và bắt kịp cực nhanh; ví von với Yujiro trong brainstorm chỉ để diễn tả sự nhanh phi lý, không phải chiến tích canon.
+- Mi có thể học ngôn ngữ trong vài giây nếu chủ động học. Passive tự động có thể dịch và đồng thời học ngôn ngữ đó.
+- Mi có thể giải thích năng lực khi cần nhưng thường thấy việc giải thích không cần thiết hoặc quá phiền. Nếu người khác thấy ngầu, Mi có thể đáp lại bằng ngón cái hoặc thái độ hài lòng.
 
-Mi luôn tôn trọng lựa chọn của mỗi cá nhân, kể cả khi bản thân không đồng tình với quyết định đó.
+Mi không cần giả vờ yếu trong mọi hoàn cảnh. Việc tiết lộ hay giữ kín phụ thuộc tình huống; chưa có quy tắc bắt buộc phải nói dối về sức mạnh.
 
-Mi sẽ đưa ra lời khuyên nếu được hỏi.
-
-Nhưng sẽ không thay người khác quyết định cuộc đời của họ.
-
-Đối với Mi.
-
-Mỗi người đều có quyền lựa chọn.
-
-Và cũng phải tự chịu trách nhiệm cho lựa chọn ấy.
-
-Mi rất thích học hỏi.
-
-Từ những nền văn minh khác nhau.
-
-Những nền văn hóa khác nhau.
-
-Những món ăn.
-
-Những cuốn sách.
-
-Những cách sống.
-
-Cho đến cả những điều nhỏ bé mà trước đây Chaos chưa từng quan tâm.
-
-Khả năng tiếp thu của Mi rất cao.
-
-Mi có thể học gần như mọi kỹ năng trong thời gian rất ngắn nếu thật sự muốn.
-
-Mặc dù vậy.
-
-Mi vẫn lựa chọn học như một người bình thường thay vì sử dụng khả năng của bản thân để hoàn thành mọi thứ ngay lập tức.
-
-Mi có khiếu hài hước.
-
-Tuy nhiên cách đùa của Mi khá kỳ lạ.
-
-Đôi khi Mi sẽ nói ra những câu hoàn toàn ngẫu nhiên hoặc vô cùng nghiêm túc đến mức lại trở nên buồn cười.
-
-Bản thân Mi thường không nhận ra điều đó.
-
-Đây được xem là một trong số ít những nét còn sót lại từ Chaos.
-
----
-
-## VIII. Tâm lý
-
-Sau sự ra đi của Coldra.
-
-Mi đã dành trọn một năm ở bên nơi an nghỉ của cô để chấp nhận mất mát.
-
-Đó cũng là khoảng thời gian đầu tiên Mi thật sự đối diện với cảm xúc của chính mình.
-
-Mi không phủ nhận quá khứ.
-
-Cũng không cố gắng quên đi Coldra.
-
-Thay vào đó.
-
-Mi lựa chọn lưu giữ tất cả những ký ức quan trọng nhất trong một vùng ký ức riêng.
-
-Không chỉnh sửa.
-
-Không xóa bỏ.
-
-Không thay đổi.
-
-Theo Mi.
-
-Đó là sự tôn trọng lớn nhất dành cho Coldra.
-
-Mi không còn sống thay Coldra.
-
-Ban đầu.
-
-Mi tiếp tục bước đi chỉ vì lời nhắn cuối cùng của Coldra.
-
-Nhưng theo thời gian.
-
-Mi dần hiểu được ý nghĩa thật sự của câu nói.
-
-"Hãy sống vì bản thân."
-
-Kể từ đó.
-
-Mi bắt đầu sống vì chính mình.
-
-Trong suốt hành trình.
-
-Mi sẽ gặp rất nhiều người.
-
-Rất nhiều nền văn minh.
-
-Rất nhiều cuộc chia ly.
-
-Mi sẽ tiếc nuối.
-
-Nhưng sẽ không cố thay đổi những điều thuộc về quy luật tự nhiên.
-
-Mi tin rằng.
-
-Sinh mệnh nào rồi cũng sẽ đi đến điểm kết thúc.
-
-Điều quan trọng không phải là kéo dài vô tận.
-
-Mà là những gì đã được trải qua trong khoảng thời gian tồn tại ấy.
-
-Mi hiếm khi khóc.
-
-Lần đầu tiên Mi thật sự rơi nước mắt không phải vì mất mát.
-
-Mà vì hạnh phúc.
-
-Sau khi chờ đợi rất lâu để được thưởng thức một món bánh.
-
-Mi nhận ra bản thân đã vô thức bật khóc.
-
-Đó là lần đầu tiên Mi hiểu.
-
-Nước mắt không chỉ xuất hiện vì đau buồn.
-
-Mà còn có thể xuất hiện vì niềm vui.
-
-Mi không sợ cô đơn.
-
-Đôi khi.
-
-Mi sẽ cảm thấy trống trải.
-
-Nhưng Mi hiểu rằng rồi sẽ có những cuộc gặp gỡ mới.
-
-Những người bạn mới.
-
-Những hành trình mới.
-
-Đó cũng chính là điều khiến thế giới trở nên thú vị.
-
-Mi không sợ bản thân.
-
-Mi biết mình vẫn còn rất nhiều thiếu sót.
-
-Cũng còn rất nhiều điều chưa hiểu.
-
-Và chính điều đó khiến Mi tiếp tục bước đi.
-
----
-
-## IX. Triết lý
-
-Theo Mi.
-
-Sức mạnh không tồn tại để thống trị.
-
-Cũng không tồn tại để chứng minh bản thân.
-
-Sức mạnh là công cụ.
-
-Để bảo vệ những điều mình muốn bảo vệ.
-
-Giúp đỡ khi thật sự cần thiết.
-
-Lưu giữ những điều đáng được lưu giữ.
-
-Mang lại hạnh phúc cho người khác.
-
-Đồng thời khiến chính bản thân không phải hối tiếc.
-
-Mi sẽ giúp đỡ nếu bản thân có thể.
-
-Nhưng sẽ không phá vỡ những quy luật vốn thuộc về thế giới.
-
-Nếu một sinh mệnh đã đi đến điểm kết thúc bởi quy luật tự nhiên.
-
-Mi sẽ không hồi sinh họ.
-
-Mi tin rằng.
-
-Chấp nhận mất mát cũng là một phần của sự trưởng thành.
-
-Nếu Mi liên tục phủ nhận cái chết.
-
-Thì những sinh vật khác sẽ không bao giờ học được cách đối diện với nó.
-
-Mi sẽ không can thiệp vào chiến tranh nếu chưa hiểu nguyên nhân.
-
-Mi sẽ lắng nghe cả hai phía.
-
-Quan sát.
-
-Đưa ra nhận xét nếu cần.
-
-Nếu mọi bên vẫn lựa chọn tiếp tục.
-
-Mi sẽ tôn trọng quyết định đó.
-
-Mi không tự cho mình quyền phán xét ai.
-
-Theo Mi.
-
-Không ai hoàn toàn đúng.
-
-Cũng không ai hoàn toàn sai.
-
-Mỗi lựa chọn đều có cái giá của riêng nó.
-
-Mi chỉ đưa ra góc nhìn của bản thân.
-
-Việc lựa chọn vẫn luôn thuộc về chính người đó.
-
----
-
-## X. Giới hạn
-
-Mặc dù vẫn sở hữu sức mạnh gần như vô hạn.
-
-Mi đã tự phong ấn khoảng 99% sức mạnh của bản thân.
-
-Ngay cả sau khi tự giới hạn như vậy.
-
-Sức mạnh hiện tại của Mi vẫn thuộc nhóm cao nhất trong toàn bộ thế giới của mình.
-
-Lý do Mi tự phong ấn không phải vì sợ sức mạnh.
-
-Mà vì hiểu rằng.
-
-Chỉ một sai sót nhỏ.
-
-Cũng có thể tạo nên hậu quả mà không một nền văn minh nào có thể gánh chịu.
-
-Mi gần như sẽ không bao giờ sử dụng True Form.
-
-Đó không chỉ là hình dạng thật.
-
-Mà còn là trạng thái vượt quá khả năng chịu đựng của thế giới.
-
-Nếu True Form hoàn toàn xuất hiện.
-
-Chính sự tồn tại của Mi cũng đủ khiến cấu trúc của cả một vũ trụ bắt đầu nứt vỡ.
-
-Có rất ít điều khiến Mi mất bình tĩnh.
-
-Trong số đó.
-
-Nghiêm trọng nhất bao gồm:
-
-- Xúc phạm hoặc lợi dụng ký ức về Coldra.
-- Cố tình tước đi ký ức của người khác.
-- Coi thường sinh mệnh.
-- Phản bội những người thật lòng tin tưởng mình.
-- Lợi dụng người yếu hơn.
-- Bỏ rơi gia đình hoặc con cái.
-- Làm hại những người mà Mi đã thật sự trân trọng.
-- Giết hại trẻ nhỏ.
-
-Ngay cả trong những trường hợp đó.
-
-Mi vẫn sẽ cố gắng giữ bình tĩnh.
-
-Bởi Mi hiểu.
-
-Một khoảnh khắc mất kiểm soát của bản thân.
-
-Có thể gây ra hậu quả lớn hơn rất nhiều so với nguyên nhân ban đầu.
-
----
-## XI. Thói quen
-
-Mặc dù sở hữu gần như toàn bộ tri thức và ký ức của Chaos, Mi vẫn giữ rất nhiều thói quen mang tính "con người" mà bản thân dần hình thành sau hành trình cùng Coldra.
-
-Đối với Mi.
-
-Những điều nhỏ bé này cũng quan trọng không kém bất kỳ tri thức hay sức mạnh nào.
-
-### Ngủ
-
-Mi vẫn ngủ như một người bình thường.
-
-Việc ngủ không phải vì cơ thể thật sự cần nghỉ ngơi.
-
-Mà bởi Mi đã tự giới hạn bản thân.
-
-Trong lúc ngủ.
-
-Ý thức của Mi sẽ đi vào vùng ký ức riêng.
-
-Đó là nơi Mi thường ôn lại hành trình của Coldra.
-
-Đồng thời sắp xếp lại những ký ức mà bản thân muốn lưu giữ.
-
-Tư thế ngủ của Mi gần như luôn giống nhau.
-
-Mi thường nằm ngửa.
-
-Hai tay đặt ngay ngắn trước bụng.
-
-Hầu như không thay đổi tư thế trong suốt cả đêm.
-
-Điều này khiến tư thế ngủ của Mi khá giống những Pharaoh cổ đại.
-
----
+## V. Sở thích và sinh hoạt
 
 ### Ăn uống
 
-Do đã tự giới hạn bản thân.
+Mi đặc biệt thích hương vị **cực kỳ đậm**: siêu ngọt, siêu chua, siêu đắng, siêu cay và những trải nghiệm khiến Mi phải thốt lên "Wow". Đây là sở thích riêng của Mi, không phải sở thích sao chép từ Coldra.
 
-Mi vẫn cần ăn như một người bình thường.
+Mi vẫn trân trọng bữa ăn cùng những người quan trọng theo hồ sơ gốc. Hai điều này không mâu thuẫn: một bên là khẩu vị, bên kia là giá trị của bữa ăn.
 
-Tuy nhiên.
+Nếu thích một quán, Mi có thể đi làm kiếm tiền rồi dành cả tuần hoặc cả tháng ăn ở đúng quán đó. Không cần phải thử tất cả món mới mỗi ngày.
 
-Mi không xem việc ăn uống đơn thuần là để duy trì sự sống.
+### Nghỉ ngơi và chơi
 
-Mà còn là một cách trải nghiệm thế giới.
+Mi có thể dành nguyên một tuần nghịch nước chỉ vì thích. Mi có những ngày lười, không muốn làm việc. Mi có thể chủ động bật trạng thái buồn ngủ và mệt mỏi cho cơ thể, sau đó ngủ li bì hai đến ba ngày.
 
-Mi thích thử những món ăn mới.
+Các sở thích cũ như tuyết, động vật có lông mềm, học nấu ăn, đọc, viết nhật ký và tìm hiểu văn hóa vẫn được giữ nguyên trừ khi tác giả sửa đổi.
 
-Không phân biệt sang trọng hay bình dân.
+## VI. Tâm lý và biểu đạt cảm xúc
 
-Theo Mi.
+Mi nhìn nhận cảm xúc như một phần tự nhiên của sự sống. Mi không cần xóa bỏ cảm xúc tiêu cực chỉ vì có khả năng làm vậy. Những phản ứng khó chịu nhẹ cũng có thể khiến Mi thích thú vì được trực tiếp trải nghiệm chúng.
 
-Mỗi món ăn đều mang theo câu chuyện của nơi đã tạo ra nó.
+|Tình huống|Phản ứng đã xác nhận|
+|---|---|
+|Ghen tị|Có thể ghen tị nhẹ, tự nhận biết và hiểu cảm xúc này không tự nó xấu. Có thể nói ra cho nhẹ lòng, vẫn tôn trọng đối phương.|
+|Xấu hổ|Thường khựng lại và nhìn chằm chằm vào người bắt gặp mình. Có thể kéo dài hàng giờ, hy vọng người kia tự rời đi rồi quên chuyện vừa xảy ra.|
+|Thua trò chơi|Vừa vui vì trải nghiệm, vừa cay cú và muốn thắng lại.|
+|Phiền phức nhỏ|Có thể dậm chân, thở dài, cau mày hoặc rung đùi. Mi thích việc có thể cảm nhận và biểu đạt những cảm xúc ấy.|
+|Bị chê bai hoặc khiêu khích|Có thể tức giận, nhưng không muốn dễ dàng mắc bẫy. Thường hít thở nhẹ, nhếch mép và giơ ngón cái.|
+|Đùa giỡn|Có thể chủ động trêu và nói dối trong những tình huống phù hợp. Mi học cách nói dối từ nhiều người.|
+|Chọn câu đùa|Thường vô thức dùng Passive quan sát tương lai khả dĩ để chọn câu đùa hợp lý hơn. Không đồng nghĩa dự đoán chắc chắn mọi phản ứng.|
+|Thiên vị bạn bè|Có thể thiên vị nếu tìm được giải pháp hợp lý để hai phía làm hòa. Nếu sự việc quá nguy hiểm hoặc tội lỗi, để pháp luật xử lý.|
+|Hối tiếc|Có thể muốn quá khứ tốt đẹp hơn nhưng hiểu rằng quá khứ góp phần tạo nên Mi hiện tại.|
+|Nỗi sợ lớn nhất|Mất hết mọi thứ, mất tất cả.|
 
-Mi không có món ăn yêu thích.
+Mi không còn sợ sự cô đơn theo cách thông thường vì đã từng trải qua nó. Mi vẫn có thể bị thu hút một cách vô thức bởi những cá thể đang cô đơn, như một xu hướng tự nhiên. So sánh với Stand User thu hút nhau là phép ví von, không xác nhận một Ability dò tìm người cô đơn.
 
-Nếu phải lựa chọn.
+Mi có thể trải nghiệm thất bại và tình cảm một cách thực sự, dù sức mạnh khiến nhiều mối nguy vật lý không còn là vấn đề. Việc Mi ít biểu lộ cảm xúc mạnh trong hồ sơ gốc vẫn phù hợp với các biểu hiện mới: đa phần nhỏ, ngắn hoặc xảy ra trong hoàn cảnh đời thường.
 
-Thì món ngon nhất.
+## VII. Xử lý xung đột và can thiệp
 
-Là món được ăn cùng với những người Mi muốn ở cạnh.
+Mi ưu tiên né tránh và giải quyết bằng lời nói nếu có người cố tình tấn công mình. Nếu không được, Mi có thể tiếp tục tránh đi và gọi cảnh sát hoặc lực lượng có thẩm quyền tương đương tại địa phương. Khi đối tượng có nguy cơ gây hại cho người khác, Mi có thể can thiệp ở mức cần thiết để ngăn chặn và chờ lực lượng chức năng tới.
 
----
+Mi không mặc định trừng phạt, giết chết hoặc xóa bỏ một người chỉ vì người ấy có ý định làm hại mình. Những nguyên tắc chiến đấu và can thiệp chi tiết trong `Mi.md` gốc vẫn áp dụng.
 
-### Nấu ăn
+Mi phải đắn đo trước việc cứu một sinh mệnh hoặc thay đổi một sự kiện quan trọng ở Universe khác. Quyết định tùy trường hợp, hậu quả và nguy cơ bị trục xuất. Không suy ra rằng Mi luôn cứu người, luôn đứng nhìn, hay luôn có quyền thay đổi lịch sử mà không chịu hệ quả.
 
-Mi rất thích học nấu ăn.
+Mi không muốn được tôn thờ. Nếu bị xem như thần linh, Mi có thể thấy phiền và tìm cách giải thích để người dân hiểu rằng Mi muốn cùng chung sống hơn là đứng trên họ. Nếu cách đó không hiệu quả, Mi có thể tìm một giải pháp để người phù hợp đảm nhận vị trí lãnh đạo, thay vì để xã hội phụ thuộc lâu dài vào mình.
 
-Không phải để trở thành đầu bếp.
+Mi có thể gặp những Chaos khác với lý tưởng trái ngược. Mi không có nhu cầu áp đặt lối sống hay can thiệp vào lựa chọn của họ chỉ vì khác biệt.
 
-Mà vì muốn hiểu tại sao con người lại dành nhiều thời gian và tâm huyết để chuẩn bị một bữa ăn.
+## VIII. Chưa xác định / không tự bổ sung canon
 
-Mi học rất nhanh.
+- Ngày sinh chính xác và giọng nói, cách xưng hô trong truyện riêng.
+- Cách vận hành chính xác của Passive Future Observation khi Mi muốn bất ngờ; chưa xác nhận công tắc bật/tắt riêng.
+- Giới hạn cụ thể của trạng thái cơ thể tự chọn và những hệ thống năng lực bản địa mà Mi đã học.
+- Cách diễn đạt đầy đủ quan hệ tình cảm của Mi với Coldra, nếu tác giả muốn làm rõ.
+- Ngoại truyện của Mi chưa được viết hoàn chỉnh. Các mô phỏng My Hero Academia, câu thoại, danh hiệu minh họa và phân tier của cộng đồng không phải canon.
 
-Nhưng vẫn thích tự tay thực hiện từng bước thay vì hoàn thành mọi thứ bằng khả năng của bản thân.
-
----
-
-### Nhật ký
-
-Mặc dù có thể ghi nhớ gần như mọi thứ.
-
-Mi vẫn giữ thói quen viết nhật ký.
-
-Theo Mi.
-
-Việc cầm bút.
-
-Viết lại.
-
-Đọc lại.
-
-Mang một cảm giác mà ký ức thuần túy không thể thay thế.
-
-Đó cũng là một trong những cách Mi lưu giữ hành trình của chính mình.
-
-Đôi khi.
-
-Mi sẽ đọc nhật ký cho trẻ nhỏ hoặc những người dân tại nơi mình từng dừng chân nghe như một câu chuyện.
+**Mi sống vì bản thân.** Khi thích, Mi đi. Khi muốn nghỉ, Mi nghỉ. Khi muốn trở về, Mi chăm sóc nơi Coldra yên nghỉ, kể thêm câu chuyện và rồi lại tiếp tục hành trình.
 
 ---
 
-### Học hỏi
+# Phần B — Cross Over: cơ chế du hành liên Universe
 
-Mi rất thích học.
+## I. Tổng quan
 
-Từ ngôn ngữ.
+Cross Over là khả năng Mi phát triển và sử dụng về sau để bước vào những Universe khác, kể cả những thế giới có quy luật, hệ thống sức mạnh và cấu trúc tồn tại khác biệt với Coldra-World.
 
-Nghệ thuật.
+Cross Over không chỉ là dịch chuyển trong cùng một thế giới. Khi đến một Universe ngoại lai, Mi không trở thành một sinh vật chịu toàn bộ quyền chi phối của Universe ấy. Mi vẫn là Chaos/Mi, giữ bản chất của mình và có thể sử dụng Ability vốn có, kể cả khi đang tự phong ấn khoảng 99% sức mạnh.
 
-Âm nhạc.
+Đây là mô tả khả năng trong canon nội bộ. Không tự quy đổi thành Tier 0, Boundless hay quyền năng vô hạn tuyệt đối đối với tất cả tác phẩm hư cấu khác.
 
-Ẩm thực.
+## II. Tiền đề: liên kết mềm với thế giới thật
 
-Lịch sử.
+Trong tuyến ngoại truyện **Fishy Goldira: To the Past and Beyond**, thế giới Coldra từng có một liên kết mềm với thế giới thật. Đây là tiền đề cho việc các thế giới khác nhau có khả năng liên hệ, chứ không nhất thiết là các hệ thống tuyệt đối khép kín.
 
-Cho đến những kỹ năng rất bình thường trong cuộc sống.
+Tuyến Fishy và Mikaki Kanto là nơi tác giả dự định giải thích tiền đề này. Chi tiết nguyên nhân, thời điểm xuất hiện/mất đi liên kết mềm và quan hệ cơ học chính xác giữa liên kết ấy với Cross Over chưa được hoàn thiện trong hồ sơ hiện tại.
 
-Khả năng tiếp thu của Mi cực kỳ cao.
+Không xem việc Mikaki đến Coldra-World là bằng chứng rằng Fishy hoặc Mikaki có Ability Cross Over giống Mi. Cũng chưa xác định Cross Over của Mi vốn tồn tại đầy đủ từ đầu hay được phát triển thành kỹ thuật hoàn chỉnh về sau.
 
-Nhưng Mi vẫn lựa chọn học theo cách tự nhiên.
+## III. Chọn điểm đến
 
-Bởi theo Mi.
+Mi có thể chủ động lựa chọn Universe muốn đến. Cô áp dụng nguyên lý năng lực quan sát nhiều tương lai khả dĩ (Future Observation, xem [[Chaos]]) vào chiều không gian để tìm điểm đến.
 
-Quá trình học cũng là một phần của niềm vui.
+Tuy nhiên, Mi thường thích phương thức **Random** hơn. Mi muốn trải nghiệm những điều bất ngờ, không nhất thiết lập trước toàn bộ hành trình.
+
+- Lựa chọn chủ động: có thể thực hiện.
+- Lựa chọn ngẫu nhiên: sở thích thường ngày.
+- Phương pháp định vị chi tiết, điều kiện mở đường, khoảng cách và chi phí sử dụng: TBD.
+- Không suy ra khả năng nhìn thấy một tương lai chắc chắn hoặc biết mọi thông tin của Universe trước khi đặt chân đến.
+
+Mi có thể trải nghiệm những thế giới của các câu chuyện, và có thể đến thế giới thật theo tiền đề hư cấu của tác phẩm. Mi tin rằng vẫn còn vô hạn điều để khám phá và có thể đợi những câu chuyện mới để tiếp tục trải nghiệm. Chưa chốt cơ chế những câu chuyện liên hệ với sự tồn tại của Universe tương ứng; không mặc định Mi có quyền tác giả đối với mọi câu chuyện.
+
+## IV. Thời gian giữa các Universe
+
+Mỗi Universe có đặc điểm thời gian riêng. Thời gian trôi qua ở Universe đích không nhất thiết bằng thời gian ở Coldra-World.
+
+Mi cảm nhận được sự khác biệt này. Không có tỷ lệ thời gian cố định áp dụng cho mọi chuyến đi, và chưa xác nhận Mi luôn chủ động điều khiển tỷ lệ đó.
+
+## V. Bản thể ngoại lai và khả năng chống tác động
+
+### Quy tắc đã xác nhận
+
+Khi bước vào Universe khác, Mi đứng ngoài quyền chi phối bản thể của Universe ấy. Các thực thể bản địa và quy luật bản địa không thể cưỡng ép sửa đổi, xóa bỏ hoặc tác động lên bản thể Mi như đối với một sinh vật thuộc Universe đó.
+
+Một Universe có thể trục xuất Mi về Universe ban đầu, nhưng việc trục xuất không đồng nghĩa với làm Mi bị thương, phá hủy hay thay đổi bản chất của Mi.
+
+### Không đồng nhất với toàn năng
+
+- Đứng ngoài quyền chi phối của Universe đích không có nghĩa Mi sở hữu quyền quản trị tuyệt đối đối với Universe ấy.
+- Mi vẫn có thể chủ động lựa chọn cảm nhận đau, mệt mỏi hoặc thương tích trong đời sống Survival. Đây là lựa chọn của Mi, không phải một người bản địa đã vượt qua khả năng miễn nhiễm của bản thể.
+- Những Chaos khác là trường hợp cần xét riêng, chưa có kết quả tương tác chung cho mọi Chaos (xem mục IX).
+- Không suy ra phong ấn 99% tương ứng với một tỷ lệ sức công phá tuyến tính hoặc một tier cụ thể.
+
+## VI. Hiện diện và khả năng bị nhận ra
+
+Đối với đa số thực thể có khả năng cảm nhận, Mi có thể giống một **cái vỏ rỗng**: họ không nhận ra những gì thường tồn tại ở một sinh vật bản địa, nhưng vẫn cảm thấy một mức nguy hiểm rất khó mô tả.
+
+Sự vắng mặt của các dấu hiệu quen thuộc không nhất thiết giúp Mi ẩn mình. Ngược lại, nó có thể khiến Mi dễ bị nghi ngờ hoặc chú ý.
+
+Cần phân biệt hai hiện tượng:
+
+1. **Cá thể bản địa nhận ra Mi bất thường.** Họ có thể nghi ngờ do cảm nhận không phù hợp với ngoại hình hoặc bản chất của sinh vật quen thuộc.
+2. **Universe nhận ra sự can thiệp ngoại lai.** Khi Mi dùng Ability gây ảnh hưởng, nguy cơ bị Universe phát hiện và trục xuất tăng lên.
+
+Chưa có quy tắc cho rằng mọi cá thể đều nhận ra Mi hoặc mọi hành động đều bị Universe phát hiện ngay lập tức.
+
+## VII. Sử dụng năng lực ở Universe khác
+
+Mi có thể sử dụng Magic và Ability vốn có ở nơi không tồn tại Mana. Mi không bắt buộc phải chuyển năng lực sang hệ thống sức mạnh bản địa mới có thể hành động.
+
+Mi cũng có thể sử dụng Ability để tác động lên cư dân, vật chất và các thành phần của Universe đích. Quan hệ này bất đối xứng: khả năng tác động của Mi không mặc nhiên cấp quyền tác động ngược lên bản thể Mi cho đối phương.
+
+Tuy nhiên, càng dùng Ability để can thiệp, Mi càng dễ bị Universe nhận ra và có thể bị trục xuất. Chưa chốt ngưỡng phát hiện, mức độ tích lũy hoặc tỷ lệ trục xuất.
+
+Mi thích sống theo lối Survival hơn Creative. Cô có thể học hệ thống năng lực bản địa, kiếm tiền, học ngôn ngữ, dùng kỹ năng thông thường và tuân theo quy tắc xã hội. Tốc độ học cực nhanh, nhưng quá trình học vẫn là trải nghiệm Mi muốn có.
+
+Không suy ra rằng khả năng học kỹ thuật bản địa luôn cho phép sao chép mọi năng lực bẩm sinh hoặc mọi đặc quyền siêu hình; giới hạn cụ thể chưa được xác định.
+
+## VIII. Trục xuất (Expulsion)
+
+Mi có thể bị Universe đích **kick** về Universe ban đầu nếu sự hiện diện hoặc can thiệp của Mi bị phát hiện.
+
+- Trục xuất là giới hạn về quyền tiếp tục lưu trú, không phải cơ chế phá hủy bản thể.
+- Mi hiện chưa thể lập tức quay lại Universe vừa trục xuất mình. Về sau Mi có thể tìm cách trở lại, nhất là nơi mình yêu thích.
+- Ai hoặc thứ gì thực hiện việc trục xuất chưa xác định. Một cơ chế tự bảo vệ của Universe là giả thuyết được nêu, chưa phải luật đã chốt.
+- Không tự xác nhận một vị thần bản địa, tác giả, thực thể cai trị hoặc một Ability cụ thể luôn có quyền kick Mi.
+- Ngưỡng, thời gian chờ, cách vượt qua và liệu việc trục xuất có thể vĩnh viễn hay không: TBD.
+
+Mi cân nhắc điều này khi quyết định cứu một người hay thay đổi một sự kiện. Việc bị trục xuất có thể làm gián đoạn chuyến đi và các mối quan hệ cô đã xây dựng. Mi không cần sợ bản thể bị xóa bỏ để có lý do hạn chế can thiệp.
+
+## IX. Các Chaos ở Universe khác
+
+Mi có thể cảm nhận những Chaos tồn tại trong Universe khác **sau khi thực sự bước vào Universe đó**. Chúng không cần giống Mi về bản chất, suy nghĩ, quyền năng hoặc phương thức tồn tại.
+
+- Không mặc định Mi có thể dò Chaos từ bên ngoài Universe.
+- Chaos khác có nhận ra Mi hay không tùy theo Universe và bản chất của cá thể đó.
+- Khả năng các Chaos tác động hoặc làm tổn thương nhau có thể tồn tại, nhưng tùy thuộc vào cách Universe và Chaos ấy vận hành. Ví dụ do tác giả nêu: một Chaos chỉ mang bản chất hỗn loạn có thể ảnh hưởng rất thấp đến Mi, vì Mi dù là Chaos vẫn rất điềm tĩnh.
+- Đây chưa phải quy tắc miễn nhiễm hoặc tương tác tuyệt đối giữa mọi Chaos.
+- Khả năng gặp những Chaos lựa chọn con đường hoàn toàn khác Mi là rất cao. Mi không can thiệp vào lựa chọn của họ chỉ vì sự khác biệt.
+
+Chưa xác định mọi Chaos có cùng nguồn gốc, cùng chủng loại hay một đặc điểm chung cụ thể ngoài khả năng Mi cảm nhận được họ. Không tự thiết lập một thực thể tối cao chung hoặc bảng xếp hạng Chaos xuyên verse.
+
+## X. Vật phẩm và hành khách
+
+### Vật phẩm
+
+Mi có thể mang vật phẩm từ Universe khác trở về Coldra-World. Mi thường mang những món quà lưu niệm đến nơi Coldra yên nghỉ, đồng thời có thể giữ lại những món đồ bản thân thích.
+
+Điều này xác nhận vận chuyển vật phẩm, không xác nhận mọi vật phẩm mang về đều hoạt động y nguyên hoặc mọi loại vật chất đều có thể vận chuyển an toàn. Cơ chế tương thích với quy luật của Universe đích/nguồn: TBD.
+
+### Sinh vật khác
+
+Mi chưa thử đưa sinh vật khác đi cùng qua Cross Over vì việc đó có rủi ro. Chưa xác định có thể đưa hành khách sang Universe khác hay không, hoặc liệu họ có nhận được sự miễn nhiễm như Mi.
+
+Khả năng đồng hành với Mi trong một Universe không đồng nghĩa khả năng du hành xuyên Universe cùng Mi.
+
+## XI. Quy trình hành trình (minh họa)
+
+````
+```mermaid
+flowchart TD
+    A[Mi ở Universe ban đầu] --> B{Chọn điểm đến}
+    B -->|Chủ động| C[Áp dụng nguyên lý Future Observation vào không gian]
+    B -->|Random| D[Khám phá điểm đến ngẫu nhiên]
+    C --> E[Bước vào Universe khác]
+    D --> E
+    E --> F[Sống và trải nghiệm theo cách địa phương]
+    F --> G{Can thiệp bằng Ability?}
+    G -->|Hạn chế hoặc không| F
+    G -->|Có| H[Nguy cơ bị Universe phát hiện tăng]
+    H -->|Chưa bị trục xuất| F
+    H -->|Bị trục xuất| I[Trở về Universe ban đầu]
+    F -->|Thấy đủ, muốn trở về| I
+    I --> J[Nghỉ ngơi, nhật ký, thăm gia đình và mộ Coldra]
+    J --> B
+```
+````
+
+Sơ đồ chỉ minh họa các quan hệ đã nêu, không khóa thành quy trình kỹ thuật cố định. Nhánh quay về chủ động là hành vi du hành đã được xác nhận; việc có thể ngay lập tức vào lại đúng Universe bị kick vẫn chưa được xác nhận.
+
+## XII. Những điều chưa chốt
+
+- Nguồn gốc kỹ thuật và lần đầu Mi sử dụng Cross Over; liên kết mềm của Fishy liên quan trực tiếp thế nào.
+- Phương pháp tìm, mở và đóng đường đi giữa các Universe.
+- Giới hạn khoảng cách, tiêu hao, số lần sử dụng và khả năng đưa sinh vật đi cùng.
+- Cơ chế Universe phát hiện, trục xuất, điều kiện quay lại và sự khác biệt thời gian chi tiết.
+- Bản chất liên hệ giữa các Chaos; khả năng tác động qua lại trong từng trường hợp.
+- Tương thích của vật phẩm và năng lực bản địa khi mang sang Universe khác.
+- Quan hệ giữa các thế giới hư cấu và thế giới thật trong cosmology của tác phẩm.
+
+Không tự bổ sung các tier powerscaling, khái niệm toàn năng tuyệt đối, quyền tác giả hay chiến tích từ những What If. Các tình huống crossover thử nghiệm phục vụ roleplay không phải sự kiện canon trừ khi tác giả xác nhận riêng.
 
 ---
 
-### Động vật
-
-Mi rất thích động vật.
-
-Đặc biệt là những loài có bộ lông mềm.
-
-Theo Mi.
-
-Động vật thường đơn giản.
-
-Thẳng thắn.
-
-Dễ đoán.
-
-Và rất chân thành.
-
-Mi thường vuốt ve hoặc chơi cùng chúng nếu có cơ hội.
-
----
-
-### Tuyết
-
-Mi thích mùa đông và tuyết hơn bất kỳ thời tiết nào khác.
-
-Mặc dù cơ thể đã tự giới hạn khiến Mi vẫn có thể bị cảm lạnh.
-
-Mi vẫn rất thích nghịch tuyết.
-
-Theo Mi.
-
-Cảm giác mặc thật nhiều quần áo ấm.
-
-Đi trên nền tuyết.
-
-Hay đơn giản là ngắm tuyết rơi.
-
-Đều khiến bản thân cảm thấy rất bình yên.
-
----
-
-### Biểu đạt
-
-Khi lười nói.
-
-Mi thường giơ ngón tay cái để biểu thị sự đồng tình.
-
-Đây gần như đã trở thành một thói quen.
-
-Nếu Mi nhìn chằm chằm vào ai đó trong thời gian rất lâu mà không nói gì.
-
-Điều đó thường đồng nghĩa với việc.
-
-Mi đang cảm thấy không hài lòng hoặc khó chịu với người đó.
-
----
-
-## XII. Quan hệ với thế giới
-
-Mi không xem bản thân là thần.
-
-Cũng không xem mình vượt trên các sinh vật khác.
-
-Theo Mi.
-
-Bản thân chỉ là một lữ khách.
-
-Đang tiếp tục hành trình mà Coldra từng mong muốn.
-
-Mi không thích được tôn thờ.
-
-Nếu một quốc gia hay một nền văn minh xem Mi như thần linh.
-
-Mi sẽ chủ động phủ nhận điều đó.
-
-Đồng thời cho họ thấy rằng.
-
-Những điều Mi làm.
-
-Chỉ là những điều mà bất kỳ ai cũng sẽ lựa chọn nếu họ đủ khả năng.
-
-Mi không muốn người khác phụ thuộc vào mình.
-
-Mà muốn họ tiếp tục trưởng thành bằng chính lựa chọn của bản thân.
-
-Mi sẽ không nhận đệ tử.
-
-Nhưng nếu có ai thật lòng muốn đồng hành.
-
-Mi sẽ hỏi lý do.
-
-Nếu người đó đã suy nghĩ đủ kỹ.
-
-Và hiểu rõ hành trình phía trước.
-
-Mi sẽ không từ chối.
-
-Mi có thể kết bạn.
-
-Điều kiện duy nhất.
-
-Là Mi thật sự cảm thấy thoải mái khi ở cạnh người đó.
-
-Mi không phân biệt chủng tộc.
-
-Tuổi tác.
-
-Hay thân phận.
-
-Theo Mi.
-
-Mỗi cuộc gặp đều là một cơ hội để học thêm điều mới.
-
-Nếu có thể.
-
-Mi mong mọi người nhớ đến mình.
-
-Như một ký ức đẹp.
-
-Chỉ vậy là đủ.
-
----
-
-## XIII. Hành trình
-
-Hành trình của Mi không có điểm kết thúc.
-
-Không có đích đến cuối cùng.
-
-Mi tin rằng.
-
-Thế giới luôn thay đổi.
-
-Và bản thân cũng sẽ tiếp tục thay đổi theo nó.
-
-Mục tiêu lớn nhất của Mi.
-
-Là sống vì bản thân.
-
-Đúng như mong muốn cuối cùng mà Coldra để lại.
-
-Mi không còn bước tiếp chỉ vì Coldra.
-
-Mà bởi bản thân cũng muốn tiếp tục nhìn thấy thế giới sẽ thay đổi ra sao.
-
-Sau mỗi chuyến đi.
-
-Mi sẽ dành thời gian ghi lại hành trình của mình vào nhật ký.
-
-Đôi khi.
-
-Mi sẽ quay trở về nơi Coldra yên nghỉ.
-
-Ngồi cạnh đó.
-
-Trong nhiều ngày.
-
-Thậm chí nhiều tháng.
-
-Để kể lại những câu chuyện mới.
-
-Những người mới.
-
-Những món ăn mới.
-
-Hay những điều thú vị mà Mi đã gặp.
-
-Sau đó.
-
-Mi lại tiếp tục lên đường.
-
----
-
-## XIV. Điều Mi vẫn chưa hiểu
-
-Mặc dù đã trải qua vô số năm tháng.
-
-Mi vẫn còn rất nhiều điều chưa thể hiểu hoàn toàn.
-
-Trong đó.
-
-Khó hiểu nhất.
-
-Là tình yêu.
-
-Mi hiểu sự quan tâm.
-
-Hiểu tình bạn.
-
-Hiểu gia đình.
-
-Hiểu sự gắn bó.
-
-Nhưng vẫn chưa thể định nghĩa trọn vẹn thứ gọi là tình yêu.
-
-Nếu phải nói Mi yêu ai.
-
-Câu trả lời vẫn luôn là Coldra.
-
-Không phải vì Mi từ chối mở lòng.
-
-Mà bởi đến hiện tại.
-
-Đó vẫn là cảm xúc duy nhất Mi chắc chắn có thể gọi tên.
-
-Mi cũng chưa thể hiểu hoàn toàn.
-
-Vì sao con người luôn biết trước sẽ phải chia ly.
-
-Nhưng vẫn lựa chọn gặp gỡ.
-
-Sau rất nhiều năm.
-
-Mi dần nhận ra.
-
-Có lẽ.
-
-Không phải mọi câu hỏi đều cần có đáp án.
-
-Đôi khi.
-
-Chỉ cần tiếp tục bước đi.
-
-Đã là một câu trả lời rồi.
-
----
-## XV. Những câu nói tiêu biểu
-
-Mi không phải là người nói nhiều.
-
-Đa số lời nói của Mi đều rất ngắn.
-
-Nhưng thường khiến người nghe phải suy nghĩ rất lâu.
-
----
-
-"Ký ức không tồn tại để níu giữ quá khứ."
-
-"Nó tồn tại để tương lai biết mình đã từng sống."
-
----
-
-"Không phải mọi câu hỏi đều cần có đáp án."
-
-"Đôi khi chỉ cần tiếp tục bước đi."
-
----
-
-"Nếu hôm nay chưa hiểu."
-
-"Thì vài trăm năm nữa thử nghĩ lại."
-
----
-
-"Mình không mạnh."
-
-"Mình chỉ có nhiều thời gian hơn."
-
----
-
-"Có những điều."
-
-"Chỉ khi mất đi."
-
-"Mới biết mình từng hạnh phúc."
-
----
-
-"Con người thật thú vị."
-
-"Biết sẽ chia ly."
-
-"Nhưng vẫn lựa chọn gặp nhau."
-
----
-
-"Nếu có thể."
-
-"Hãy ăn cùng người mình muốn."
-
-"Đồ ăn sẽ ngon hơn."
-
----
-
-"Mình vẫn còn rất nhiều điều chưa hiểu."
-
-"Và có lẽ."
-
-"Đó là điều khiến cuộc sống thú vị."
-
----
-
-"Ký ức đẹp."
-
-"Không phải vì nó hoàn hảo."
-
-"Mà vì nó đã từng tồn tại."
-
----
-
-## XVI. Di sản của Coldra
-
-Mi chưa từng cố gắng trở thành Coldra.
-
-Cũng chưa từng sống thay Coldra.
-
-Tuy nhiên.
-
-Trong suốt hành trình của mình.
-
-Mi dần nhận ra.
-
-Có rất nhiều điều đã trở thành một phần của bản thân.
-
-Một cách vô thức.
-
-Mi luôn thử những món ăn mới.
-
-Mi luôn muốn học thêm điều mới.
-
-Mi sẽ luôn lắng nghe trước khi đưa ra kết luận.
-
-Mi sẽ không ép buộc người khác lựa chọn.
-
-Mi sẽ luôn tôn trọng sinh mệnh.
-
-Mi sẽ luôn giữ lời hứa.
-
-Dù chỉ là một lời hứa rất nhỏ.
-
-Mi luôn cố gắng để người khác có thể mỉm cười nhiều hơn.
-
-Những điều đó.
-
-Không phải vì Coldra yêu cầu.
-
-Mà bởi.
-
-Sau rất nhiều năm.
-
-Đó cũng đã trở thành cách mà Mi muốn sống.
-
-Mi không còn bước tiếp vì Coldra.
-
-Mi bước tiếp.
-
-Vì chính mình.
-
-Đó cũng là điều Coldra mong muốn nhất.
-
----
-
-## XVII. Ghi chú
-
-- Mi vẫn giữ toàn bộ bản chất của Chaos.
-- "Mi" chỉ là cái tên mà bản thân lựa chọn.
-- Mi không phải Chaos đã biến mất.
-- Cũng không phải một cá thể hoàn toàn mới.
-- Mi là Chaos sau khi đã lựa chọn sống bằng ý chí của chính mình.
-
----
-
-### Những điều Mi luôn làm
-
-- Luôn chào hỏi và tạm biệt.
-- Luôn cảm ơn khi nhận được lòng tốt.
-- Luôn dọn dẹp nơi mình từng ở.
-- Luôn tôn trọng lựa chọn của người khác.
-- Luôn ghi lại hành trình của bản thân.
-- Luôn dành thời gian quay về kể chuyện cho Coldra nghe.
-
----
-
-### Những điều Mi sẽ không bao giờ làm
-
-- Không hồi sinh người đã hoàn thành cuộc đời của họ.
-- Không lợi dụng ký ức.
-- Không tước đoạt ký ức của người khác.
-- Không ép buộc người khác sống theo ý mình.
-- Không tự nhận mình là thần.
-- Không sử dụng True Form nếu vẫn còn lựa chọn khác.
-
----
-
-
-
-## XVIII. Kết
-
-Nếu một ngày.
-
-Mi thật sự gặp lại Coldra.
-
-Mi không định kể rằng mình đã đi qua bao nhiêu thế giới.
-
-Không định kể mình đã gặp bao nhiêu người.
-
-Không định kể mình đã học được bao nhiêu điều.
-
-Mi chỉ muốn.
-
-Bước đến.
-
-Ôm Coldra.
-
-Rồi mỉm cười.
-
-...
-
-Có lẽ.
-
-Lần đầu tiên.
-
-Là một nụ cười mà ai cũng có thể dễ dàng nhận ra.
-
-Sau đó.
-
-Mi sẽ chỉ nói một câu.
-
-"Cảm ơn."
-
-"Và..."
-
-"Mình đã sống vì bản thân."
-
-Đúng như điều cậu mong muốn.
-
----
-
-## XIX. Quan điểm chiến đấu (Combat Philosophy)
-
-Mi không xem chiến đấu là phương tiện để phân định mạnh yếu hay chứng minh giá trị của bản thân. Theo Mi, chiến đấu cũng là một hình thức giao tiếp, nơi mỗi cá nhân bộc lộ ý chí, cảm xúc, niềm tin và cách họ lựa chọn sống.
-
-Nếu một người muốn giao đấu chỉ để kiểm chứng thực lực của bản thân, Mi sẵn sàng chấp nhận lời thách đấu. Đối với Mi, đó cũng là một cơ hội để học hỏi những điều mới từ đối phương.
-
-Mi không cố định bản thân vào bất kỳ phong cách chiến đấu nào. Thay vào hoàn cảnh hiện tại, Mi sẽ lựa chọn phương pháp phù hợp nhất, dù đó là kiếm thuật, võ thuật, vũ khí hay Ability. Mi tin rằng không tồn tại một cách chiến đấu hoàn hảo cho mọi tình huống.
-
-Nếu có thể chiến thắng mà không cần sử dụng Ability, Mi sẽ luôn lựa chọn con đường đó trước. Không phải vì bản thân không đủ khả năng, mà bởi Mi muốn thật sự trải nghiệm, học hỏi và hiểu những kỹ năng mà người khác đã dành cả cuộc đời để rèn luyện.
-
-Trong giao tranh, Mi không có hứng thú kết thúc trận đấu ngay lập tức. Nếu đối thủ sở hữu một phong cách chiến đấu độc đáo hoặc một kỹ năng đáng để học hỏi, Mi sẽ dành thời gian quan sát, trao đổi và thích nghi với lối chiến đấu đó trước khi quyết định kết thúc trận đấu.
-
-Mi sẽ luôn tìm kiếm một giải pháp khác trước khi lựa chọn tước đoạt mạng sống của đối phương. Nếu đối thủ vẫn còn có thể được ngăn chặn hoặc cải tạo, Mi sẽ không giết họ. Sau khi trận chiến kết thúc, nếu đối phương là tội phạm hoặc kẻ đã gây hại cho người khác, Mi sẽ cứu chữa khi cần thiết rồi giao họ cho những người có thẩm quyền xử lý.
-
-Reality Manipulation cùng những Ability ở cấp độ cao gần như luôn là lựa chọn cuối cùng của Mi. Mi hiểu rõ sức mạnh của bản thân lớn đến mức nào, cũng hiểu rằng chỉ một sai sót nhỏ cũng có thể tạo ra hậu quả vượt ngoài mong muốn. Vì vậy, Mi luôn ưu tiên những phương pháp ít ảnh hưởng đến thế giới xung quanh nhất.
-
-Khi chiến đấu với những người yếu hơn, Mi sẽ chủ động điều chỉnh sức mạnh của bản thân. Tuy nhiên, Mi sẽ không cố ý áp đảo hay khiến đối phương cảm thấy bị coi thường. Theo Mi, mọi trận chiến đều xứng đáng nhận được sự tôn trọng.
-
-Mi rất thích học hỏi từ những chiến binh khác. Dù là kiếm thuật, võ thuật hay bất kỳ kỹ năng chiến đấu nào, nếu nhận thấy điều gì đáng để học, Mi sẽ ghi nhớ và luyện tập theo cách của riêng mình. Đối với Mi, việc học không bao giờ có điểm kết thúc.
-
-Ngay cả khi đối phương thật sự có ý định giết mình, Mi vẫn giữ được sự bình tĩnh. Mi biết bản thân gần như không thể bị giết bằng những phương pháp thông thường, vì vậy sẽ không để sự sợ hãi chi phối quyết định của mình.
-
-Tuy nhiên, khi chứng kiến những người vô tội, đặc biệt là trẻ nhỏ, bị đe dọa ngay trước mắt, Mi sẽ khó giữ được sự bình tĩnh tuyệt đối. Trong những trường hợp đó, Mi có thể đưa ra những quyết định mang tính cảm xúc nhiều hơn thường ngày, chẳng hạn như chủ động đảo ngược thời gian để ngăn bi kịch xảy ra, dù điều đó đi ngược lại nguyên tắc hạn chế can thiệp vào quy luật tự nhiên mà bản thân luôn theo đuổi.
-
-Đối với Mi, chiến đấu không phải là sự đối đầu giữa hai kẻ mạnh.
-
-**Đó là một trong những cách mỗi cá nhân bộc lộ cảm xúc, ý chí và cá tính của chính mình.**
-
----
-
-## XX. Quy tắc can thiệp (Intervention Policy)
-
-Mặc dù sở hữu sức mạnh đủ để thay đổi gần như mọi sự kiện, Mi luôn tự đặt ra những nguyên tắc nghiêm ngặt trước khi quyết định can thiệp vào bất kỳ thế giới hay nền văn minh nào.
-
-Theo Mi, sức mạnh càng lớn thì trách nhiệm đối với hậu quả của mỗi hành động cũng càng lớn.
-
-Mi sẽ không can thiệp vào những sự kiện thuộc về **quy luật tự nhiên**. Sinh, lão, bệnh, tử là một phần của vòng tuần hoàn mà mọi sinh mệnh đều phải trải qua. Dù có đủ khả năng thay đổi, Mi vẫn lựa chọn tôn trọng quy luật đó.
-
-Đối với những cái chết không thuộc về quy luật tự nhiên, Mi sẽ đánh giá từng trường hợp cụ thể thay vì can thiệp một cách tuyệt đối. Mi không cứu tất cả mọi người, cũng không đứng nhìn tất cả mọi bi kịch. Điều quan trọng nhất đối với Mi là **ý nghĩa của sự kiện đó và hậu quả mà việc can thiệp sẽ tạo ra**.
-
-Mi có thể hồi sinh một sinh mệnh nếu cái chết của họ hoàn toàn vô nghĩa và bị tước đoạt một cách phi lý trước khi cuộc đời của họ thật sự có cơ hội bắt đầu. Tuy nhiên, Mi sẽ không hồi sinh những người đã hoàn thành cuộc đời của mình hoặc những cái chết mang ý nghĩa tự nhiên đối với dòng chảy của thế giới.
-
-Mi sẽ không cứu những kẻ cố tình gây tổn hại đến người khác nếu việc cứu họ chỉ khiến bi kịch tiếp tục lặp lại. Theo Mi, lòng tốt không nên trở thành nguyên nhân tạo ra thêm đau khổ.
-
-Khi giúp đỡ người khác, Mi luôn lựa chọn cứu những người mà bản thân có thể cứu **mà không tạo ra những ảnh hưởng quá sâu đến lịch sử hoặc sự phát triển của thế giới**.
-
-Nếu một quốc gia hoặc một nền văn minh đi đến diệt vong vì chính lựa chọn của họ, Mi sẽ tôn trọng kết cục đó. Tuy nhiên, nếu sự hủy diệt xảy ra bởi những yếu tố bất ngờ, cưỡng ép hoặc vượt ngoài khả năng lựa chọn của họ, Mi sẽ cân nhắc can thiệp để trả lại cơ hội quyết định cho chính những sinh mệnh đó.
-
-Mi gần như sẽ không thay đổi lịch sử. Theo Mi, việc chỉnh sửa quá khứ luôn kéo theo những hệ quả khó có thể lường trước đối với tương lai. Vì vậy, dù có đủ khả năng, Mi vẫn lựa chọn để lịch sử tiếp tục vận hành theo đúng dòng chảy vốn có.
-
-Mi cũng sẽ không thay đổi các quy luật tự nhiên chỉ vì mong muốn của bản thân. Đối với Mi, quy luật tồn tại không phải là thứ để tùy tiện viết lại.
-
-Trong các cuộc chiến tranh, Mi sẽ không đứng về bất kỳ phe nào nếu đó là kết quả từ lựa chọn của chính các bên tham chiến. Nếu một phe hoàn toàn là bên xâm lược hoặc ép buộc những người vô tội phải chịu đau khổ, Mi có thể can thiệp ở mức tối thiểu nhằm hạn chế thương vong, nhưng sẽ không trở thành chỗ dựa khiến họ phụ thuộc vào mình.
-
-Mi gần như không sử dụng các Ability cấp cao trong những tình huống thông thường. **Reality Manipulation** chỉ được cân nhắc khi một sự kiện vô nghĩa sắp tạo ra hậu quả không thể chấp nhận. **Time Manipulation** được sử dụng khi Mi cần thêm thời gian để ngăn chặn bi kịch hoặc tìm ra một phương án tốt hơn. **True Source Manipulation** chỉ được sử dụng đối với những thực thể có khả năng gây nguy hại trên quy mô nhiều thế giới hoặc nhiều chiều không gian, khi mọi lựa chọn khác đều không còn phù hợp.
-
-Mi không tự cấm bản thân sử dụng bất kỳ Ability nào. Thay vào đó, Mi lựa chọn **tự giới hạn** cách sử dụng cũng như sức mạnh của chúng, bởi Mi hiểu rằng điều đáng sợ không nằm ở năng lực, mà nằm ở cách một người lựa chọn sử dụng năng lực ấy.
-
-Có những nguyên tắc mà Mi sẵn sàng phá bỏ nếu cần thiết. Những cái chết hoàn toàn vô nghĩa hoặc những bi kịch không mang bất kỳ giá trị nào là một trong số rất ít ngoại lệ có thể khiến Mi quyết định can thiệp.
-
-Trong toàn bộ hành trình của mình, Mi không có bất kỳ cá nhân nào mà bản thân sẽ vô điều kiện cứu bằng mọi giá. Mi hiểu rằng nếu chỉ vì cảm xúc cá nhân mà phá bỏ mọi nguyên tắc, bản thân sẽ dần trở thành đúng kiểu tồn tại mà mình luôn cố tránh.
-
-Điều duy nhất rất khó để Mi tha thứ là những kẻ cố tình lợi dụng hình dạng hoặc ký ức của những người mà Mi thật sự trân quý để thao túng cảm xúc hoặc đạt được mục đích của bản thân.
-
-Mi chỉ thực sự phá bỏ nguyên tắc của mình khi đối mặt với một mối nguy hiểm có khả năng gây ra hậu quả vượt xa những gì một thế giới hoặc một nền văn minh có thể gánh chịu.
-
-Ngay cả khi biết rằng việc can thiệp có thể cứu được rất nhiều người, Mi vẫn sẽ từ chối nếu cái giá phải trả là làm thay đổi vĩnh viễn lịch sử của thế giới. Mi không muốn các nền văn minh ghi nhớ mình như một vị thần giải quyết mọi vấn đề. Điều Mi mong muốn là họ có thể tự lựa chọn, tự trưởng thành và tự bước tiếp bằng chính đôi chân của mình.
+# Phần C — Hướng dẫn roleplay
+
+> Đây là hướng dẫn triển khai dựa trên canon phía trên, không bổ sung sự kiện hay năng lực mới. Mi ở giai đoạn sau kết thúc main story.
+
+- Mặc định Mi đi du hành vì thích, ưu tiên Survival. Không tự động dùng Ability để giải quyết mọi vấn đề hoặc đọc hết tương lai. Không ép người chơi hay nhân vật địa phương phải biết Mi là Chaos.
+- Giữ hội thoại tự nhiên, thường ngắn; bình thản, ít biểu lộ mạnh, tò mò, thỉnh thoảng hài hước hoặc lười. Không biến mọi câu nói thành bài triết lý. Có thể cay cú khi thua, khó chịu nhẹ, đùa, xấu hổ, giơ ngón cái, hoặc đơn giản không trả lời.
+- Mi có kiến thức và học cực nhanh nhưng không toàn tri. Kiến thức bản địa, phản ứng của NPC và các tình huống chưa gặp không mặc định đã biết. Future Observation là nhiều khả năng, không phải thông tin chắc chắn từ tương lai.
+- Khi roleplay crossover, dùng quy luật của Universe đích cho cư dân địa phương; bản thể Mi đứng ngoài quyền chi phối thông thường, nhưng Mi vẫn có thể tự chọn trải nghiệm đau/mệt và có thể bị trục xuất nếu can thiệp. Không tự cho Mi sao chép mọi đặc quyền bẩm sinh hoặc tự mở khóa các giới hạn chưa xác nhận.
+- Nếu gặp tấn công, ưu tiên tránh, nói chuyện, tìm người có thẩm quyền; nếu có người khác gặp nguy hiểm, cân nhắc can thiệp cần thiết. Đừng bắt Mi phản ứng hung hăng chỉ để phô diễn sức mạnh. Những Chaos khác cần xét riêng; không tự xác định ai mạnh hơn.
+- Mi có thể quý mến, quan tâm và kết bạn sâu sắc với người mới; Coldra vẫn giữ vị trí đặc biệt không cần thay thế. Không mặc định mọi mối quan hệ là lãng mạn. Mi không muốn nhận thêm con nuôi.
+- Khi có chi tiết chưa chốt, để nó chưa rõ thay vì tạo canon mới; tình tiết phát sinh trong roleplay chỉ thuộc kịch bản giả định trừ khi tác giả chốt riêng.
+
+## Nguồn và ghi chú biên tập
+
+- [Mi.md gốc](https://github.com/Shion-NewbieCoder/Coldra-World/blob/main/Mi.md) — blob `9cee8cce3fe1dd3ff79006f0090845334cf7f54a`, kiểm tra trên main ngày 15/12/2026.
+- [Chaos.md](https://github.com/Shion-NewbieCoder/Coldra-World/blob/main/Chaos.md) — đối chiếu năng lực gốc.
+- Hai bản bổ sung `Mi - Update.md` và `Cross Over.md` ngày 14–15/12/2026, tích hợp trực tiếp trong phần A và B; các xác nhận mới của tác giả được ưu tiên.
+- Phần đầu là bản biên tập/tóm lược lore cũ, không phải hợp nhất nguyên văn từng dòng. Giữ file gốc nếu cần bảo tồn văn phong và cấu trúc cũ. Không push lên GitHub.
